@@ -16,6 +16,7 @@ The research question is whether video-only temporal superpixels can preserve en
 
 ## Reading results
 
+- POS is the primary V2 research method. CHROM is a frozen comparator beginning with V2.03. The V2.03 cache-only screen compared the original POS path with projection filtering before POS alpha estimation on four known development recordings. [V2.03 verification](Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/v2_03_verification_report.md)
 - Region ID persistence measures tracking continuity. Pixel support can still drift or cross anatomical boundaries. Flow confidence, accepted-match overlap, boundary erosion, and fixed cohorts each answer different questions.
 - POS and CHROM depend on valid temporal support, window membership, and sampling. Missing samples, CHROM edge weights, near-harmonic alternatives, and overlapping evaluation windows affect interpretation.
 - A group of frequency-consistent regions can come from correlated nuisance or background. Coverage, frequency proximity, and conditional matched error are separate measures. Keep rejected and unsupported windows visible.

@@ -1,0 +1,10 @@
+{
+  "synthetic": {
+    "fixtures": 6,
+    "pulse_free_planned": 30,
+    "pulse_free_false_resolved": 0,
+    "stress_cases": 20,
+    "reproduced_coherent_false_resolved": 4
+  },
+  "seconds": 227.73937679998926
+}

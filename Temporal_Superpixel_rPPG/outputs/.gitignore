@@ -1,5 +1,12 @@
 # Representative PNG images reviewed for this private archive.
 # Add exact paths for newly reviewed images.
+!/v2_03_pos_analysis/original_recording_diagnostics.png
+!/v2_03_pos_analysis/recording_02_diagnostics.png
+!/v2_03_pos_analysis/subject_01_placeholder_diagnostics.png
+!/v2_03_pos_analysis/subject_04_placeholder_diagnostics.png
+/v2_03_pos_analysis/groups.csv
+/v2_03_pos_analysis/nuisance.csv
+/v2_03_pos_analysis/dependence.csv
 !/v2_02_tracking_free_transfer/transfer/candidate_spectra.png
 !/v2_02_tracking_free_transfer/evaluation/primary_rates.png
 !/v2_02_tracking_free_transfer/evaluation/primary_error_and_coverage.png

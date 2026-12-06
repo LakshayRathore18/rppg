@@ -1,5 +1,16 @@
 # Latest results
 
+## V2.03 · POS projection-filter ablation
+
+POS is the primary research method. CHROM is a frozen comparator. On four development recordings, projection filtering before POS alpha estimation lowered bounded G2 primary matched MAE from **16.43 to 5.17 BPM** on 16 jointly supported windows. Both variants resolved **18/18** planned primary windows. The within-5 count rose from 10/18 to 12/18 planned. P1 met all five predeclared development criteria and lowered MAE on three of four recordings. Exact support matching preserved the main result.
+
+Two P1 selections were already secondary aggregate peaks under P0. Two other primary windows still lacked a reference-near top-three group or aggregate peak. The coherent 67.2 BPM pulse-free fixture returned 67.8 BPM for both variants. The stage used frozen contact targets and supports conditional development only. Physical synchronization and independent-subject status remain unverified.
+
+- [Stage prompt](stagesV2/V2_03_POS_failure_analysis.md)
+- [V2.03 verification report](Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/v2_03_verification_report.md)
+- [Primary and secondary matched metrics](Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/evaluation/matched_metrics.csv)
+- [Candidate failure categories](Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/evaluation/candidate_failure_categories.csv)
+
 ## V2.02 · Tracking-free extraction and frozen transfer
 
 Independent native SLIC matched 90/90 sampled original V1 partitions modulo label IDs. Raw area and RGB, G0/G1/G2 pools, and grouping after ID permutation matched exactly. The new adapter processed all 2,020 frames of the authorized supplementary development pair and sealed 120 rate rows before reading contact values.

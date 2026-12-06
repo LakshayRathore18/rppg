@@ -1,0 +1,33 @@
+{
+  "recordings": [
+    {
+      "recording": "original_recording",
+      "planned_rows": 15,
+      "groups": 51,
+      "arrays": 110,
+      "largest_spectrum_abs_difference": 0.0
+    },
+    {
+      "recording": "recording_02",
+      "planned_rows": 50,
+      "groups": 170,
+      "arrays": 391,
+      "largest_spectrum_abs_difference": 0.0
+    },
+    {
+      "recording": "subject_04_placeholder",
+      "planned_rows": 50,
+      "groups": 170,
+      "arrays": 371,
+      "largest_spectrum_abs_difference": 0.0
+    },
+    {
+      "recording": "subject_01_placeholder",
+      "planned_rows": 50,
+      "groups": 170,
+      "arrays": 383,
+      "largest_spectrum_abs_difference": 0.0
+    }
+  ],
+  "passed": true
+}
