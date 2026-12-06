@@ -1,11 +1,11 @@
 # Current research task
 
-V2.01 is complete and awaits review. It tested global colour grouping with fixed prototypes on three frozen development caches. Spatial adjacency and persistent IDs were unnecessary for group assignment. The V1 segmentation, native frame clocks, extraction settings and comparator predictions supplied the historical controls.
+V2.02 is complete and awaits review. Independent native SLIC reproduced all 90 sampled original V1 partitions and cached RGB exactly after label renaming. The transfer used the single authorized, archived `subject_01_placeholder` pair and kept the V2.01 grouping and selection rules frozen.
 
-The primary G2 bounded variant met the prospective screen against T20 equal on all three CHROM recording sets and two of three POS sets, with equal coverage. On the original recording, full-frame G0 had lower error than G2 bounded for both methods. This evidence uses the Stage 14.1E exploratory contact-waveform clock. Physical synchronization and independent-subject validation remain unavailable.
+The primary bounded G2 CHROM candidate resolved 5/5 planned windows, with 23.34 BPM MAE on the three contact-supported windows. It had higher matched error than G0 and equal G2 at the same coverage. The contact timestamp gap left two primary windows and two overlapping sensitivity windows unsupported. The coherent-colour synthetic fixture also produced four resolved G2 rates without pulse evidence.
 
-Candidate groups exposed at least one near-target spectral peak in several windows where aggregation gave an off-target rate. The review can assess whether that evidence justifies a separate discrimination or aggregation study. Spatial adjacency remains a possible later ablation. Further experiments require separate approval.
+Review the candidate and nuisance diagnostics before approving any follow-up. Strict synchronization and independent-subject status remain unverified. No method was promoted.
 
-- [V2.01 stage prompt](stagesV2/V2_01_colour_grouped_superpixels.md)
-- [V2.01 verification report](Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/v2_01_verification_report.md)
+- [V2.02 stage prompt](stagesV2/V2_02_tracking_free_transfer.md)
+- [V2.02 verification report](Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/v2_02_verification_report.md)
 - [Latest results](LATEST_RESULTS.md)

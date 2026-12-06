@@ -1,5 +1,8 @@
 # Representative PNG images reviewed for this private archive.
 # Add exact paths for newly reviewed images.
+!/v2_02_tracking_free_transfer/transfer/candidate_spectra.png
+!/v2_02_tracking_free_transfer/evaluation/primary_rates.png
+!/v2_02_tracking_free_transfer/evaluation/primary_error_and_coverage.png
 !/v2_01_colour_grouping/plots/group_colours.png
 !/v2_01_colour_grouping/plots/original_recording_signals.png
 !/v2_01_colour_grouping/plots/primary_comparison.png

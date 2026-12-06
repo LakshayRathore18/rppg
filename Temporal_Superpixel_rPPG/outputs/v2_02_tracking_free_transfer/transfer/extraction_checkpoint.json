@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "frame_count": 2020,
+  "geometry": [
+    480,
+    640
+  ],
+  "input_sha256": "05d38c4fd732d503004e703d1281fc5823f111e0a774fe4972c23ba023bf509f",
+  "config_sha256": "ca57582f71e2a9493ed948626ae29764cde51ec0281b60cb199e98b687e2297a",
+  "files": {
+    "spatial_cache.npz": "61ea7816106f7c2363cd63c41eab726a5fb0c0ba392530f757daa83dee0f7187",
+    "face_cache.npz": "94c788913993ad14f309f9a9bfdd25b76eb8f399bd9c8ea62e3b50bc3a6bb810",
+    "input_provenance.json": "27c28c0ff703d5536707316733c5b5de1f0d2e17c25c7ec52b3fd731f180592a"
+  },
+  "resume_policy": "No partial checkpoint is eligible for reuse"
+}

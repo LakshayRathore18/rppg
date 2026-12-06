@@ -1,0 +1,31 @@
+{
+  "phase": "engineering",
+  "reads": {
+    "Temporal_Superpixel_rPPG/outputs/stage13_6_verified/prediction/original_recording/clock.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/stage4/rgb_observations.csv.gz": 3,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/manifest.json": 3,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000000_000049.npz": 4,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000050_000099.npz": 4,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000100_000149.npz": 4,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000150_000199.npz": 4,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000200_000249.npz": 4,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000250_000299.npz": 4,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000300_000349.npz": 4,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000350_000399.npz": 4,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000400_000449.npz": 4,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000450_000499.npz": 4,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000500_000549.npz": 4,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000550_000599.npz": 4,
+    "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000600_000649.npz": 4,
+    "vid.avi": 2
+  },
+  "denied": {
+    "ground_truth.txt": 1,
+    "Temporal_Superpixel_rPPG/outputs/stage14_1e_04/reference_window_diagnostics.csv": 1,
+    "Temporal_Superpixel_rPPG/outputs/stage14_1e_04/waveform_reference_targets.csv": 1
+  },
+  "native_video_allowlist": [
+    "vid.avi"
+  ],
+  "reference_values_accessed": false
+}

@@ -1,0 +1,44 @@
+{
+  "prediction_seal_sha256": "258e5f4d749e92b46e95e4ac2a476c9950911dde6a291e02aed8d4931a206174",
+  "reads": {
+    "datasets/UBFC_new/subject_01_placeholder/ground_truth.txt": 3,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/metrics.csv": 1
+  },
+  "denied": {},
+  "reference_policy_sha256": "d29d25a774144f3d752a7d8f529d67c7076d6585723f64a643184c44b9d1899c",
+  "reference_sha256": "09629b2401876eff81c2f1e2e9e93aff3d14ef52ea4565e42d3b61f92a97fe58",
+  "frozen_targets": [
+    "spectral",
+    "spectral_agreement",
+    "positive_beat",
+    "negative_beat",
+    "archived_reported_hr"
+  ],
+  "reported_hr_target": "raw nominal-zero sensitivity under legacy target key",
+  "physical_synchronization": "unverified",
+  "status": "provisional supplementary development",
+  "clock": {
+    "contact_origin_seconds": 0.0,
+    "contact_last_raw_seconds": 68.269,
+    "decoder_origin_seconds": 0.0,
+    "reference_samples": 2020,
+    "duplicate_timestamp_groups": 0,
+    "duplicate_excess_samples": 0,
+    "nonfinite_waveform_samples": 0,
+    "nonfinite_reported_hr_samples": 0,
+    "global_median_contact_interval_seconds": 0.03300000000000125
+  },
+  "elapsed_seconds": 1.2760283999959938,
+  "command": [
+    "v2_02_evaluate.py"
+  ],
+  "files": {
+    "evaluation_windows.csv": "54b3cb5569f4fdb6c985bcb3fb7223f0fc8634e095d53d7fa1715eeb1f10ea35",
+    "historical_v2_01_descriptive.csv": "68f5136bcdd85e12d3474826514dbf245fe7ff405b429f40cb30cc1b36336a4d",
+    "matched_metrics.csv": "b8ae0b021297694cc72a412a12c9a014db06220f001070c2a3fccfb360820f48",
+    "metrics.csv": "1d6a87bd46b16a56f37493bb1fa49d476231590674f8fb18224b839f5b7c882c",
+    "primary_error_and_coverage.png": "20b79fc2b227c97273d8f782fa7597f8ed89e9ac28bb1b5c099654c3195136e8",
+    "primary_rates.png": "be21b80006176d38b84e6e1381cf9938c297ef2038bb26fefd53a67b59117b36",
+    "reference_window_diagnostics.csv": "349e7b70de235839fec55154a9ff4561beb8f2bb84e1a1d0c8c796de7cfdda97"
+  }
+}

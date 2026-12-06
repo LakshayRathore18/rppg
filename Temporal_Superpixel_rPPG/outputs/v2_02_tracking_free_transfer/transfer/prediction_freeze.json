@@ -1,0 +1,21 @@
+{
+  "files": {
+    "candidate_spectra.npz": "14a8367b20637503f6aa129d96191aa275ad0a20130ef83d71d4546a7d003a6c",
+    "candidate_spectra.png": "3f9fca67702830e8b59f5ea258487202a78b23631684a4bdd7424161342e5fb1",
+    "candidate_spectra_index.csv": "ebe7330ea327fc838800d999318ed1c81e1e6529bd1b3cc013e49e1db5884c92",
+    "extraction_checkpoint.json": "173ae9cf3561a369548cb789b969c09a7bb7de13e8b8e89fba3873d6ac864b9a",
+    "face_cache.npz": "94c788913993ad14f309f9a9bfdd25b76eb8f399bd9c8ea62e3b50bc3a6bb810",
+    "group_centres.csv": "0df839aab26ff83fcb7536161031bbcdd8e4b8d3dba5c0b1fd90adde84f7849d",
+    "group_support_summary.csv": "ab481e485259ba30863c3557dd070a211803b9b87f6c35c626db7f2b050e9c88",
+    "input_provenance.json": "27c28c0ff703d5536707316733c5b5de1f0d2e17c25c7ec52b3fd731f180592a",
+    "overlay_provenance.json": "5845d638182f0e3158a74c133dc098e59c0a10df400df586f19f247a55c6c30b",
+    "planned_windows.json": "2f42090bccc291e65310ac18bbc8ee39249911b639c0eb1e7c84226b39cabb1c",
+    "prediction_access_receipt.json": "7188f3edaba9b3cbffdf07580aedc4b8b186c64a8e473ca74f4b764c349b4051",
+    "predictions.csv": "37cadae925b81ad6f278964de5e335b1dc6eb9c645c629a9ead90c258180354b",
+    "prefix_timing.json": "d510a16ee93bae0234286e7996c8b02785aaa56caa9aae7c5a61e9337e7b2d18",
+    "spatial_cache.npz": "61ea7816106f7c2363cd63c41eab726a5fb0c0ba392530f757daa83dee0f7187",
+    "timings.json": "99a2d6f730d6eac5ccc7265890432ca22c9ab290003d59051f58271504e57ede"
+  },
+  "planned_rates": 120,
+  "reference_values_accessed": false
+}

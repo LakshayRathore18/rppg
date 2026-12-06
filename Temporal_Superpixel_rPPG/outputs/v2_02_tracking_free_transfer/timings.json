@@ -1,0 +1,18 @@
+{
+  "engineering_elapsed_seconds": 165.9383550999919,
+  "decode_seconds": 26.664830300142057,
+  "check_wall_seconds": 117.18820870001218,
+  "extraction_seconds": 49.78517260000808,
+  "decoded_frames": 623,
+  "decoded_without_segmentation": 533,
+  "segmented_frames": 90,
+  "prediction_seconds": null,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+  "opencv": "5.1.0",
+  "opencv_threads": 12,
+  "openblas_threads": "1",
+  "omp_threads": "1",
+  "decoder": "MSMF"
+}

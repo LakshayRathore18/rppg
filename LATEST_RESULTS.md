@@ -1,5 +1,17 @@
 # Latest results
 
+## V2.02 · Tracking-free extraction and frozen transfer
+
+Independent native SLIC matched 90/90 sampled original V1 partitions modulo label IDs. Raw area and RGB, G0/G1/G2 pools, and grouping after ID permutation matched exactly. The new adapter processed all 2,020 frames of the authorized supplementary development pair and sealed 120 rate rows before reading contact values.
+
+The primary G2 bounded CHROM transfer screen failed. On the three jointly supported primary windows, MAE was **23.34 BPM** for G2 bounded, **21.14 BPM** for G0 and **23.14 BPM** for G2 equal. All three resolved 5/5 planned windows. A 0.878 s contact timestamp gap left two windows unsupported under the frozen reference policy. Bounded POS improved over G0 and tied equal G2. Face ROI had lower matched error for both methods on its two joint windows. Coherent 67.2 BPM colour variation without a pulse produced four false G2 rates of 67.8 BPM in a synthetic check.
+
+This is provisional supplementary development evidence. Physical synchrony and independent-subject status remain unverified. The primary candidate remains unpromoted.
+
+- [V2.02 verification report](Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/v2_02_verification_report.md)
+- [Matched metrics](Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/evaluation/matched_metrics.csv)
+- [Primary error and coverage](Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/evaluation/primary_error_and_coverage.png)
+
 ## V2.01 · Cache-only colour grouping
 
 The primary G2 bounded variant passed the prospective screen against T20 equal on 3/3 CHROM and 2/3 POS primary recording sets. Both variants resolved every primary window. The 13 primary windows per method are drawn from three provisional recordings and share observations within each recording.

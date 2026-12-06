@@ -1,0 +1,18 @@
+{
+  "phase": "extraction_and_prediction",
+  "reads": {
+    "datasets/UBFC_new/subject_01_placeholder/vid.avi": 1,
+    "Temporal_Superpixel_rPPG/src/signal_fusion.py": 1
+  },
+  "denied": {
+    "datasets/UBFC_new/subject_01_placeholder/ground_truth.txt": 1,
+    "Temporal_Superpixel_rPPG/outputs/stage14_1e_04/reference_window_diagnostics.csv": 1,
+    "Temporal_Superpixel_rPPG/outputs/stage14_1e_04/waveform_reference_targets.csv": 1,
+    "Temporal_Superpixel_rPPG/src/__pycache__/signal_fusion.cpython-313.pyc": 1
+  },
+  "native_decoder_video_allowlist": [
+    "datasets/UBFC_new/subject_01_placeholder/vid.avi"
+  ],
+  "reference_values_accessed": false,
+  "native_haar_worker_input": "one BGR payload per frame, verified by SHA-256"
+}
