@@ -1,0 +1,7 @@
+# Isolated .venv-cuda only. OpenCV 5.1.0 is built from the matching official
+# opencv/opencv_contrib sources by build_opencv_cuda.ps1, not installed from pip.
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+cmake==3.31.10
+ninja==1.13.2
