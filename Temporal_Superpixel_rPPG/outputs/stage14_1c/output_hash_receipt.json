@@ -1,0 +1,26 @@
+{
+  "files": {
+    "access_receipt.json": "3175774922188cbfd52ad0df674eedddde41843f7ca38f5bf0f38f3fe2225080",
+    "archived_contribution_diagnostics.csv": "32a07f3b29aad3cad5f39a18537fdcb6a8a4991befa41e1c82ad7173a7508ee2",
+    "evaluation_config.json": "a579fcdb286e83892e2b0c4b5bef652960e587d1f082f297115f56436b7e1a8b",
+    "evaluation_windows.csv": "1755be14142ebd864dcfd41457f418dbfcb63253dc9cabf519cad07fae7a118e",
+    "historical_comparison.csv": "82e6a1b8b7631c4ad73ca76e137c41fd4981e3cf64254baa8dee45ba34dbd896",
+    "historical_matched_comparison.csv": "6f066fc04d903699bbe804c0cba070d5c508eb78dcb7ee78e14c3c88d916fb45",
+    "input_hash_receipt.json": "8dc4bc5c0ab38e2612ac4f4fc9d790e64b8ad9518117595306944f25e0387e49",
+    "matched_metrics.csv": "75392326eb6896e0db7d8c194997abeba697680df79264bb82b4af7d2561d249",
+    "matched_windows.csv": "6e2c10ff704f539bafc99e0848f37309939fae3893b464ed3788a64f7ff676c1",
+    "metrics.csv": "3d65cd59666b11b9e9eb244e9356a63e29ced5fbbfbf67afcb0aa91534272754",
+    "reference_window_support.csv": "d8aa8a166ddb103bea2441e35f93a89753b681d94b22cf3f0b95f7093a62e0a2",
+    "regression_results.txt": "9ed18cca23b21cc849ab9f08d29889aaa3442efeb5a6973253394df0ba02c7ce",
+    "stage14_1c_summary.json": "ac01af6ab266ab40ec0e8e3f45aaa34bc4c5789230aa0df2b0f2336c26629035",
+    "stage14_1c_verification_report.md": "e14b06b78eb862a6f7159702da8e19c0132b609ca0c50fc2e0994ba4d168225b",
+    "strict_status.csv": "4ff350c2e5da08b89c4e4a48f91da70f8c96035175c75c7deb0dd47c87457463",
+    "plots/coverage_vs_error.png": "b6a4eaebda8cca59d6d9fc7d33a1ad8e0fdb4ad494ee58d1c2b5b43e8e2f2dec",
+    "plots/matched_bounded_pos.png": "101f6045d59f88645e688629025182a1afb23227036f62fba53ed53f84b5e17e",
+    "plots/primary_absolute_error.png": "9387e3eeaa584d4a3b1508402497a4fbe4a9697d38decda999db03dea24b2a50",
+    "plots/primary_rates.png": "395a50db6a32df29ee9b0a155d193e14de8fecc68de527eb4b652c3e52ce48a3",
+    "plots/secondary_absolute_error.png": "dc4963a0185b412ac015dcf2708098d0b7ac7135d889cfd2fa1980244521359d",
+    "plots/secondary_rates.png": "2d18473836d344d5b39ac95f712688e4de47dc5d02913b703698bdb27d40a5f3",
+    "plots/tracklet_contribution.png": "b4d8cf1be914a3127ce6d0db6fc956210401504ffa3b0c972c468ceb5204966b"
+  }
+}

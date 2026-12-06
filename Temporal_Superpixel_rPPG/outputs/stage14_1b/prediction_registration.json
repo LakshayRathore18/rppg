@@ -1,0 +1,14 @@
+{
+  "entrypoint_sha256": "719438168637d3df12fcbdcc43461a9bf153901a28891db51d6e2c6df8554a36",
+  "local_inputs_sha256": {
+    "recording_manifest.json": "68ed6f3229abbc1370ea04e460952c2e223503eb24e16516e871b6bb806ec1cc",
+    "extraction_config.json": "26ef483dbe3da603893e5b00468320212ff5fabd9c3166e8c1c5cbb09e31bb6b",
+    "tracklet_config.json": "936d5775f675406fe0c9d84ca656e6c336e8b4993d297f1562f94fdb77e4e35e",
+    "comparators.json": "ff7b78b41554a7d298b1f9e7154714fca462e8a0dd24f3f5e2366e4a0a77bc71"
+  },
+  "policy": "Supplementary. Frozen decoder clock, no resampling, provenance claim limited to user confirmation. Comparison outputs prediction-only.",
+  "initial_entrypoint_sha256": "9e99f71ebe4be72fe73dba6b95b1dfe61c03b4f7de873779f17b2acd437618f5",
+  "revision_reason": "Seal uses verified registered entrypoint hash under the access guard",
+  "first_export_recovery_sha256": "b9511d93dc8c4faf5bfc9acbabfde1b96f1214fb1bf54477d5fa5564be16008e",
+  "renderer_allowlist_entrypoint_sha256": "c2a750bb7c40d3f875670b78f8ae15d971612a5784c24704af8392459b1653a4"
+}

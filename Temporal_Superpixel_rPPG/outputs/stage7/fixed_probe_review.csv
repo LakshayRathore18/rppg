@@ -1,0 +1,61 @@
+source,run,stream,window_index,start_seconds,end_seconds,method,population,persistent_id,review_label,result,concentration_rank,base_q_rank,quality_q_rank,quality_q,selected
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,native,68,Forehead,selected,2,2,2,0.528852601289563,True
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,native,80,Cheek,selected,4,3,4,0.39782941628700264,True
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,native,52,Hair / forehead boundary,periodicity_below_minimum|half_difference_above_maximum,10,25,22,0.23481486615271224,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,native,15,Background,periodicity_below_minimum|half_difference_above_maximum,7,22,28,0.20258017697933775,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,native,76,Wall,concentration_below_minimum|periodicity_below_minimum|half_difference_above_maximum,63,51,52,0.15162833270983697,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,paired,68,Forehead,outside_paired_population,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,paired,80,Cheek,outside_paired_population,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,paired,52,Hair / forehead boundary,outside_paired_population,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,paired,15,Background,outside_paired_population,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,paired,76,Wall,outside_paired_population,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,native,68,Forehead,invalid_candidate_samples,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,native,80,Cheek,invalid_candidate_samples,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,native,52,Hair / forehead boundary,invalid_candidate_samples,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,native,15,Background,invalid_candidate_samples,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,native,76,Wall,invalid_candidate_samples,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,paired,68,Forehead,invalid_candidate_samples,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,paired,80,Cheek,invalid_candidate_samples,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,paired,52,Hair / forehead boundary,invalid_candidate_samples,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,paired,15,Background,invalid_candidate_samples,,,,,False
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,paired,76,Wall,invalid_candidate_samples,,,,,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,native,68,Forehead,no_group_with_minimum_distinct_ids,1,1,1,0.572708155519984,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,native,80,Cheek,no_group_with_minimum_distinct_ids,4,2,2,0.49935482506984996,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,native,52,Hair / forehead boundary,periodicity_below_minimum,12,4,7,0.36957251551906395,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,native,15,Background,concentration_below_minimum|periodicity_below_minimum|half_difference_above_maximum,54,39,47,0.15145957862304774,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,native,76,Wall,concentration_below_minimum|periodicity_below_minimum|half_difference_above_maximum,60,56,32,0.17130662754119663,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,paired,68,Forehead,no_group_with_minimum_distinct_ids,1,1,1,0.572708155519984,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,paired,80,Cheek,no_group_with_minimum_distinct_ids,4,2,2,0.49935482506984996,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,paired,52,Hair / forehead boundary,periodicity_below_minimum,12,4,7,0.36957251551906395,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,paired,15,Background,concentration_below_minimum|periodicity_below_minimum|half_difference_above_maximum,54,39,47,0.15145957862304774,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,paired,76,Wall,concentration_below_minimum|periodicity_below_minimum|half_difference_above_maximum,60,56,32,0.17130662754119663,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,native,68,Forehead,insufficient_disjoint_dominance|ambiguous_competing_groups,15,6,11,0.3823320896765279,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,native,80,Cheek,insufficient_disjoint_dominance|ambiguous_competing_groups,1,1,1,0.6191712059193648,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,native,52,Hair / forehead boundary,insufficient_disjoint_dominance|ambiguous_competing_groups,3,3,3,0.5059606009442492,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,native,15,Background,concentration_below_minimum|periodicity_below_minimum,50,11,15,0.3240829423607301,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,native,76,Wall,periodicity_below_minimum,21,18,10,0.38482231676145867,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,paired,68,Forehead,insufficient_disjoint_dominance|ambiguous_competing_groups,15,6,11,0.3823320896765279,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,paired,80,Cheek,insufficient_disjoint_dominance|ambiguous_competing_groups,1,1,1,0.6191712059193648,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,paired,52,Hair / forehead boundary,insufficient_disjoint_dominance|ambiguous_competing_groups,3,3,3,0.5059606009442492,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,paired,15,Background,concentration_below_minimum|periodicity_below_minimum,50,11,15,0.3240829423607301,False
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,paired,76,Wall,periodicity_below_minimum,21,18,10,0.38482231676145867,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,native,68,Forehead,half_difference_above_maximum,8,28,27,0.22869485124481392,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,native,80,Cheek,selected,1,2,2,0.448041598703579,True
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,native,52,Hair / forehead boundary,periodicity_below_minimum|half_difference_above_maximum,2,20,15,0.2795939333580169,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,native,15,Background,concentration_below_minimum|periodicity_below_minimum|half_difference_above_maximum,71,61,36,0.18181191121913556,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,native,76,Wall,concentration_below_minimum|periodicity_below_minimum|half_difference_above_maximum,65,65,65,0.13364493335985542,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,paired,68,Forehead,half_difference_above_maximum,8,28,27,0.22869485124481392,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,paired,80,Cheek,selected,1,2,2,0.448041598703579,True
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,paired,52,Hair / forehead boundary,periodicity_below_minimum|half_difference_above_maximum,2,20,15,0.2795939333580169,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,paired,15,Background,concentration_below_minimum|periodicity_below_minimum|half_difference_above_maximum,71,61,36,0.18181191121913556,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,paired,76,Wall,concentration_below_minimum|periodicity_below_minimum|half_difference_above_maximum,65,65,65,0.13364493335985542,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,native,68,Forehead,outside_selected_group,3,2,5,0.43171461277488565,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,native,80,Cheek,outside_selected_group,2,1,1,0.616279462679491,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,native,52,Hair / forehead boundary,half_difference_above_maximum,6,36,28,0.2582155137104204,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,native,15,Background,concentration_below_minimum|periodicity_below_minimum|half_difference_above_maximum,52,51,42,0.21821596899597856,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,native,76,Wall,periodicity_below_minimum|half_difference_above_maximum,30,59,47,0.2057026972812763,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,paired,68,Forehead,outside_selected_group,3,2,5,0.43171461277488565,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,paired,80,Cheek,outside_selected_group,2,1,1,0.616279462679491,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,paired,52,Hair / forehead boundary,half_difference_above_maximum,6,36,28,0.2582155137104204,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,paired,15,Background,concentration_below_minimum|periodicity_below_minimum|half_difference_above_maximum,52,51,42,0.21821596899597856,False
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,paired,76,Wall,periodicity_below_minimum|half_difference_above_maximum,30,59,47,0.2057026972812763,False

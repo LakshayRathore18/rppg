@@ -1,0 +1,2553 @@
+{
+  "unchanged": true,
+  "artifact_count": 632,
+  "stat_inventory": {
+    "stage1/frame_01.png": [
+      358441,
+      1796045511510564900
+    ],
+    "stage1/frame_02.png": [
+      357843,
+      1796045512444878200
+    ],
+    "stage1/frame_03.png": [
+      357586,
+      1796045513541231700
+    ],
+    "stage1/frame_04.png": [
+      358113,
+      1796045514725928300
+    ],
+    "stage1/frame_05.png": [
+      357268,
+      1796045516021083400
+    ],
+    "stage1/ground_truth_hr.png": [
+      42015,
+      1796045518251124000
+    ],
+    "stage1/ground_truth_ppg.png": [
+      205563,
+      1796045517771020900
+    ],
+    "stage1/ground_truth_ppg_10sec.png": [
+      109845,
+      1796045518612599900
+    ],
+    "stage1/metadata_summary.json": [
+      64481,
+      1796045520712695200
+    ],
+    "stage1/stage1_verification_report.md": [
+      21607,
+      1796045727057643000
+    ],
+    "stage2/first_frame.png": [
+      358441,
+      1796046738699807800
+    ],
+    "stage2/first_frame_adjacency.json": [
+      12359,
+      1796046738902838900
+    ],
+    "stage2/first_frame_boundaries.png": [
+      392393,
+      1796046738730751900
+    ],
+    "stage2/first_frame_ids.png": [
+      426896,
+      1796046738831905300
+    ],
+    "stage2/first_frame_labels.npy": [
+      1228928,
+      1796046738834913200
+    ],
+    "stage2/first_frame_regions.csv": [
+      21296,
+      1796046738900909400
+    ],
+    "stage2/first_frame_regions.png": [
+      55796,
+      1796046738787915800
+    ],
+    "stage2/parameter_study.csv": [
+      645,
+      1796046749051894700
+    ],
+    "stage2/samples/frame_0000_boundaries.png": [
+      392393,
+      1796046738934909900
+    ],
+    "stage2/samples/frame_0341_boundaries.png": [
+      392378,
+      1796046740303542700
+    ],
+    "stage2/samples/frame_0683_boundaries.png": [
+      392339,
+      1796046742639263300
+    ],
+    "stage2/samples/frame_1025_boundaries.png": [
+      392367,
+      1796046744852072600
+    ],
+    "stage2/samples/frame_1367_boundaries.png": [
+      392026,
+      1796046746661178300
+    ],
+    "stage2/segmentation_comparison.png": [
+      2131353,
+      1796046749031183400
+    ],
+    "stage2/stage2_summary.json": [
+      312528,
+      1796046919512011300
+    ],
+    "stage2/stage2_verification_report.md": [
+      17896,
+      1796047011572680600
+    ],
+    "stage3/candidate_matches.csv.gz": [
+      67078555,
+      1796050323913655500
+    ],
+    "stage3/debug/candidate_matches.csv.gz": [
+      7284528,
+      1796048231659334100
+    ],
+    "stage3/debug/frame_tracking_metrics.csv": [
+      49139,
+      1796048231659334100
+    ],
+    "stage3/debug/label_maps/chunk_000000_000049.npz": [
+      1006953,
+      1796048126144218900
+    ],
+    "stage3/debug/label_maps/chunk_000050_000099.npz": [
+      1014030,
+      1796048191098335300
+    ],
+    "stage3/debug/label_maps/chunk_000100_000149.npz": [
+      1019458,
+      1796048231270693600
+    ],
+    "stage3/debug/label_maps/manifest.json": [
+      23135,
+      1796048231661336700
+    ],
+    "stage3/debug/region_tracking_metadata.csv": [
+      6147691,
+      1796048231659334100
+    ],
+    "stage3/debug/samples/frame_0000_boundaries.png": [
+      392393,
+      1796048063252796500
+    ],
+    "stage3/debug/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796048063279797300
+    ],
+    "stage3/debug/samples/frame_0001_boundaries.png": [
+      392019,
+      1796048064544446400
+    ],
+    "stage3/debug/samples/frame_0001_fixed_ids.png": [
+      381953,
+      1796048064574450000
+    ],
+    "stage3/debug/samples/frame_0002_boundaries.png": [
+      392020,
+      1796048065854874300
+    ],
+    "stage3/debug/samples/frame_0002_fixed_ids.png": [
+      382243,
+      1796048065901968600
+    ],
+    "stage3/debug/samples/frame_0030_boundaries.png": [
+      391627,
+      1796048100425643000
+    ],
+    "stage3/debug/samples/frame_0030_fixed_ids.png": [
+      383343,
+      1796048100453799400
+    ],
+    "stage3/debug/samples/frame_0149_boundaries.png": [
+      392111,
+      1796048231614786000
+    ],
+    "stage3/debug/samples/frame_0149_fixed_ids.png": [
+      391662,
+      1796048231628704700
+    ],
+    "stage3/debug/temporal_superpixels.mp4": [
+      10129778,
+      1796048231657339600
+    ],
+    "stage3/debug/track_lifetimes.csv": [
+      234586,
+      1796048231688333600
+    ],
+    "stage3/debug/tracking_events.csv": [
+      1150458,
+      1796048231659334100
+    ],
+    "stage3/debug/verified/candidate_matches.csv.gz": [
+      7284528,
+      1796048477376986900
+    ],
+    "stage3/debug/verified/frame_tracking_metrics.csv": [
+      50673,
+      1796048477377998600
+    ],
+    "stage3/debug/verified/label_maps/chunk_000000_000049.npz": [
+      1006953,
+      1796048362180199400
+    ],
+    "stage3/debug/verified/label_maps/chunk_000050_000099.npz": [
+      1014030,
+      1796048415825866700
+    ],
+    "stage3/debug/verified/label_maps/chunk_000100_000149.npz": [
+      1019458,
+      1796048476854801200
+    ],
+    "stage3/debug/verified/label_maps/manifest.json": [
+      23135,
+      1796048477380954800
+    ],
+    "stage3/debug/verified/region_tracking_metadata.csv": [
+      6147691,
+      1796048477376986900
+    ],
+    "stage3/debug/verified/samples/frame_0000_boundaries.png": [
+      392393,
+      1796048297065269400
+    ],
+    "stage3/debug/verified/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796048297095887400
+    ],
+    "stage3/debug/verified/samples/frame_0001_boundaries.png": [
+      392019,
+      1796048298583255500
+    ],
+    "stage3/debug/verified/samples/frame_0001_fixed_ids.png": [
+      381953,
+      1796048298614791800
+    ],
+    "stage3/debug/verified/samples/frame_0002_boundaries.png": [
+      392020,
+      1796048300143524900
+    ],
+    "stage3/debug/verified/samples/frame_0002_fixed_ids.png": [
+      382243,
+      1796048300173524700
+    ],
+    "stage3/debug/verified/samples/frame_0030_boundaries.png": [
+      391627,
+      1796048336264598300
+    ],
+    "stage3/debug/verified/samples/frame_0030_fixed_ids.png": [
+      383343,
+      1796048336292028700
+    ],
+    "stage3/debug/verified/samples/frame_0149_boundaries.png": [
+      392111,
+      1796048477330844700
+    ],
+    "stage3/debug/verified/samples/frame_0149_fixed_ids.png": [
+      391662,
+      1796048477357841600
+    ],
+    "stage3/debug/verified/samples/motion_0041_boundaries.png": [
+      391794,
+      1796048496969200500
+    ],
+    "stage3/debug/verified/samples/motion_0041_fixed_ids.png": [
+      385107,
+      1796048497002040700
+    ],
+    "stage3/debug/verified/samples/motion_0042_boundaries.png": [
+      390934,
+      1796048497147152200
+    ],
+    "stage3/debug/verified/samples/motion_0042_fixed_ids.png": [
+      384633,
+      1796048497176387200
+    ],
+    "stage3/debug/verified/samples/motion_0043_boundaries.png": [
+      392575,
+      1796048497300823500
+    ],
+    "stage3/debug/verified/samples/motion_0043_fixed_ids.png": [
+      385701,
+      1796048497332898500
+    ],
+    "stage3/debug/verified/samples/motion_0086_boundaries.png": [
+      392176,
+      1796048498088682600
+    ],
+    "stage3/debug/verified/samples/motion_0086_fixed_ids.png": [
+      386447,
+      1796048498114638700
+    ],
+    "stage3/debug/verified/samples/motion_0087_boundaries.png": [
+      391647,
+      1796048498214476300
+    ],
+    "stage3/debug/verified/samples/motion_0087_fixed_ids.png": [
+      385772,
+      1796048498243931200
+    ],
+    "stage3/debug/verified/samples/motion_0088_boundaries.png": [
+      393317,
+      1796048498348925900
+    ],
+    "stage3/debug/verified/samples/motion_0088_fixed_ids.png": [
+      386228,
+      1796048498389063500
+    ],
+    "stage3/debug/verified/samples/motion_episode_01_triplet.png": [
+      1153213,
+      1796048498533791700
+    ],
+    "stage3/debug/verified/samples/motion_episode_02_triplet.png": [
+      1150704,
+      1796048498617770300
+    ],
+    "stage3/debug/verified/stage3_summary.json": [
+      50900,
+      1796048506367887400
+    ],
+    "stage3/debug/verified/stage3_verification_report.md": [
+      22015,
+      1796049371376236900
+    ],
+    "stage3/debug/verified/temporal_superpixels.mp4": [
+      10129778,
+      1796048477371808400
+    ],
+    "stage3/debug/verified/track_lifetimes.csv": [
+      234586,
+      1796048477436267100
+    ],
+    "stage3/debug/verified/track_persistence.png": [
+      51591,
+      1796048504032716100
+    ],
+    "stage3/debug/verified/tracking_events.csv": [
+      1150458,
+      1796048477376986900
+    ],
+    "stage3/debug/verified/tracking_statistics.png": [
+      233536,
+      1796048503315187100
+    ],
+    "stage3/frame_tracking_metrics.csv": [
+      588094,
+      1796050546527728400
+    ],
+    "stage3/label_maps/chunk_000000_000049.npz": [
+      1006953,
+      1796048643382886000
+    ],
+    "stage3/label_maps/chunk_000050_000099.npz": [
+      1014030,
+      1796048701155184100
+    ],
+    "stage3/label_maps/chunk_000100_000149.npz": [
+      1019458,
+      1796048765620826200
+    ],
+    "stage3/label_maps/chunk_000150_000199.npz": [
+      1011624,
+      1796048829259334100
+    ],
+    "stage3/label_maps/chunk_000200_000249.npz": [
+      1019933,
+      1796048893583920400
+    ],
+    "stage3/label_maps/chunk_000250_000299.npz": [
+      1015850,
+      1796048955529549100
+    ],
+    "stage3/label_maps/chunk_000300_000349.npz": [
+      1009834,
+      1796049016947077800
+    ],
+    "stage3/label_maps/chunk_000350_000399.npz": [
+      1015647,
+      1796049081776513700
+    ],
+    "stage3/label_maps/chunk_000400_000449.npz": [
+      1011516,
+      1796049146398844500
+    ],
+    "stage3/label_maps/chunk_000450_000499.npz": [
+      1017095,
+      1796049210886437700
+    ],
+    "stage3/label_maps/chunk_000500_000549.npz": [
+      1013690,
+      1796049273759375800
+    ],
+    "stage3/label_maps/chunk_000550_000599.npz": [
+      1013975,
+      1796049336478764100
+    ],
+    "stage3/label_maps/chunk_000600_000649.npz": [
+      1010643,
+      1796049408254788800
+    ],
+    "stage3/label_maps/chunk_000650_000699.npz": [
+      1007898,
+      1796049473596667500
+    ],
+    "stage3/label_maps/chunk_000700_000749.npz": [
+      1011328,
+      1796049537106682400
+    ],
+    "stage3/label_maps/chunk_000750_000799.npz": [
+      1005235,
+      1796049600265256200
+    ],
+    "stage3/label_maps/chunk_000800_000849.npz": [
+      1017992,
+      1796049664026146200
+    ],
+    "stage3/label_maps/chunk_000850_000899.npz": [
+      1010624,
+      1796049726602503100
+    ],
+    "stage3/label_maps/chunk_000900_000949.npz": [
+      1012042,
+      1796049790200180100
+    ],
+    "stage3/label_maps/chunk_000950_000999.npz": [
+      1011166,
+      1796049853031703000
+    ],
+    "stage3/label_maps/chunk_001000_001049.npz": [
+      1006715,
+      1796049915022379900
+    ],
+    "stage3/label_maps/chunk_001050_001099.npz": [
+      1008846,
+      1796049977797593300
+    ],
+    "stage3/label_maps/chunk_001100_001149.npz": [
+      1014699,
+      1796050041369934700
+    ],
+    "stage3/label_maps/chunk_001150_001199.npz": [
+      1008772,
+      1796050103873315800
+    ],
+    "stage3/label_maps/chunk_001200_001249.npz": [
+      1014691,
+      1796050170176387100
+    ],
+    "stage3/label_maps/chunk_001250_001299.npz": [
+      1010381,
+      1796050232330312500
+    ],
+    "stage3/label_maps/chunk_001300_001349.npz": [
+      1017082,
+      1796050300670625700
+    ],
+    "stage3/label_maps/chunk_001350_001367.npz": [
+      366106,
+      1796050324354632300
+    ],
+    "stage3/label_maps/manifest.json": [
+      209677,
+      1796050324531262300
+    ],
+    "stage3/region_tracking_metadata.csv": [
+      56978082,
+      1796050323914655400
+    ],
+    "stage3/samples/frame_0000_boundaries.png": [
+      392393,
+      1796048578212875200
+    ],
+    "stage3/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796048578239361100
+    ],
+    "stage3/samples/frame_0001_boundaries.png": [
+      392019,
+      1796048579538487700
+    ],
+    "stage3/samples/frame_0001_fixed_ids.png": [
+      381953,
+      1796048579567820200
+    ],
+    "stage3/samples/frame_0002_boundaries.png": [
+      392020,
+      1796048580927494400
+    ],
+    "stage3/samples/frame_0002_fixed_ids.png": [
+      382243,
+      1796048580965171600
+    ],
+    "stage3/samples/frame_0030_boundaries.png": [
+      391627,
+      1796048618187978100
+    ],
+    "stage3/samples/frame_0030_fixed_ids.png": [
+      383343,
+      1796048618214966900
+    ],
+    "stage3/samples/frame_0149_boundaries.png": [
+      392111,
+      1796048766124029700
+    ],
+    "stage3/samples/frame_0149_fixed_ids.png": [
+      391662,
+      1796048766154006600
+    ],
+    "stage3/samples/frame_0341_boundaries.png": [
+      392378,
+      1796049005657036300
+    ],
+    "stage3/samples/frame_0341_fixed_ids.png": [
+      391652,
+      1796049005683107200
+    ],
+    "stage3/samples/frame_0683_boundaries.png": [
+      392339,
+      1796049449946865700
+    ],
+    "stage3/samples/frame_0683_fixed_ids.png": [
+      392889,
+      1796049449974849900
+    ],
+    "stage3/samples/frame_1025_boundaries.png": [
+      392367,
+      1796049884860573100
+    ],
+    "stage3/samples/frame_1025_fixed_ids.png": [
+      391854,
+      1796049884887652200
+    ],
+    "stage3/samples/frame_1367_boundaries.png": [
+      392026,
+      1796050323821551600
+    ],
+    "stage3/samples/frame_1367_fixed_ids.png": [
+      397378,
+      1796050323855475600
+    ],
+    "stage3/samples/motion_0750_boundaries.png": [
+      392615,
+      1796050512115725300
+    ],
+    "stage3/samples/motion_0750_fixed_ids.png": [
+      392463,
+      1796050512142721600
+    ],
+    "stage3/samples/motion_0751_boundaries.png": [
+      391391,
+      1796050512252490900
+    ],
+    "stage3/samples/motion_0751_fixed_ids.png": [
+      392222,
+      1796050512280892900
+    ],
+    "stage3/samples/motion_0752_boundaries.png": [
+      391716,
+      1796050512392540800
+    ],
+    "stage3/samples/motion_0752_fixed_ids.png": [
+      392127,
+      1796050512422536700
+    ],
+    "stage3/samples/motion_0782_boundaries.png": [
+      392379,
+      1796050513066874100
+    ],
+    "stage3/samples/motion_0782_fixed_ids.png": [
+      391678,
+      1796050513098236900
+    ],
+    "stage3/samples/motion_0783_boundaries.png": [
+      392736,
+      1796050513205945200
+    ],
+    "stage3/samples/motion_0783_fixed_ids.png": [
+      393819,
+      1796050513234106300
+    ],
+    "stage3/samples/motion_0784_boundaries.png": [
+      390503,
+      1796050513348199200
+    ],
+    "stage3/samples/motion_0784_fixed_ids.png": [
+      390872,
+      1796050513378279700
+    ],
+    "stage3/samples/motion_episode_01_triplet.png": [
+      1171647,
+      1796050513512577400
+    ],
+    "stage3/samples/motion_episode_02_triplet.png": [
+      1171260,
+      1796050513596284200
+    ],
+    "stage3/stage3_summary.json": [
+      304213,
+      1796051116099032000
+    ],
+    "stage3/stage3_verification_report.md": [
+      32054,
+      1796051116101038000
+    ],
+    "stage3/temporal_superpixels.mp4": [
+      91965802,
+      1796050323904163500
+    ],
+    "stage3/test_results.txt": [
+      6006,
+      1796049354729159900
+    ],
+    "stage3/track_lifetimes.csv": [
+      2020778,
+      1796050325046768100
+    ],
+    "stage3/track_persistence.png": [
+      52587,
+      1796050520431308500
+    ],
+    "stage3/tracking_events.csv": [
+      10517365,
+      1796050323914655400
+    ],
+    "stage3/tracking_statistics.png": [
+      283997,
+      1796050519686190800
+    ],
+    "stage3_1/benchmarks150_20261201/benchmark_comparison.csv": [
+      3860,
+      1796134619648963200
+    ],
+    "stage3_1/benchmarks150_20261201/benchmark_comparison.md": [
+      1970,
+      1796134641117262600
+    ],
+    "stage3_1/benchmarks150_20261201/benchmark_comparison.png": [
+      125925,
+      1796134620490104900
+    ],
+    "stage3_1/benchmarks150_20261201/benchmark_runs.json": [
+      120696,
+      1796134621653390200
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/frame_tracking_metrics.csv": [
+      26119,
+      1796133301829317200
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/initial_labels.npy": [
+      1228928,
+      1796133097775296000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/chunk_000000_000024.npz": [
+      502280,
+      1796133129993770300
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/chunk_000025_000049.npz": [
+      505637,
+      1796133164673669200
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/chunk_000050_000074.npz": [
+      507795,
+      1796133199068468300
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/chunk_000075_000099.npz": [
+      507190,
+      1796133232786519100
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/chunk_000100_000124.npz": [
+      510741,
+      1796133266184223800
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/chunk_000125_000149.npz": [
+      509646,
+      1796133300605251100
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/manifest.json": [
+      24652,
+      1796133301818817500
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/region_tracking_metadata.csv": [
+      7667888,
+      1796133300018938000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/run_summary.json": [
+      13287,
+      1796133323048201400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/samples/frame_0000_boundaries.png": [
+      392393,
+      1796133098551034600
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796133098581154000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/samples/frame_0000_validity.png": [
+      1159,
+      1796133098586157800
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/samples/frame_0149_boundaries.png": [
+      392111,
+      1796133301780442400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/samples/frame_0149_fixed_ids.png": [
+      391662,
+      1796133301806680500
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/samples/frame_0149_validity.png": [
+      17846,
+      1796133301812799900
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/track_lifetimes.csv": [
+      234280,
+      1796133301883290000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/tracking_events.csv": [
+      995025,
+      1796133301828333400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/chunk_000000_000024.npz": [
+      529647,
+      1796133130986274400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/chunk_000025_000049.npz": [
+      561452,
+      1796133165654355100
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/chunk_000050_000074.npz": [
+      567562,
+      1796133200121988000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/chunk_000075_000099.npz": [
+      558832,
+      1796133233769913900
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/chunk_000100_000124.npz": [
+      558201,
+      1796133267059838900
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/chunk_000125_000149.npz": [
+      556248,
+      1796133301511578800
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/manifest.json": [
+      24652,
+      1796133301821298700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1_execution.txt": [
+      1533,
+      1796133323068200700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1_telemetry.json": [
+      135067,
+      1796133323252832100
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/frame_tracking_metrics.csv": [
+      22641,
+      1796134059037170200
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/initial_labels.npy": [
+      1228928,
+      1796133896702493200
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/chunk_000000_000024.npz": [
+      512841,
+      1796133923245012900
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/chunk_000025_000049.npz": [
+      511383,
+      1796133950688967700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/chunk_000050_000074.npz": [
+      518557,
+      1796133978367323000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/chunk_000075_000099.npz": [
+      515956,
+      1796134000179721400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/chunk_000100_000124.npz": [
+      518928,
+      1796134030172956800
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/chunk_000125_000149.npz": [
+      528168,
+      1796134057988123400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/manifest.json": [
+      24652,
+      1796134059020613400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/region_tracking_metadata.csv": [
+      8699668,
+      1796134059033862200
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/run_summary.json": [
+      13011,
+      1796134085664406600
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/samples/frame_0000_boundaries.png": [
+      392393,
+      1796133897444356100
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796133897491045200
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/samples/frame_0000_validity.png": [
+      1159,
+      1796133897496110700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/samples/frame_0149_boundaries.png": [
+      389520,
+      1796134058976316500
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/samples/frame_0149_fixed_ids.png": [
+      412763,
+      1796134059012617000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/samples/frame_0149_validity.png": [
+      1650,
+      1796134059016618300
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/track_lifetimes.csv": [
+      1138761,
+      1796134059306852300
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/tracking_events.csv": [
+      1163105,
+      1796134059032851800
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/chunk_000000_000024.npz": [
+      110860,
+      1796133924155240600
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/chunk_000025_000049.npz": [
+      134405,
+      1796133951251004500
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/chunk_000050_000074.npz": [
+      134146,
+      1796133978992445000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/chunk_000075_000099.npz": [
+      136076,
+      1796134000904061800
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/chunk_000100_000124.npz": [
+      133584,
+      1796134030834312100
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/chunk_000125_000149.npz": [
+      113387,
+      1796134058699836200
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/manifest.json": [
+      24651,
+      1796134059022623600
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1_execution.txt": [
+      1301,
+      1796134085686823300
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1_telemetry.json": [
+      113331,
+      1796134085912207500
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/frame_tracking_metrics.csv": [
+      22759,
+      1796134428592997400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/initial_labels.npy": [
+      1228928,
+      1796134263646068600
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/chunk_000000_000024.npz": [
+      511976,
+      1796134289843423000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/chunk_000025_000049.npz": [
+      511484,
+      1796134316334383900
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/chunk_000050_000074.npz": [
+      519373,
+      1796134345137567200
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/chunk_000075_000099.npz": [
+      514956,
+      1796134372205259000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/chunk_000100_000124.npz": [
+      517569,
+      1796134400467021400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/chunk_000125_000149.npz": [
+      524478,
+      1796134427825122000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/manifest.json": [
+      24652,
+      1796134428552843400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/region_tracking_metadata.csv": [
+      8814953,
+      1796134428592997400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/run_summary.json": [
+      12956,
+      1796134448242101700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/samples/frame_0000_boundaries.png": [
+      392393,
+      1796134264409762000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796134264437738500
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/samples/frame_0000_validity.png": [
+      1159,
+      1796134264442758900
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/samples/frame_0149_boundaries.png": [
+      392111,
+      1796134428515676900
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/samples/frame_0149_fixed_ids.png": [
+      387955,
+      1796134428538757400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/samples/frame_0149_validity.png": [
+      17424,
+      1796134428544837200
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/track_lifetimes.csv": [
+      1136902,
+      1796134428785477900
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/tracking_events.csv": [
+      1129598,
+      1796134428591986700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/chunk_000000_000024.npz": [
+      87875,
+      1796134290454808200
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/chunk_000025_000049.npz": [
+      113063,
+      1796134316971508300
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/chunk_000050_000074.npz": [
+      111494,
+      1796134345871421400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/chunk_000075_000099.npz": [
+      114618,
+      1796134372915711900
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/chunk_000100_000124.npz": [
+      91233,
+      1796134401121737000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/chunk_000125_000149.npz": [
+      132615,
+      1796134428305062100
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/manifest.json": [
+      24649,
+      1796134428555927300
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1_execution.txt": [
+      1301,
+      1796134448264596900
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1_telemetry.json": [
+      110407,
+      1796134448416227500
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/frame_tracking_metrics.csv": [
+      22671,
+      1796133704833834700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/initial_labels.npy": [
+      1228928,
+      1796133533860888300
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/chunk_000000_000024.npz": [
+      512280,
+      1796133560658424700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/chunk_000025_000049.npz": [
+      511142,
+      1796133588168202800
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/chunk_000050_000074.npz": [
+      517471,
+      1796133616464222700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/chunk_000075_000099.npz": [
+      514528,
+      1796133645033907600
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/chunk_000100_000124.npz": [
+      514847,
+      1796133675190391500
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/chunk_000125_000149.npz": [
+      519528,
+      1796133703610049400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/manifest.json": [
+      24652,
+      1796133704766704600
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/region_tracking_metadata.csv": [
+      7974446,
+      1796133704833834700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/run_summary.json": [
+      12989,
+      1796133730033956400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/samples/frame_0000_boundaries.png": [
+      392393,
+      1796133534642346000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796133534669801300
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/samples/frame_0000_validity.png": [
+      1159,
+      1796133534674814400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/samples/frame_0149_boundaries.png": [
+      392111,
+      1796133704703533600
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/samples/frame_0149_fixed_ids.png": [
+      390182,
+      1796133704751527000
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/samples/frame_0149_validity.png": [
+      17742,
+      1796133704760531500
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/track_lifetimes.csv": [
+      995126,
+      1796133705126754400
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/tracking_events.csv": [
+      1118382,
+      1796133704832831200
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/chunk_000000_000024.npz": [
+      153919,
+      1796133561414872800
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/chunk_000025_000049.npz": [
+      178304,
+      1796133588946438600
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/chunk_000050_000074.npz": [
+      177266,
+      1796133617219281600
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/chunk_000075_000099.npz": [
+      178403,
+      1796133645721333700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/chunk_000100_000124.npz": [
+      176916,
+      1796133675892698700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/chunk_000125_000149.npz": [
+      195580,
+      1796133704381086700
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/manifest.json": [
+      24652,
+      1796133704772267600
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1_execution.txt": [
+      1401,
+      1796133730055700800
+    ],
+    "stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1_telemetry.json": [
+      116817,
+      1796133730398258200
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/frame_tracking_metrics.csv": [
+      26067,
+      1796133506261771600
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/initial_labels.npy": [
+      1228928,
+      1796133332722540900
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/chunk_000000_000024.npz": [
+      503441,
+      1796133358631530400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/chunk_000025_000049.npz": [
+      506160,
+      1796133389047823800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/chunk_000050_000074.npz": [
+      507506,
+      1796133418431907500
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/chunk_000075_000099.npz": [
+      507009,
+      1796133448245646500
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/chunk_000100_000124.npz": [
+      510269,
+      1796133477325600100
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/chunk_000125_000149.npz": [
+      509726,
+      1796133504052232100
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/manifest.json": [
+      24652,
+      1796133506225766700
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/region_tracking_metadata.csv": [
+      7690653,
+      1796133506261771600
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/run_summary.json": [
+      13609,
+      1796133527485357900
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/samples/frame_0000_boundaries.png": [
+      392393,
+      1796133333064876400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796133333094144500
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/samples/frame_0000_validity.png": [
+      1159,
+      1796133333098217000
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/samples/frame_0149_boundaries.png": [
+      392111,
+      1796133505904157700
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/samples/frame_0149_fixed_ids.png": [
+      391340,
+      1796133506217775600
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/samples/frame_0149_validity.png": [
+      17789,
+      1796133506222773500
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/track_lifetimes.csv": [
+      234619,
+      1796133506315775600
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/tracking_events.csv": [
+      995197,
+      1796133506261771600
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/chunk_000000_000024.npz": [
+      529695,
+      1796133359535319800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/chunk_000025_000049.npz": [
+      561475,
+      1796133390044878800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/chunk_000050_000074.npz": [
+      567442,
+      1796133419320290600
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/chunk_000075_000099.npz": [
+      558991,
+      1796133449265353700
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/chunk_000100_000124.npz": [
+      558044,
+      1796133478272251500
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/chunk_000125_000149.npz": [
+      556178,
+      1796133505471745700
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/manifest.json": [
+      24652,
+      1796133506228770900
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1_execution.txt": [
+      1537,
+      1796133527516247900
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1_telemetry.json": [
+      117703,
+      1796133527913866100
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/frame_tracking_metrics.csv": [
+      22619,
+      1796134229880098300
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/initial_labels.npy": [
+      1228928,
+      1796134093101136700
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/chunk_000000_000024.npz": [
+      513019,
+      1796134114061936000
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/chunk_000025_000049.npz": [
+      515304,
+      1796134137145525700
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/chunk_000050_000074.npz": [
+      519866,
+      1796134159662307100
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/chunk_000075_000099.npz": [
+      517492,
+      1796134182334913400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/chunk_000100_000124.npz": [
+      515688,
+      1796134205103153300
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/chunk_000125_000149.npz": [
+      520321,
+      1796134228875778200
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/manifest.json": [
+      24652,
+      1796134229867176100
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/region_tracking_metadata.csv": [
+      8700354,
+      1796134229880098300
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/run_summary.json": [
+      13220,
+      1796134256653373300
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/samples/frame_0000_boundaries.png": [
+      392393,
+      1796134093419060100
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796134093464152400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/samples/frame_0000_validity.png": [
+      1159,
+      1796134093469094500
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/samples/frame_0149_boundaries.png": [
+      392111,
+      1796134229822101800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/samples/frame_0149_fixed_ids.png": [
+      389141,
+      1796134229856175300
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/samples/frame_0149_validity.png": [
+      17472,
+      1796134229862189100
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/track_lifetimes.csv": [
+      1133578,
+      1796134230195698400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/tracking_events.csv": [
+      1158846,
+      1796134229879098400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/chunk_000000_000024.npz": [
+      110629,
+      1796134114709423300
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/chunk_000025_000049.npz": [
+      113766,
+      1796134137858914600
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/chunk_000050_000074.npz": [
+      135607,
+      1796134160448637300
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/chunk_000075_000099.npz": [
+      138684,
+      1796134183008903900
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/chunk_000100_000124.npz": [
+      114502,
+      1796134205777982400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/chunk_000125_000149.npz": [
+      131948,
+      1796134229540919400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/manifest.json": [
+      24651,
+      1796134229870179400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1_execution.txt": [
+      1327,
+      1796134256685289100
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1_telemetry.json": [
+      97918,
+      1796134256924250500
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/frame_tracking_metrics.csv": [
+      22685,
+      1796134590951714000
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/initial_labels.npy": [
+      1228928,
+      1796134455330816900
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/chunk_000000_000024.npz": [
+      512379,
+      1796134475424720500
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/chunk_000025_000049.npz": [
+      512134,
+      1796134498572459900
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/chunk_000050_000074.npz": [
+      513444,
+      1796134520881019600
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/chunk_000075_000099.npz": [
+      512029,
+      1796134544054380200
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/chunk_000100_000124.npz": [
+      521243,
+      1796134566579776700
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/chunk_000125_000149.npz": [
+      523782,
+      1796134589612029000
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/manifest.json": [
+      24652,
+      1796134590898907400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/region_tracking_metadata.csv": [
+      9025900,
+      1796134590951714000
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/run_summary.json": [
+      13215,
+      1796134619254702000
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/samples/frame_0000_boundaries.png": [
+      392393,
+      1796134455686244800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796134455711999500
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/samples/frame_0000_validity.png": [
+      1159,
+      1796134455716311100
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/samples/frame_0149_boundaries.png": [
+      389625,
+      1796134590845677800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/samples/frame_0149_fixed_ids.png": [
+      409815,
+      1796134590873689500
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/samples/frame_0149_validity.png": [
+      1675,
+      1796134590877639200
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/track_lifetimes.csv": [
+      1162206,
+      1796134591287400900
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/tracking_events.csv": [
+      1133898,
+      1796134590949533800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/chunk_000000_000024.npz": [
+      88217,
+      1796134476055072800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/chunk_000025_000049.npz": [
+      113711,
+      1796134499223712400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/chunk_000050_000074.npz": [
+      113077,
+      1796134521528005800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/chunk_000075_000099.npz": [
+      91412,
+      1796134544719558900
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/chunk_000100_000124.npz": [
+      112738,
+      1796134567283512300
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/chunk_000125_000149.npz": [
+      112645,
+      1796134590576717800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/manifest.json": [
+      24649,
+      1796134590901866900
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1_execution.txt": [
+      1247,
+      1796134619298403400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1_telemetry.json": [
+      97154,
+      1796134619620433300
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/frame_tracking_metrics.csv": [
+      22669,
+      1796133864499870700
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/initial_labels.npy": [
+      1228928,
+      1796133735020754800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/chunk_000000_000024.npz": [
+      512529,
+      1796133746156574200
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/chunk_000025_000049.npz": [
+      511623,
+      1796133764814996800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/chunk_000050_000074.npz": [
+      517586,
+      1796133789369147400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/chunk_000075_000099.npz": [
+      514234,
+      1796133814080176200
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/chunk_000100_000124.npz": [
+      515162,
+      1796133838087116700
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/chunk_000125_000149.npz": [
+      519566,
+      1796133863283400800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/manifest.json": [
+      24652,
+      1796133864460542400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/region_tracking_metadata.csv": [
+      8025249,
+      1796133864499870700
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/run_summary.json": [
+      13185,
+      1796133889701503100
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/samples/frame_0000_boundaries.png": [
+      392393,
+      1796133735255247800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796133735270254700
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/samples/frame_0000_validity.png": [
+      1159,
+      1796133735273257800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/samples/frame_0149_boundaries.png": [
+      392111,
+      1796133864400442300
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/samples/frame_0149_fixed_ids.png": [
+      390360,
+      1796133864428533900
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/samples/frame_0149_validity.png": [
+      17626,
+      1796133864454544900
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/track_lifetimes.csv": [
+      1001999,
+      1796133864751196300
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/tracking_events.csv": [
+      1125853,
+      1796133864498874000
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/chunk_000000_000024.npz": [
+      153737,
+      1796133746648580400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/chunk_000025_000049.npz": [
+      178526,
+      1796133765600731200
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/chunk_000050_000074.npz": [
+      177818,
+      1796133790091583500
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/chunk_000075_000099.npz": [
+      179140,
+      1796133814770201300
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/chunk_000100_000124.npz": [
+      176846,
+      1796133838793609800
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/chunk_000125_000149.npz": [
+      195971,
+      1796133864122699100
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/manifest.json": [
+      24652,
+      1796133864464547400
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1_execution.txt": [
+      1404,
+      1796133889731004200
+    ],
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1_telemetry.json": [
+      93290,
+      1796133890106905000
+    ],
+    "stage3_1/benchmarks150_20261201/fragmentation_detail.json": [
+      2017,
+      1796134641073332700
+    ],
+    "stage3_1/benchmarks150_20261201/selected_configuration.json": [
+      233,
+      1796134641121258900
+    ],
+    "stage3_1/benchmarks150_20261201/stage3_preservation_after.json": [
+      40,
+      1796134638872414400
+    ],
+    "stage3_1/benchmarks150_20261201/stage3_preservation_before.json": [
+      16887,
+      1796133077315548100
+    ],
+    "stage3_1/benchmarks150_20261201/tracking_stability_comparison.png": [
+      144559,
+      1796134621646388500
+    ],
+    "stage3_1/cpu_development_smoke/frame_tracking_metrics.csv": [
+      942,
+      1796053431805292400
+    ],
+    "stage3_1/cpu_development_smoke/initial_labels.npy": [
+      1228928,
+      1796053424748098200
+    ],
+    "stage3_1/cpu_development_smoke/label_maps/chunk_000000_000004.npz": [
+      102241,
+      1796053430734348900
+    ],
+    "stage3_1/cpu_development_smoke/label_maps/manifest.json": [
+      1527,
+      1796053430899977700
+    ],
+    "stage3_1/cpu_development_smoke/region_tracking_metadata.csv": [
+      233266,
+      1796053431805292400
+    ],
+    "stage3_1/cpu_development_smoke/run_summary.json": [
+      10231,
+      1796053450189410600
+    ],
+    "stage3_1/cpu_development_smoke/samples/frame_0000_boundaries.png": [
+      392393,
+      1796053427335390000
+    ],
+    "stage3_1/cpu_development_smoke/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796053427355463600
+    ],
+    "stage3_1/cpu_development_smoke/samples/frame_0000_validity.png": [
+      1159,
+      1796053427411386700
+    ],
+    "stage3_1/cpu_development_smoke/samples/frame_0001_boundaries.png": [
+      391442,
+      1796053428437562400
+    ],
+    "stage3_1/cpu_development_smoke/samples/frame_0001_fixed_ids.png": [
+      390202,
+      1796053428545079600
+    ],
+    "stage3_1/cpu_development_smoke/samples/frame_0001_validity.png": [
+      1653,
+      1796053428547074400
+    ],
+    "stage3_1/cpu_development_smoke/samples/frame_0002_boundaries.png": [
+      390550,
+      1796053429073271200
+    ],
+    "stage3_1/cpu_development_smoke/samples/frame_0002_fixed_ids.png": [
+      391275,
+      1796053429090270100
+    ],
+    "stage3_1/cpu_development_smoke/samples/frame_0002_validity.png": [
+      1641,
+      1796053429092269500
+    ],
+    "stage3_1/cpu_development_smoke/samples/frame_0004_boundaries.png": [
+      389351,
+      1796053430225606200
+    ],
+    "stage3_1/cpu_development_smoke/samples/frame_0004_fixed_ids.png": [
+      399504,
+      1796053430251724600
+    ],
+    "stage3_1/cpu_development_smoke/samples/frame_0004_validity.png": [
+      1642,
+      1796053430253720000
+    ],
+    "stage3_1/cpu_development_smoke/track_lifetimes.csv": [
+      48315,
+      1796053431815289400
+    ],
+    "stage3_1/cpu_development_smoke/tracking_events.csv": [
+      30814,
+      1796053431805292400
+    ],
+    "stage3_1/cpu_development_smoke/validity_maps/chunk_000000_000004.npz": [
+      13381,
+      1796053430942978300
+    ],
+    "stage3_1/cpu_development_smoke/validity_maps/manifest.json": [
+      1525,
+      1796053430983980500
+    ],
+    "stage3_1/cuda_kernel_smoke.json": [
+      27021,
+      1796131339056672600
+    ],
+    "stage3_1/cuda_tracking_smoke/frame_tracking_metrics.csv": [
+      1889,
+      1796131366362902300
+    ],
+    "stage3_1/cuda_tracking_smoke/initial_labels.npy": [
+      1228928,
+      1796131355598734500
+    ],
+    "stage3_1/cuda_tracking_smoke/label_maps/chunk_000000_000009.npz": [
+      201221,
+      1796131365776222300
+    ],
+    "stage3_1/cuda_tracking_smoke/label_maps/manifest.json": [
+      2224,
+      1796131365886148000
+    ],
+    "stage3_1/cuda_tracking_smoke/region_tracking_metadata.csv": [
+      470722,
+      1796131366361890200
+    ],
+    "stage3_1/cuda_tracking_smoke/run_summary.json": [
+      11450,
+      1796131369903547500
+    ],
+    "stage3_1/cuda_tracking_smoke/samples/frame_0000_boundaries.png": [
+      392393,
+      1796131355915144700
+    ],
+    "stage3_1/cuda_tracking_smoke/samples/frame_0000_fixed_ids.png": [
+      381872,
+      1796131355945445400
+    ],
+    "stage3_1/cuda_tracking_smoke/samples/frame_0000_validity.png": [
+      1159,
+      1796131355949446900
+    ],
+    "stage3_1/cuda_tracking_smoke/samples/frame_0001_boundaries.png": [
+      392019,
+      1796131357003105600
+    ],
+    "stage3_1/cuda_tracking_smoke/samples/frame_0001_fixed_ids.png": [
+      381953,
+      1796131357040148400
+    ],
+    "stage3_1/cuda_tracking_smoke/samples/frame_0001_validity.png": [
+      16505,
+      1796131357046219700
+    ],
+    "stage3_1/cuda_tracking_smoke/samples/frame_0002_boundaries.png": [
+      392020,
+      1796131358051602900
+    ],
+    "stage3_1/cuda_tracking_smoke/samples/frame_0002_fixed_ids.png": [
+      382243,
+      1796131358078326500
+    ],
+    "stage3_1/cuda_tracking_smoke/samples/frame_0002_validity.png": [
+      16683,
+      1796131358083713600
+    ],
+    "stage3_1/cuda_tracking_smoke/samples/frame_0009_boundaries.png": [
+      393166,
+      1796131365488839600
+    ],
+    "stage3_1/cuda_tracking_smoke/samples/frame_0009_fixed_ids.png": [
+      385042,
+      1796131365518944900
+    ],
+    "stage3_1/cuda_tracking_smoke/samples/frame_0009_validity.png": [
+      16823,
+      1796131365541935700
+    ],
+    "stage3_1/cuda_tracking_smoke/track_lifetimes.csv": [
+      35766,
+      1796131366373977600
+    ],
+    "stage3_1/cuda_tracking_smoke/tracking_events.csv": [
+      76840,
+      1796131366361890200
+    ],
+    "stage3_1/cuda_tracking_smoke/validity_maps/chunk_000000_000009.npz": [
+      201514,
+      1796131366196098700
+    ],
+    "stage3_1/cuda_tracking_smoke/validity_maps/manifest.json": [
+      2224,
+      1796131366305785100
+    ],
+    "stage3_1/gpu_diagnostics.json": [
+      13792,
+      1796052488971880400
+    ],
+    "stage3_1/gpu_diagnostics.txt": [
+      13792,
+      1796052488972879700
+    ],
+    "stage3_1/gpu_ready_check/gpu_diagnostics.json": [
+      40976,
+      1796131439842129800
+    ],
+    "stage3_1/gpu_ready_check/gpu_diagnostics.txt": [
+      40976,
+      1796131439843119700
+    ],
+    "stage3_1/preservation_checks.json": [
+      6511,
+      1796052601054972900
+    ],
+    "stage3_1/setup/build.log": [
+      43070,
+      1796131186215293100
+    ],
+    "stage3_1/setup/build_conda_header_path_error.log": [
+      564748,
+      1796057082986828600
+    ],
+    "stage3_1/setup/build_host_environment_error.log": [
+      14732,
+      1796053785491751200
+    ],
+    "stage3_1/setup/build_mixed_assembler_error.log": [
+      101464,
+      1796056385391006200
+    ],
+    "stage3_1/setup/compiler_package_provenance.json": [
+      841,
+      1796056357476946700
+    ],
+    "stage3_1/setup/compiler_script_repair.json": [
+      1037,
+      1796056111534868700
+    ],
+    "stage3_1/setup/configure.log": [
+      46308,
+      1796056607713527700
+    ],
+    "stage3_1/setup/configure_path_error.log": [
+      9454,
+      1796053621706378000
+    ],
+    "stage3_1/setup/configure_python_path_error.log": [
+      20634,
+      1796053674447590700
+    ],
+    "stage3_1/setup/cpu_diagnostics_20261201/gpu_diagnostics.json": [
+      13911,
+      1796130741590688800
+    ],
+    "stage3_1/setup/cpu_diagnostics_20261201/gpu_diagnostics.txt": [
+      13911,
+      1796130741592709400
+    ],
+    "stage3_1/setup/cpu_tests_20261201.txt": [
+      8357,
+      1796131487827666100
+    ],
+    "stage3_1/setup/cuda_smoke_result_20261201.txt": [
+      174,
+      1796131339217750600
+    ],
+    "stage3_1/setup/cuda_smoke_telemetry_20261201.csv": [
+      3928,
+      1796131339044447300
+    ],
+    "stage3_1/setup/cuda_tests_20261201.txt": [
+      8290,
+      1796131488244498200
+    ],
+    "stage3_1/setup/install.log": [
+      89186,
+      1796131228805513500
+    ],
+    "stage3_1/setup/source_versions.json": [
+      231,
+      1796056676928290300
+    ],
+    "stage3_1/setup/stage3_1_summary_before_gpu_ready_20261201.json": [
+      2619,
+      1796131537291322000
+    ],
+    "stage3_1/setup/toolchain_probe.log": [
+      174,
+      1796056166742724600
+    ],
+    "stage3_1/setup/toolchain_probe_result.log": [
+      134,
+      1796056168345631500
+    ],
+    "stage3_1/setup/toolkit_packages.txt": [
+      15252,
+      1796057022516458500
+    ],
+    "stage3_1/stage3_1_benchmark_verification_20261201.md": [
+      7425,
+      1796134641119263000
+    ],
+    "stage3_1/stage3_1_summary.json": [
+      3836,
+      1796134666121241300
+    ],
+    "stage3_1/stage3_1_verification_report.md": [
+      12931,
+      1796131537314899800
+    ],
+    "stage3_1/test_results.txt": [
+      7825,
+      1796054088719604800
+    ],
+    "stage4/overlays/long20s_frame_0000.png": [
+      381532,
+      1796135505991503700
+    ],
+    "stage4/overlays/long20s_frame_0683.png": [
+      385248,
+      1796135578549404200
+    ],
+    "stage4/overlays/long20s_frame_1367.png": [
+      381277,
+      1796135649791770000
+    ],
+    "stage4/overlays/original_frame_0000.png": [
+      358441,
+      1796135506087482200
+    ],
+    "stage4/overlays/original_frame_0683.png": [
+      357586,
+      1796135578646221300
+    ],
+    "stage4/overlays/original_frame_1367.png": [
+      357268,
+      1796135649919811900
+    ],
+    "stage4/overlays/sample_frame_0000.png": [
+      351419,
+      1796135506061505200
+    ],
+    "stage4/overlays/sample_frame_0683.png": [
+      349561,
+      1796135578616557100
+    ],
+    "stage4/overlays/sample_frame_1367.png": [
+      351021,
+      1796135649886815200
+    ],
+    "stage4/overlays/track_00012_frame_0000.png": [
+      342340,
+      1796135505624945300
+    ],
+    "stage4/overlays/track_00015_frame_0000.png": [
+      342018,
+      1796135505693953300
+    ],
+    "stage4/overlays/track_00015_frame_0683.png": [
+      341551,
+      1796135578269194300
+    ],
+    "stage4/overlays/track_00015_frame_1367.png": [
+      341105,
+      1796135649431136600
+    ],
+    "stage4/overlays/track_00037_frame_0000.png": [
+      343211,
+      1796135505524702900
+    ],
+    "stage4/overlays/track_00037_frame_0683.png": [
+      342762,
+      1796135578023257300
+    ],
+    "stage4/overlays/track_00037_frame_1367.png": [
+      342321,
+      1796135649183247600
+    ],
+    "stage4/overlays/track_00038_frame_0000.png": [
+      343398,
+      1796135505557457000
+    ],
+    "stage4/overlays/track_00038_frame_0683.png": [
+      343047,
+      1796135578101441100
+    ],
+    "stage4/overlays/track_00038_frame_1367.png": [
+      342366,
+      1796135649233272000
+    ],
+    "stage4/overlays/track_00040_frame_0000.png": [
+      343639,
+      1796135505591456600
+    ],
+    "stage4/overlays/track_00040_frame_0001.png": [
+      343219,
+      1796135506204941400
+    ],
+    "stage4/overlays/track_00040_frame_0003.png": [
+      342909,
+      1796135506438438100
+    ],
+    "stage4/overlays/track_00052_frame_0000.png": [
+      342944,
+      1796135505728272300
+    ],
+    "stage4/overlays/track_00052_frame_0683.png": [
+      342767,
+      1796135578303121300
+    ],
+    "stage4/overlays/track_00052_frame_1367.png": [
+      342142,
+      1796135649466460000
+    ],
+    "stage4/overlays/track_00065_frame_0000.png": [
+      343138,
+      1796135505441235100
+    ],
+    "stage4/overlays/track_00065_frame_0001.png": [
+      342959,
+      1796135506238938700
+    ],
+    "stage4/overlays/track_00065_frame_0003.png": [
+      342514,
+      1796135506471462100
+    ],
+    "stage4/overlays/track_00068_frame_0000.png": [
+      342942,
+      1796135505474238500
+    ],
+    "stage4/overlays/track_00068_frame_0683.png": [
+      342477,
+      1796135577983334700
+    ],
+    "stage4/overlays/track_00068_frame_1367.png": [
+      342123,
+      1796135649271276000
+    ],
+    "stage4/overlays/track_00076_frame_0000.png": [
+      343135,
+      1796135505660952500
+    ],
+    "stage4/overlays/track_00076_frame_0683.png": [
+      342773,
+      1796135578196440500
+    ],
+    "stage4/overlays/track_00076_frame_1367.png": [
+      342302,
+      1796135649329277600
+    ],
+    "stage4/overlays/track_00085_frame_0000.png": [
+      343325,
+      1796135505761041800
+    ],
+    "stage4/overlays/track_00085_frame_0025.png": [
+      342952,
+      1796135508615537600
+    ],
+    "stage4/overlays/track_00085_frame_0051.png": [
+      342748,
+      1796135511475500600
+    ],
+    "stage4/overlays/track_00741_frame_0068.png": [
+      343265,
+      1796135513028261400
+    ],
+    "stage4/overlays/track_00741_frame_0095.png": [
+      343530,
+      1796135515692731300
+    ],
+    "stage4/overlays/track_00741_frame_0123.png": [
+      342641,
+      1796135518786912400
+    ],
+    "stage4/overlays/track_02168_frame_0233.png": [
+      342776,
+      1796135530049198600
+    ],
+    "stage4/overlays/track_02168_frame_0332.png": [
+      341956,
+      1796135540762478900
+    ],
+    "stage4/overlays/track_02168_frame_0431.png": [
+      342278,
+      1796135551503315300
+    ],
+    "stage4/overlays/track_02368_frame_0261.png": [
+      343132,
+      1796135533360719500
+    ],
+    "stage4/overlays/track_02368_frame_0262.png": [
+      343356,
+      1796135533500509600
+    ],
+    "stage4/overlays/track_03359_frame_0363.png": [
+      342927,
+      1796135544174430900
+    ],
+    "stage4/overlays/track_03359_frame_0364.png": [
+      342809,
+      1796135544321869900
+    ],
+    "stage4/overlays/track_05847_frame_0636.png": [
+      343422,
+      1796135572738707800
+    ],
+    "stage4/overlays/track_05847_frame_0662.png": [
+      342970,
+      1796135575852965400
+    ],
+    "stage4/overlays/track_05847_frame_0689.png": [
+      343150,
+      1796135579302216400
+    ],
+    "stage4/overlays/track_07533_frame_0840.png": [
+      343441,
+      1796135595099193800
+    ],
+    "stage4/overlays/track_07533_frame_1103.png": [
+      343567,
+      1796135622342600700
+    ],
+    "stage4/overlays/track_07533_frame_1367.png": [
+      342889,
+      1796135649396047300
+    ],
+    "stage4/overlays/track_09284_frame_1030.png": [
+      343975,
+      1796135614763373100
+    ],
+    "stage4/overlays/track_09284_frame_1198.png": [
+      343643,
+      1796135631691106600
+    ],
+    "stage4/overlays/track_09284_frame_1367.png": [
+      343203,
+      1796135649147265500
+    ],
+    "stage4/overlays/track_10769_frame_1192.png": [
+      343765,
+      1796135631055565200
+    ],
+    "stage4/overlays/track_10769_frame_1200.png": [
+      343947,
+      1796135632090452100
+    ],
+    "stage4/overlays/track_10769_frame_1208.png": [
+      343766,
+      1796135632935942300
+    ],
+    "stage4/plots/track_00012_raw_rgb.png": [
+      68403,
+      1796135687088275400
+    ],
+    "stage4/plots/track_00015_raw_rgb.png": [
+      157864,
+      1796135686075635100
+    ],
+    "stage4/plots/track_00037_raw_rgb.png": [
+      230581,
+      1796135690133374100
+    ],
+    "stage4/plots/track_00038_raw_rgb.png": [
+      311913,
+      1796135688167609500
+    ],
+    "stage4/plots/track_00040_raw_rgb.png": [
+      127308,
+      1796135689105946400
+    ],
+    "stage4/plots/track_00052_raw_rgb.png": [
+      353690,
+      1796135684887449400
+    ],
+    "stage4/plots/track_00065_raw_rgb.png": [
+      104554,
+      1796135692033410300
+    ],
+    "stage4/plots/track_00068_raw_rgb.png": [
+      350776,
+      1796135691084756700
+    ],
+    "stage4/plots/track_00076_raw_rgb.png": [
+      394870,
+      1796135683574979300
+    ],
+    "stage4/plots/track_00085_raw_rgb.png": [
+      184328,
+      1796135678124464400
+    ],
+    "stage4/plots/track_00741_raw_rgb.png": [
+      218555,
+      1796135677021637000
+    ],
+    "stage4/plots/track_02168_raw_rgb.png": [
+      230260,
+      1796135680851854500
+    ],
+    "stage4/plots/track_02368_raw_rgb.png": [
+      101870,
+      1796135673100251200
+    ],
+    "stage4/plots/track_03359_raw_rgb.png": [
+      89046,
+      1796135675786802200
+    ],
+    "stage4/plots/track_05847_raw_rgb.png": [
+      167044,
+      1796135679033923700
+    ],
+    "stage4/plots/track_07533_raw_rgb.png": [
+      234431,
+      1796135682061697700
+    ],
+    "stage4/plots/track_09284_raw_rgb.png": [
+      301449,
+      1796135680027916700
+    ],
+    "stage4/plots/track_10769_raw_rgb.png": [
+      149870,
+      1796135674180803700
+    ],
+    "stage4/rgb_observations.csv.gz": [
+      27173695,
+      1796135649933144900
+    ],
+    "stage4/smoke30/overlays/long20s_frame_0000.png": [
+      381532,
+      1796135450023347200
+    ],
+    "stage4/smoke30/overlays/long20s_frame_0014.png": [
+      382016,
+      1796135452450927900
+    ],
+    "stage4/smoke30/overlays/long20s_frame_0029.png": [
+      381249,
+      1796135454811125900
+    ],
+    "stage4/smoke30/overlays/original_frame_0000.png": [
+      358441,
+      1796135450116840700
+    ],
+    "stage4/smoke30/overlays/original_frame_0014.png": [
+      358459,
+      1796135452547931000
+    ],
+    "stage4/smoke30/overlays/original_frame_0029.png": [
+      357866,
+      1796135454874249200
+    ],
+    "stage4/smoke30/overlays/sample_frame_0000.png": [
+      357668,
+      1796135450093232500
+    ],
+    "stage4/smoke30/overlays/sample_frame_0014.png": [
+      357854,
+      1796135452522984400
+    ],
+    "stage4/smoke30/overlays/sample_frame_0029.png": [
+      356673,
+      1796135454857121200
+    ],
+    "stage4/smoke30/overlays/track_00012_frame_0000.png": [
+      342340,
+      1796135449403067900
+    ],
+    "stage4/smoke30/overlays/track_00015_frame_0000.png": [
+      342018,
+      1796135449494540700
+    ],
+    "stage4/smoke30/overlays/track_00015_frame_0014.png": [
+      341896,
+      1796135452039536100
+    ],
+    "stage4/smoke30/overlays/track_00015_frame_0029.png": [
+      341437,
+      1796135454530364400
+    ],
+    "stage4/smoke30/overlays/track_00029_frame_0000.png": [
+      343507,
+      1796135449783027700
+    ],
+    "stage4/smoke30/overlays/track_00029_frame_0014.png": [
+      343084,
+      1796135452229654600
+    ],
+    "stage4/smoke30/overlays/track_00029_frame_0029.png": [
+      342623,
+      1796135454661349100
+    ],
+    "stage4/smoke30/overlays/track_00037_frame_0000.png": [
+      343211,
+      1796135449159008000
+    ],
+    "stage4/smoke30/overlays/track_00037_frame_0014.png": [
+      343091,
+      1796135451909203700
+    ],
+    "stage4/smoke30/overlays/track_00037_frame_0029.png": [
+      342682,
+      1796135454439960500
+    ],
+    "stage4/smoke30/overlays/track_00038_frame_0000.png": [
+      343398,
+      1796135449194814300
+    ],
+    "stage4/smoke30/overlays/track_00038_frame_0014.png": [
+      343241,
+      1796135451939730200
+    ],
+    "stage4/smoke30/overlays/track_00038_frame_0029.png": [
+      342702,
+      1796135454457960500
+    ],
+    "stage4/smoke30/overlays/track_00040_frame_0000.png": [
+      343639,
+      1796135449228235800
+    ],
+    "stage4/smoke30/overlays/track_00040_frame_0001.png": [
+      343219,
+      1796135450244336400
+    ],
+    "stage4/smoke30/overlays/track_00040_frame_0003.png": [
+      342909,
+      1796135450674411200
+    ],
+    "stage4/smoke30/overlays/track_00052_frame_0000.png": [
+      342944,
+      1796135449654826300
+    ],
+    "stage4/smoke30/overlays/track_00052_frame_0014.png": [
+      343087,
+      1796135452135702500
+    ],
+    "stage4/smoke30/overlays/track_00052_frame_0029.png": [
+      342609,
+      1796135454597930100
+    ],
+    "stage4/smoke30/overlays/track_00054_frame_0000.png": [
+      343456,
+      1796135449698542800
+    ],
+    "stage4/smoke30/overlays/track_00054_frame_0014.png": [
+      343410,
+      1796135452167440200
+    ],
+    "stage4/smoke30/overlays/track_00054_frame_0029.png": [
+      342823,
+      1796135454618092200
+    ],
+    "stage4/smoke30/overlays/track_00065_frame_0000.png": [
+      343138,
+      1796135449083637700
+    ],
+    "stage4/smoke30/overlays/track_00065_frame_0001.png": [
+      342959,
+      1796135450378334200
+    ],
+    "stage4/smoke30/overlays/track_00065_frame_0003.png": [
+      342514,
+      1796135450705165300
+    ],
+    "stage4/smoke30/overlays/track_00068_frame_0000.png": [
+      342942,
+      1796135449122005000
+    ],
+    "stage4/smoke30/overlays/track_00068_frame_0014.png": [
+      343155,
+      1796135451881203000
+    ],
+    "stage4/smoke30/overlays/track_00068_frame_0029.png": [
+      342764,
+      1796135454421698500
+    ],
+    "stage4/smoke30/overlays/track_00076_frame_0000.png": [
+      343135,
+      1796135449296181200
+    ],
+    "stage4/smoke30/overlays/track_00076_frame_0014.png": [
+      343085,
+      1796135452001287700
+    ],
+    "stage4/smoke30/overlays/track_00076_frame_0029.png": [
+      342627,
+      1796135454513364200
+    ],
+    "stage4/smoke30/overlays/track_00083_frame_0000.png": [
+      343315,
+      1796135449583699700
+    ],
+    "stage4/smoke30/overlays/track_00083_frame_0014.png": [
+      343191,
+      1796135452104079600
+    ],
+    "stage4/smoke30/overlays/track_00083_frame_0029.png": [
+      342687,
+      1796135454575903900
+    ],
+    "stage4/smoke30/overlays/track_00084_frame_0000.png": [
+      343336,
+      1796135449618637600
+    ],
+    "stage4/smoke30/overlays/track_00084_frame_0009.png": [
+      343482,
+      1796135451254396500
+    ],
+    "stage4/smoke30/overlays/track_00084_frame_0018.png": [
+      343488,
+      1796135453074571200
+    ],
+    "stage4/smoke30/overlays/track_00091_frame_0000.png": [
+      343406,
+      1796135449739284000
+    ],
+    "stage4/smoke30/overlays/track_00091_frame_0014.png": [
+      343234,
+      1796135452199402500
+    ],
+    "stage4/smoke30/overlays/track_00091_frame_0029.png": [
+      342762,
+      1796135454639765400
+    ],
+    "stage4/smoke30/overlays/track_00113_frame_0000.png": [
+      344576,
+      1796135449548068400
+    ],
+    "stage4/smoke30/overlays/track_00113_frame_0014.png": [
+      344204,
+      1796135452073179800
+    ],
+    "stage4/smoke30/overlays/track_00113_frame_0029.png": [
+      343872,
+      1796135454552365700
+    ],
+    "stage4/smoke30/overlays/track_00139_frame_0000.png": [
+      343580,
+      1796135449261698900
+    ],
+    "stage4/smoke30/overlays/track_00139_frame_0014.png": [
+      343529,
+      1796135451970243300
+    ],
+    "stage4/smoke30/overlays/track_00139_frame_0029.png": [
+      343132,
+      1796135454495362100
+    ],
+    "stage4/smoke30/overlays/track_00159_frame_0002.png": [
+      343122,
+      1796135450561364600
+    ],
+    "stage4/smoke30/overlays/track_00159_frame_0003.png": [
+      342341,
+      1796135450735684200
+    ],
+    "stage4/smoke30/overlays/track_00262_frame_0012.png": [
+      342831,
+      1796135451627335900
+    ],
+    "stage4/smoke30/overlays/track_00262_frame_0019.png": [
+      342426,
+      1796135453218384100
+    ],
+    "stage4/smoke30/overlays/track_00262_frame_0027.png": [
+      342207,
+      1796135454232826700
+    ],
+    "stage4/smoke30/overlays/track_00298_frame_0018.png": [
+      343742,
+      1796135453041570200
+    ],
+    "stage4/smoke30/overlays/track_00298_frame_0023.png": [
+      343010,
+      1796135453786617600
+    ],
+    "stage4/smoke30/overlays/track_00298_frame_0029.png": [
+      343114,
+      1796135454474979800
+    ],
+    "stage4/smoke30/plots/track_00012_raw_rgb.png": [
+      68403,
+      1796135468341603500
+    ],
+    "stage4/smoke30/plots/track_00015_raw_rgb.png": [
+      120119,
+      1796135467369294700
+    ],
+    "stage4/smoke30/plots/track_00029_raw_rgb.png": [
+      151035,
+      1796135459500958400
+    ],
+    "stage4/smoke30/plots/track_00037_raw_rgb.png": [
+      147663,
+      1796135471617534900
+    ],
+    "stage4/smoke30/plots/track_00038_raw_rgb.png": [
+      119323,
+      1796135469297901700
+    ],
+    "stage4/smoke30/plots/track_00040_raw_rgb.png": [
+      127308,
+      1796135470261927300
+    ],
+    "stage4/smoke30/plots/track_00052_raw_rgb.png": [
+      159105,
+      1796135472673652800
+    ],
+    "stage4/smoke30/plots/track_00054_raw_rgb.png": [
+      130335,
+      1796135466437656900
+    ],
+    "stage4/smoke30/plots/track_00065_raw_rgb.png": [
+      104554,
+      1796135474496237100
+    ],
+    "stage4/smoke30/plots/track_00068_raw_rgb.png": [
+      168836,
+      1796135473584479500
+    ],
+    "stage4/smoke30/plots/track_00076_raw_rgb.png": [
+      163812,
+      1796135465404756300
+    ],
+    "stage4/smoke30/plots/track_00083_raw_rgb.png": [
+      135107,
+      1796135463937378700
+    ],
+    "stage4/smoke30/plots/track_00084_raw_rgb.png": [
+      131667,
+      1796135456599737700
+    ],
+    "stage4/smoke30/plots/track_00091_raw_rgb.png": [
+      134304,
+      1796135460479189400
+    ],
+    "stage4/smoke30/plots/track_00113_raw_rgb.png": [
+      173293,
+      1796135461569950400
+    ],
+    "stage4/smoke30/plots/track_00139_raw_rgb.png": [
+      184777,
+      1796135458559545100
+    ],
+    "stage4/smoke30/plots/track_00159_raw_rgb.png": [
+      91738,
+      1796135455581638000
+    ],
+    "stage4/smoke30/plots/track_00262_raw_rgb.png": [
+      113660,
+      1796135457501027400
+    ],
+    "stage4/smoke30/plots/track_00298_raw_rgb.png": [
+      116283,
+      1796135462686671800
+    ],
+    "stage4/smoke30/rgb_observations.csv.gz": [
+      576509,
+      1796135454877250000
+    ],
+    "stage4/smoke30/stage4_summary.json": [
+      43070,
+      1796135479611301300
+    ],
+    "stage4/smoke30/stage4_verification_report.md": [
+      8472,
+      1796135479613385300
+    ],
+    "stage4/smoke30/track_rgb_summary.csv": [
+      90207,
+      1796135455098198300
+    ],
+    "stage4/stage4_review_evidence.json": [
+      12164,
+      1796135990332100400
+    ],
+    "stage4/stage4_summary.json": [
+      60635,
+      1796135990414157500
+    ],
+    "stage4/stage4_verification_report.md": [
+      14798,
+      1796135990334097800
+    ],
+    "stage4/track_rgb_summary.csv": [
+      2944325,
+      1796135672010508100
+    ]
+  },
+  "selected_sha256": {
+    "stage1/metadata_summary.json": "842db9771e8f8c845423793759b52a31e0d70c09864a837d481c6637fcc77317",
+    "stage2/first_frame.png": "50415273b1abe0b0a37f04ab7b56e81d15dc9cbd32b96f96cb5aa6b9913234a2",
+    "stage2/first_frame_labels.npy": "986a6eb33a4ca90184e74646e4c9fb570d14303329a9f055e266d62c62f648df",
+    "stage3/label_maps/manifest.json": "2ccb705c34ae4bb7946b32e55d3bffdde343b1114df95bd2397eaa47d89de78f",
+    "stage3/region_tracking_metadata.csv": "c9b22a071987130de3f91baa9557c1080211ea01dc9475f381f0454e36a550d4",
+    "stage3/track_lifetimes.csv": "cf9fb03b7b98a340763dec2d7e89d4f711266e23347b87f56e3296d703b41163",
+    "stage3_1/cuda_kernel_smoke.json": "af353d5fd01f933210a904579a57a24327f014971f951579d7bbd8e484537957",
+    "stage3_1/benchmarks150_20261201/benchmark_comparison.csv": "bb6e246d79ccad0624fbe7e3699f7fa2a907daba3aa9903d61cee0ac5e1068e6",
+    "stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/run_summary.json": "9bdba00283162134cf1ccfd04026ca0722b810b6524351cdd68a655dc93f54d2",
+    "stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/region_tracking_metadata.csv": "9daff138646a4acc7bd4247a2bd53df140e970933fcda436e3166fd8fe9a5091",
+    "stage4/stage4_verification_report.md": "65bf3c9082a13b839a998dc447b3cf12838fca4262964c6492aba68a866d98f7",
+    "stage4/stage4_summary.json": "b3ee4f1badf5a666c14abf96cc4189a610e0c719d644d519d29d76e895ea0a19",
+    "stage4/track_rgb_summary.csv": "28d30115ba93f5a31ad2d930578f37a7b8fd911cd64b3f0c9c035e4c6d9b5b0e",
+    "stage4/rgb_observations.csv.gz": "3765ae4e9db5b98f6a8dbbdc813f8e89004e9350fea091592d341a58ef3c8aa0",
+    "stage4/plots/track_00068_raw_rgb.png": "eb2499b5c93a90a4c6f4db93bd5510d800263dea78c5f3ae6d936ed4d24b4006",
+    "stage4/plots/track_00052_raw_rgb.png": "ccdfebc352b887d76ee68d901830e7ee1f3ee8d022d213609404134d3ae0f6ab",
+    "stage4/plots/track_00076_raw_rgb.png": "ee5cfbae1beb3f1262ce982746523046325531cf39d29b32aa4df7e5ba27c5f3"
+  }
+}

@@ -1,0 +1,3 @@
+window_index,start_seconds,end_seconds,population,expected_samples,common_valid_waveform_samples,pos_status,chrom_status,pos_valid_samples,chrom_valid_samples,pos_candidate_bpm,chrom_candidate_bpm,absolute_bpm_difference
+1,10.0,30.0,paired,592,0,selection_rejected,selection_rejected,0,0,,,
+2,20.0,40.0,paired,592,592,valid_estimate,valid_estimate,592,592,111.03510750000001,75.02372128378379,36.01138621621622

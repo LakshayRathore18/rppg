@@ -1,0 +1,123 @@
+{
+  "stage": "3.1",
+  "status": "bounded_150_frame_benchmarks_complete_awaiting_review",
+  "completed": [
+    "environment diagnostics",
+    "CUDA upload failure evidence",
+    "device identity verification",
+    "regression tests",
+    "preservation verification",
+    "CUDA OpenCV compilation and installation",
+    "20-pair CUDA Farneback displacement and CPU parity verification",
+    "10-frame CUDA video tracking with persisted-output validation"
+  ],
+  "gpu_kernel_verified": true,
+  "benchmarks_executed": true,
+  "tracking_algorithm_modified": false,
+  "tests": {
+    "passed": 54,
+    "skipped": 0,
+    "seconds": 6.626,
+    "environment": ".venv-cuda",
+    "evidence": "setup/cuda_tests_20261201.txt"
+  },
+  "preservation": {
+    "checks": 112,
+    "all_passed": true
+  },
+  "opencl_probe": {
+    "status": "unverified UMat candidate, not a benchmark or kernel proof",
+    "synthetic_shape": [
+      480,
+      640
+    ],
+    "translation_pixels": [
+      3,
+      2
+    ],
+    "median_interior_flow": [
+      2.999776840209961,
+      1.999851107597351
+    ],
+    "finite": true,
+    "wall_seconds_including_initialization_and_download": 3.312526400000934
+  },
+  "pending": [
+    "User review of benchmark results before any full-video run"
+  ],
+  "full_video_run_executed": false,
+  "ground_truth_opened": false,
+  "setup_processing_timings": {
+    "diagnostics_seconds": 3.7399974999989354,
+    "installation_seconds": null,
+    "compilation_seconds": null,
+    "tracking_seconds": 11.622839699994074
+  },
+  "setup_approval_received": true,
+  "setup_installed": {
+    "toolkit": "CUDA 13.0.2 via official NVIDIA Conda channel in .cuda-build/toolkit",
+    "nvcc": "13.0.88",
+    "msvc": "19.39.33523",
+    "sdk": "10.0.22621.0",
+    "python": "isolated .venv-cuda 3.13.13"
+  },
+  "compile_status": "OpenCV/contrib 5.1.0 CUDA Release build completed and installed into .venv-cuda",
+  "pending_windows_action": null,
+  "new_implementation": {
+    "flow_backend": "Verified CUDA Farneback execution on RTX 3050; PCI identity selection; explicit CUDA has no fallback",
+    "adaptive_refinement": "5 synthetic tests pass; 5-frame CPU development run passed structural verification",
+    "benchmark_runner": "written, not executed"
+  },
+  "actual_gpu_acceleration_verified": true,
+  "cuda_toolchain_kernel": {
+    "passed": true,
+    "selected_model": "RTX 3050",
+    "selected_cuda_index": 0,
+    "expected_result": 42,
+    "observed_result": 42,
+    "evidence": "setup/toolchain_probe_result.log"
+  },
+  "cuda_farneback_verified": true,
+  "verified_date": "2026-12-01 Asia/Calcutta",
+  "cpu_regression_tests": {
+    "passed": 53,
+    "skipped": 1,
+    "seconds": 6.079,
+    "environment": ".venv",
+    "evidence": "setup/cpu_tests_20261201.txt"
+  },
+  "gpu_setup_evidence": {
+    "diagnostics": "gpu_ready_check/gpu_diagnostics.json",
+    "kernel_smoke": "cuda_kernel_smoke.json",
+    "telemetry": "setup/cuda_smoke_telemetry_20261201.csv",
+    "tracking_smoke": "cuda_tracking_smoke/run_summary.json"
+  },
+  "cuda_smoke": {
+    "passed": true,
+    "pairs": 20,
+    "device": {
+      "cuda_index": 0,
+      "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "pci_bus_id": "00000000:01:00.0",
+      "compute_capability": [
+        8,
+        6
+      ]
+    }
+  },
+  "cuda_tracking_smoke": {
+    "passed": true,
+    "frames": 10,
+    "backend": "cuda",
+    "fallback_reason": null
+  },
+  "benchmark_configurations": 8,
+  "benchmark_report": "stage3_1_benchmark_verification_20261201.md",
+  "benchmark_comparison": "benchmarks150_20261201/benchmark_comparison.csv",
+  "selected_configuration": {
+    "flow_backend": "cuda",
+    "variant": "baseline",
+    "slic_every_frame": true,
+    "threads": 4
+  }
+}

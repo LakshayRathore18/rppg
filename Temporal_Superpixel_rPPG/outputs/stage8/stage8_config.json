@@ -1,0 +1,61 @@
+{
+  "version": "stage8-zero-lag-fusion-v1",
+  "fusion": {
+    "correlation_min": 0.2,
+    "scale_floor": 1e-10,
+    "weight_tolerance": 1e-12,
+    "correlation_slack": 1e-12,
+    "minimum_regions": 2
+  },
+  "source": {
+    "source": "stage4",
+    "run": "original_cpu_stage3",
+    "stream": "full_region"
+  },
+  "windows": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 20.0,
+      "first_frame": 0,
+      "stop_frame": 593
+    },
+    {
+      "index": 1,
+      "start": 10.0,
+      "end": 30.0,
+      "first_frame": 297,
+      "stop_frame": 889
+    },
+    {
+      "index": 2,
+      "start": 20.0,
+      "end": 40.0,
+      "first_frame": 593,
+      "stop_frame": 1185
+    }
+  ],
+  "spectral_diagnostics": {
+    "fps": 29.609362,
+    "window_seconds": 20.0,
+    "stride_seconds": 10.0,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "peak_radius_hz": 0.1,
+    "peer_radius_hz": 0.1,
+    "harmonic_power_fraction": 0.2,
+    "lag_fraction": 0.1,
+    "std_floor": 1e-12,
+    "band_power_floor": 1e-24,
+    "band_fraction_floor": 1e-08,
+    "ratio_fraction_floor": 1e-12
+  },
+  "normalization": "Float64 least-squares linear detrend, then divide by residual population standard deviation",
+  "anchor": "Largest frozen weight among nondegenerate traces, lowest ID breaks ties",
+  "correlation": "Zero-lag Pearson; inclusive absolute gate with numerical slack; sign only",
+  "weights": "Reject bad frozen weight sums. Divide retained frozen weights by retained mass.",
+  "primary": "Weighted signed normalized traces without filtering, shifts, or gap filling",
+  "timeline": "Keep exactly one accepted observation per frame when available; leave overlaps unmerged; restart segment at every handoff or gap; window tables are authoritative",
+  "comparison": "Keep methods and native/paired experiments separate; use windows 1 and 2 for primary comparison",
+  "missingness": "Emit all source times and blank unavailable waveform values with status reasons"
+}

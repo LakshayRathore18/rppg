@@ -1,0 +1,23 @@
+{
+  "dataset_reads": {
+    "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_04_placeholder\\vid.avi": 2,
+    "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_04_placeholder\\ground_truth.txt": 3,
+    "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\README.md": 2
+  },
+  "video_access": "SHA-256 only",
+  "other_recordings_opened": 0,
+  "cache_pixel_frames_verified": [
+    0,
+    295,
+    324,
+    590,
+    619,
+    885,
+    914,
+    1180,
+    1209,
+    1475,
+    1504,
+    2015
+  ]
+}

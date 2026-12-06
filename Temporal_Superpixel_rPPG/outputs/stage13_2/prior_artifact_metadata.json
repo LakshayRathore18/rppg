@@ -1,0 +1,5226 @@
+{
+  "Temporal_Superpixel_rPPG/outputs/stage1/frame_01.png": [
+    358441,
+    1796045511510564900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage1/frame_02.png": [
+    357843,
+    1796045512444878200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage1/frame_03.png": [
+    357586,
+    1796045513541231700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage1/frame_04.png": [
+    358113,
+    1796045514725928300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage1/frame_05.png": [
+    357268,
+    1796045516021083400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage1/ground_truth_hr.png": [
+    42015,
+    1796045518251124000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage1/ground_truth_ppg.png": [
+    205563,
+    1796045517771020900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage1/ground_truth_ppg_10sec.png": [
+    109845,
+    1796045518612599900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage1/metadata_summary.json": [
+    64481,
+    1796045520712695200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage1/stage1_verification_report.md": [
+    21607,
+    1796045727057643000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/first_frame.png": [
+    358441,
+    1796046738699807800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/first_frame_adjacency.json": [
+    12359,
+    1796046738902838900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/first_frame_boundaries.png": [
+    392393,
+    1796046738730751900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/first_frame_ids.png": [
+    426896,
+    1796046738831905300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/first_frame_labels.npy": [
+    1228928,
+    1796046738834913200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/first_frame_regions.csv": [
+    21296,
+    1796046738900909400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/first_frame_regions.png": [
+    55796,
+    1796046738787915800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/parameter_study.csv": [
+    645,
+    1796046749051894700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/segmentation_comparison.png": [
+    2131353,
+    1796046749031183400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/stage2_summary.json": [
+    312528,
+    1796046919512011300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/stage2_verification_report.md": [
+    17896,
+    1796047011572680600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/samples/frame_0000_boundaries.png": [
+    392393,
+    1796046738934909900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/samples/frame_0341_boundaries.png": [
+    392378,
+    1796046740303542700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/samples/frame_0683_boundaries.png": [
+    392339,
+    1796046742639263300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/samples/frame_1025_boundaries.png": [
+    392367,
+    1796046744852072600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage2/samples/frame_1367_boundaries.png": [
+    392026,
+    1796046746661178300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/candidate_matches.csv.gz": [
+    67078555,
+    1796050323913655500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/frame_tracking_metrics.csv": [
+    588094,
+    1796050546527728400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/region_tracking_metadata.csv": [
+    56978082,
+    1796050323914655400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/stage3_summary.json": [
+    304213,
+    1796051116099032000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/stage3_verification_report.md": [
+    32054,
+    1796051116101038000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/temporal_superpixels.mp4": [
+    91965802,
+    1796050323904163500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/test_results.txt": [
+    6006,
+    1796049354729159900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/tracking_events.csv": [
+    10517365,
+    1796050323914655400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/tracking_statistics.png": [
+    283997,
+    1796050519686190800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/track_lifetimes.csv": [
+    2020778,
+    1796050325046768100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/track_persistence.png": [
+    52587,
+    1796050520431308500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/candidate_matches.csv.gz": [
+    7284528,
+    1796048231659334100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/frame_tracking_metrics.csv": [
+    49139,
+    1796048231659334100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/region_tracking_metadata.csv": [
+    6147691,
+    1796048231659334100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/temporal_superpixels.mp4": [
+    10129778,
+    1796048231657339600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/tracking_events.csv": [
+    1150458,
+    1796048231659334100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/track_lifetimes.csv": [
+    234586,
+    1796048231688333600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000000_000049.npz": [
+    1006953,
+    1796048643382886000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000050_000099.npz": [
+    1014030,
+    1796048701155184100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000100_000149.npz": [
+    1019458,
+    1796048765620826200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000150_000199.npz": [
+    1011624,
+    1796048829259334100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000200_000249.npz": [
+    1019933,
+    1796048893583920400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000250_000299.npz": [
+    1015850,
+    1796048955529549100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000300_000349.npz": [
+    1009834,
+    1796049016947077800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000350_000399.npz": [
+    1015647,
+    1796049081776513700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000400_000449.npz": [
+    1011516,
+    1796049146398844500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000450_000499.npz": [
+    1017095,
+    1796049210886437700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000500_000549.npz": [
+    1013690,
+    1796049273759375800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000550_000599.npz": [
+    1013975,
+    1796049336478764100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000600_000649.npz": [
+    1010643,
+    1796049408254788800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000650_000699.npz": [
+    1007898,
+    1796049473596667500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000700_000749.npz": [
+    1011328,
+    1796049537106682400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000750_000799.npz": [
+    1005235,
+    1796049600265256200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000800_000849.npz": [
+    1017992,
+    1796049664026146200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000850_000899.npz": [
+    1010624,
+    1796049726602503100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000900_000949.npz": [
+    1012042,
+    1796049790200180100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000950_000999.npz": [
+    1011166,
+    1796049853031703000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_001000_001049.npz": [
+    1006715,
+    1796049915022379900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_001050_001099.npz": [
+    1008846,
+    1796049977797593300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_001100_001149.npz": [
+    1014699,
+    1796050041369934700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_001150_001199.npz": [
+    1008772,
+    1796050103873315800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_001200_001249.npz": [
+    1014691,
+    1796050170176387100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_001250_001299.npz": [
+    1010381,
+    1796050232330312500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_001300_001349.npz": [
+    1017082,
+    1796050300670625700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_001350_001367.npz": [
+    366106,
+    1796050324354632300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/label_maps/manifest.json": [
+    209677,
+    1796050324531262300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0000_boundaries.png": [
+    392393,
+    1796048578212875200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796048578239361100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0001_boundaries.png": [
+    392019,
+    1796048579538487700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0001_fixed_ids.png": [
+    381953,
+    1796048579567820200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0002_boundaries.png": [
+    392020,
+    1796048580927494400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0002_fixed_ids.png": [
+    382243,
+    1796048580965171600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0030_boundaries.png": [
+    391627,
+    1796048618187978100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0030_fixed_ids.png": [
+    383343,
+    1796048618214966900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0149_boundaries.png": [
+    392111,
+    1796048766124029700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0149_fixed_ids.png": [
+    391662,
+    1796048766154006600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0341_boundaries.png": [
+    392378,
+    1796049005657036300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0341_fixed_ids.png": [
+    391652,
+    1796049005683107200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0683_boundaries.png": [
+    392339,
+    1796049449946865700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_0683_fixed_ids.png": [
+    392889,
+    1796049449974849900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_1025_boundaries.png": [
+    392367,
+    1796049884860573100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_1025_fixed_ids.png": [
+    391854,
+    1796049884887652200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_1367_boundaries.png": [
+    392026,
+    1796050323821551600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/frame_1367_fixed_ids.png": [
+    397378,
+    1796050323855475600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_0750_boundaries.png": [
+    392615,
+    1796050512115725300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_0750_fixed_ids.png": [
+    392463,
+    1796050512142721600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_0751_boundaries.png": [
+    391391,
+    1796050512252490900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_0751_fixed_ids.png": [
+    392222,
+    1796050512280892900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_0752_boundaries.png": [
+    391716,
+    1796050512392540800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_0752_fixed_ids.png": [
+    392127,
+    1796050512422536700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_0782_boundaries.png": [
+    392379,
+    1796050513066874100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_0782_fixed_ids.png": [
+    391678,
+    1796050513098236900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_0783_boundaries.png": [
+    392736,
+    1796050513205945200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_0783_fixed_ids.png": [
+    393819,
+    1796050513234106300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_0784_boundaries.png": [
+    390503,
+    1796050513348199200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_0784_fixed_ids.png": [
+    390872,
+    1796050513378279700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_episode_01_triplet.png": [
+    1171647,
+    1796050513512577400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/samples/motion_episode_02_triplet.png": [
+    1171260,
+    1796050513596284200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/label_maps/chunk_000000_000049.npz": [
+    1006953,
+    1796048126144218900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/label_maps/chunk_000050_000099.npz": [
+    1014030,
+    1796048191098335300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/label_maps/chunk_000100_000149.npz": [
+    1019458,
+    1796048231270693600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/label_maps/manifest.json": [
+    23135,
+    1796048231661336700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/samples/frame_0000_boundaries.png": [
+    392393,
+    1796048063252796500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796048063279797300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/samples/frame_0001_boundaries.png": [
+    392019,
+    1796048064544446400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/samples/frame_0001_fixed_ids.png": [
+    381953,
+    1796048064574450000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/samples/frame_0002_boundaries.png": [
+    392020,
+    1796048065854874300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/samples/frame_0002_fixed_ids.png": [
+    382243,
+    1796048065901968600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/samples/frame_0030_boundaries.png": [
+    391627,
+    1796048100425643000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/samples/frame_0030_fixed_ids.png": [
+    383343,
+    1796048100453799400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/samples/frame_0149_boundaries.png": [
+    392111,
+    1796048231614786000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/samples/frame_0149_fixed_ids.png": [
+    391662,
+    1796048231628704700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/candidate_matches.csv.gz": [
+    7284528,
+    1796048477376986900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/frame_tracking_metrics.csv": [
+    50673,
+    1796048477377998600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/region_tracking_metadata.csv": [
+    6147691,
+    1796048477376986900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/stage3_summary.json": [
+    50900,
+    1796048506367887400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/stage3_verification_report.md": [
+    22015,
+    1796049371376236900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/temporal_superpixels.mp4": [
+    10129778,
+    1796048477371808400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/tracking_events.csv": [
+    1150458,
+    1796048477376986900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/tracking_statistics.png": [
+    233536,
+    1796048503315187100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/track_lifetimes.csv": [
+    234586,
+    1796048477436267100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/track_persistence.png": [
+    51591,
+    1796048504032716100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/label_maps/chunk_000000_000049.npz": [
+    1006953,
+    1796048362180199400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/label_maps/chunk_000050_000099.npz": [
+    1014030,
+    1796048415825866700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/label_maps/chunk_000100_000149.npz": [
+    1019458,
+    1796048476854801200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/label_maps/manifest.json": [
+    23135,
+    1796048477380954800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/frame_0000_boundaries.png": [
+    392393,
+    1796048297065269400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796048297095887400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/frame_0001_boundaries.png": [
+    392019,
+    1796048298583255500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/frame_0001_fixed_ids.png": [
+    381953,
+    1796048298614791800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/frame_0002_boundaries.png": [
+    392020,
+    1796048300143524900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/frame_0002_fixed_ids.png": [
+    382243,
+    1796048300173524700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/frame_0030_boundaries.png": [
+    391627,
+    1796048336264598300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/frame_0030_fixed_ids.png": [
+    383343,
+    1796048336292028700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/frame_0149_boundaries.png": [
+    392111,
+    1796048477330844700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/frame_0149_fixed_ids.png": [
+    391662,
+    1796048477357841600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_0041_boundaries.png": [
+    391794,
+    1796048496969200500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_0041_fixed_ids.png": [
+    385107,
+    1796048497002040700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_0042_boundaries.png": [
+    390934,
+    1796048497147152200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_0042_fixed_ids.png": [
+    384633,
+    1796048497176387200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_0043_boundaries.png": [
+    392575,
+    1796048497300823500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_0043_fixed_ids.png": [
+    385701,
+    1796048497332898500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_0086_boundaries.png": [
+    392176,
+    1796048498088682600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_0086_fixed_ids.png": [
+    386447,
+    1796048498114638700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_0087_boundaries.png": [
+    391647,
+    1796048498214476300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_0087_fixed_ids.png": [
+    385772,
+    1796048498243931200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_0088_boundaries.png": [
+    393317,
+    1796048498348925900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_0088_fixed_ids.png": [
+    386228,
+    1796048498389063500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_episode_01_triplet.png": [
+    1153213,
+    1796048498533791700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3/debug/verified/samples/motion_episode_02_triplet.png": [
+    1150704,
+    1796048498617770300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_kernel_smoke.json": [
+    27021,
+    1796131339056672600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/gpu_diagnostics.json": [
+    13792,
+    1796052488971880400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/gpu_diagnostics.txt": [
+    13792,
+    1796052488972879700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/preservation_checks.json": [
+    6511,
+    1796052601054972900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/stage3_1_benchmark_verification_20261201.md": [
+    7425,
+    1796134641119263000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/stage3_1_summary.json": [
+    3836,
+    1796134666121241300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/stage3_1_verification_report.md": [
+    12931,
+    1796131537314899800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/test_results.txt": [
+    7825,
+    1796054088719604800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/benchmark_comparison.csv": [
+    3860,
+    1796134619648963200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/benchmark_comparison.md": [
+    1970,
+    1796134641117262600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/benchmark_comparison.png": [
+    125925,
+    1796134620490104900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/benchmark_runs.json": [
+    120696,
+    1796134621653390200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1_execution.txt": [
+    1533,
+    1796133323068200700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1_telemetry.json": [
+    135067,
+    1796133323252832100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1_execution.txt": [
+    1301,
+    1796134085686823300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1_telemetry.json": [
+    113331,
+    1796134085912207500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1_execution.txt": [
+    1301,
+    1796134448264596900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1_telemetry.json": [
+    110407,
+    1796134448416227500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1_execution.txt": [
+    1401,
+    1796133730055700800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1_telemetry.json": [
+    116817,
+    1796133730398258200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1_execution.txt": [
+    1537,
+    1796133527516247900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1_telemetry.json": [
+    117703,
+    1796133527913866100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1_execution.txt": [
+    1327,
+    1796134256685289100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1_telemetry.json": [
+    97918,
+    1796134256924250500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1_execution.txt": [
+    1247,
+    1796134619298403400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1_telemetry.json": [
+    97154,
+    1796134619620433300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1_execution.txt": [
+    1404,
+    1796133889731004200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1_telemetry.json": [
+    93290,
+    1796133890106905000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/fragmentation_detail.json": [
+    2017,
+    1796134641073332700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/selected_configuration.json": [
+    233,
+    1796134641121258900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/stage3_preservation_after.json": [
+    40,
+    1796134638872414400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/stage3_preservation_before.json": [
+    16887,
+    1796133077315548100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/tracking_stability_comparison.png": [
+    144559,
+    1796134621646388500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/frame_tracking_metrics.csv": [
+    942,
+    1796053431805292400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/initial_labels.npy": [
+    1228928,
+    1796053424748098200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/region_tracking_metadata.csv": [
+    233266,
+    1796053431805292400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/run_summary.json": [
+    10231,
+    1796053450189410600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/tracking_events.csv": [
+    30814,
+    1796053431805292400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/track_lifetimes.csv": [
+    48315,
+    1796053431815289400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/frame_tracking_metrics.csv": [
+    1889,
+    1796131366362902300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/initial_labels.npy": [
+    1228928,
+    1796131355598734500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/region_tracking_metadata.csv": [
+    470722,
+    1796131366361890200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/run_summary.json": [
+    11450,
+    1796131369903547500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/tracking_events.csv": [
+    76840,
+    1796131366361890200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/track_lifetimes.csv": [
+    35766,
+    1796131366373977600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/gpu_ready_check/gpu_diagnostics.json": [
+    40976,
+    1796131439842129800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/gpu_ready_check/gpu_diagnostics.txt": [
+    40976,
+    1796131439843119700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/build.log": [
+    43070,
+    1796131186215293100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/build_conda_header_path_error.log": [
+    564748,
+    1796057082986828600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/build_host_environment_error.log": [
+    14732,
+    1796053785491751200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/build_mixed_assembler_error.log": [
+    101464,
+    1796056385391006200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/compiler_package_provenance.json": [
+    841,
+    1796056357476946700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/compiler_script_repair.json": [
+    1037,
+    1796056111534868700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/configure.log": [
+    46308,
+    1796056607713527700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/configure_path_error.log": [
+    9454,
+    1796053621706378000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/configure_python_path_error.log": [
+    20634,
+    1796053674447590700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/cpu_tests_20261201.txt": [
+    8357,
+    1796131487827666100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/cuda_smoke_result_20261201.txt": [
+    174,
+    1796131339217750600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/cuda_smoke_telemetry_20261201.csv": [
+    3928,
+    1796131339044447300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/cuda_tests_20261201.txt": [
+    8290,
+    1796131488244498200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/install.log": [
+    89186,
+    1796131228805513500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/source_versions.json": [
+    231,
+    1796056676928290300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/stage3_1_summary_before_gpu_ready_20261201.json": [
+    2619,
+    1796131537291322000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/toolchain_probe.log": [
+    174,
+    1796056166742724600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/toolchain_probe_result.log": [
+    134,
+    1796056168345631500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/toolkit_packages.txt": [
+    15252,
+    1796057022516458500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/cpu_diagnostics_20261201/gpu_diagnostics.json": [
+    13911,
+    1796130741590688800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/setup/cpu_diagnostics_20261201/gpu_diagnostics.txt": [
+    13911,
+    1796130741592709400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/label_maps/chunk_000000_000009.npz": [
+    201221,
+    1796131365776222300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/label_maps/manifest.json": [
+    2224,
+    1796131365886148000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/samples/frame_0000_boundaries.png": [
+    392393,
+    1796131355915144700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796131355945445400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/samples/frame_0000_validity.png": [
+    1159,
+    1796131355949446900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/samples/frame_0001_boundaries.png": [
+    392019,
+    1796131357003105600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/samples/frame_0001_fixed_ids.png": [
+    381953,
+    1796131357040148400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/samples/frame_0001_validity.png": [
+    16505,
+    1796131357046219700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/samples/frame_0002_boundaries.png": [
+    392020,
+    1796131358051602900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/samples/frame_0002_fixed_ids.png": [
+    382243,
+    1796131358078326500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/samples/frame_0002_validity.png": [
+    16683,
+    1796131358083713600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/samples/frame_0009_boundaries.png": [
+    393166,
+    1796131365488839600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/samples/frame_0009_fixed_ids.png": [
+    385042,
+    1796131365518944900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/samples/frame_0009_validity.png": [
+    16823,
+    1796131365541935700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/validity_maps/chunk_000000_000009.npz": [
+    201514,
+    1796131366196098700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cuda_tracking_smoke/validity_maps/manifest.json": [
+    2224,
+    1796131366305785100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/label_maps/chunk_000000_000004.npz": [
+    102241,
+    1796053430734348900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/label_maps/manifest.json": [
+    1527,
+    1796053430899977700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/samples/frame_0000_boundaries.png": [
+    392393,
+    1796053427335390000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796053427355463600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/samples/frame_0000_validity.png": [
+    1159,
+    1796053427411386700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/samples/frame_0001_boundaries.png": [
+    391442,
+    1796053428437562400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/samples/frame_0001_fixed_ids.png": [
+    390202,
+    1796053428545079600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/samples/frame_0001_validity.png": [
+    1653,
+    1796053428547074400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/samples/frame_0002_boundaries.png": [
+    390550,
+    1796053429073271200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/samples/frame_0002_fixed_ids.png": [
+    391275,
+    1796053429090270100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/samples/frame_0002_validity.png": [
+    1641,
+    1796053429092269500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/samples/frame_0004_boundaries.png": [
+    389351,
+    1796053430225606200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/samples/frame_0004_fixed_ids.png": [
+    399504,
+    1796053430251724600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/samples/frame_0004_validity.png": [
+    1642,
+    1796053430253720000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/validity_maps/chunk_000000_000004.npz": [
+    13381,
+    1796053430942978300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/cpu_development_smoke/validity_maps/manifest.json": [
+    1525,
+    1796053430983980500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/frame_tracking_metrics.csv": [
+    26119,
+    1796133301829317200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/initial_labels.npy": [
+    1228928,
+    1796133097775296000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/region_tracking_metadata.csv": [
+    7667888,
+    1796133300018938000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/run_summary.json": [
+    13287,
+    1796133323048201400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/tracking_events.csv": [
+    995025,
+    1796133301828333400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/track_lifetimes.csv": [
+    234280,
+    1796133301883290000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/frame_tracking_metrics.csv": [
+    22641,
+    1796134059037170200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/initial_labels.npy": [
+    1228928,
+    1796133896702493200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/region_tracking_metadata.csv": [
+    8699668,
+    1796134059033862200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/run_summary.json": [
+    13011,
+    1796134085664406600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/tracking_events.csv": [
+    1163105,
+    1796134059032851800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/track_lifetimes.csv": [
+    1138761,
+    1796134059306852300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/frame_tracking_metrics.csv": [
+    22759,
+    1796134428592997400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/initial_labels.npy": [
+    1228928,
+    1796134263646068600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/region_tracking_metadata.csv": [
+    8814953,
+    1796134428592997400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/run_summary.json": [
+    12956,
+    1796134448242101700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/tracking_events.csv": [
+    1129598,
+    1796134428591986700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/track_lifetimes.csv": [
+    1136902,
+    1796134428785477900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/frame_tracking_metrics.csv": [
+    22671,
+    1796133704833834700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/initial_labels.npy": [
+    1228928,
+    1796133533860888300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/region_tracking_metadata.csv": [
+    7974446,
+    1796133704833834700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/run_summary.json": [
+    12989,
+    1796133730033956400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/tracking_events.csv": [
+    1118382,
+    1796133704832831200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/track_lifetimes.csv": [
+    995126,
+    1796133705126754400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/frame_tracking_metrics.csv": [
+    26067,
+    1796133506261771600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/initial_labels.npy": [
+    1228928,
+    1796133332722540900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/region_tracking_metadata.csv": [
+    7690653,
+    1796133506261771600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/run_summary.json": [
+    13609,
+    1796133527485357900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/tracking_events.csv": [
+    995197,
+    1796133506261771600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/track_lifetimes.csv": [
+    234619,
+    1796133506315775600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/frame_tracking_metrics.csv": [
+    22619,
+    1796134229880098300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/initial_labels.npy": [
+    1228928,
+    1796134093101136700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/region_tracking_metadata.csv": [
+    8700354,
+    1796134229880098300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/run_summary.json": [
+    13220,
+    1796134256653373300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/tracking_events.csv": [
+    1158846,
+    1796134229879098400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/track_lifetimes.csv": [
+    1133578,
+    1796134230195698400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/frame_tracking_metrics.csv": [
+    22685,
+    1796134590951714000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/initial_labels.npy": [
+    1228928,
+    1796134455330816900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/region_tracking_metadata.csv": [
+    9025900,
+    1796134590951714000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/run_summary.json": [
+    13215,
+    1796134619254702000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/tracking_events.csv": [
+    1133898,
+    1796134590949533800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/track_lifetimes.csv": [
+    1162206,
+    1796134591287400900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/frame_tracking_metrics.csv": [
+    22669,
+    1796133864499870700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/initial_labels.npy": [
+    1228928,
+    1796133735020754800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/region_tracking_metadata.csv": [
+    8025249,
+    1796133864499870700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/run_summary.json": [
+    13185,
+    1796133889701503100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/tracking_events.csv": [
+    1125853,
+    1796133864498874000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/track_lifetimes.csv": [
+    1001999,
+    1796133864751196300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/chunk_000000_000024.npz": [
+    512529,
+    1796133746156574200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/chunk_000025_000049.npz": [
+    511623,
+    1796133764814996800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/chunk_000050_000074.npz": [
+    517586,
+    1796133789369147400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/chunk_000075_000099.npz": [
+    514234,
+    1796133814080176200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/chunk_000100_000124.npz": [
+    515162,
+    1796133838087116700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/chunk_000125_000149.npz": [
+    519566,
+    1796133863283400800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/label_maps/manifest.json": [
+    24652,
+    1796133864460542400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/samples/frame_0000_boundaries.png": [
+    392393,
+    1796133735255247800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796133735270254700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/samples/frame_0000_validity.png": [
+    1159,
+    1796133735273257800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/samples/frame_0149_boundaries.png": [
+    392111,
+    1796133864400442300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/samples/frame_0149_fixed_ids.png": [
+    390360,
+    1796133864428533900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/samples/frame_0149_validity.png": [
+    17626,
+    1796133864454544900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/chunk_000000_000024.npz": [
+    153737,
+    1796133746648580400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/chunk_000025_000049.npz": [
+    178526,
+    1796133765600731200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/chunk_000050_000074.npz": [
+    177818,
+    1796133790091583500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/chunk_000075_000099.npz": [
+    179140,
+    1796133814770201300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/chunk_000100_000124.npz": [
+    176846,
+    1796133838793609800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/chunk_000125_000149.npz": [
+    195971,
+    1796133864122699100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r5_repeat1/validity_maps/manifest.json": [
+    24652,
+    1796133864464547400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/chunk_000000_000024.npz": [
+    512379,
+    1796134475424720500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/chunk_000025_000049.npz": [
+    512134,
+    1796134498572459900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/chunk_000050_000074.npz": [
+    513444,
+    1796134520881019600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/chunk_000075_000099.npz": [
+    512029,
+    1796134544054380200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/chunk_000100_000124.npz": [
+    521243,
+    1796134566579776700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/chunk_000125_000149.npz": [
+    523782,
+    1796134589612029000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/label_maps/manifest.json": [
+    24652,
+    1796134590898907400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/samples/frame_0000_boundaries.png": [
+    392393,
+    1796134455686244800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796134455711999500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/samples/frame_0000_validity.png": [
+    1159,
+    1796134455716311100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/samples/frame_0149_boundaries.png": [
+    389625,
+    1796134590845677800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/samples/frame_0149_fixed_ids.png": [
+    409815,
+    1796134590873689500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/samples/frame_0149_validity.png": [
+    1675,
+    1796134590877639200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/chunk_000000_000024.npz": [
+    88217,
+    1796134476055072800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/chunk_000025_000049.npz": [
+    113711,
+    1796134499223712400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/chunk_000050_000074.npz": [
+    113077,
+    1796134521528005800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/chunk_000075_000099.npz": [
+    91412,
+    1796134544719558900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/chunk_000100_000124.npz": [
+    112738,
+    1796134567283512300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/chunk_000125_000149.npz": [
+    112645,
+    1796134590576717800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r15_repeat1/validity_maps/manifest.json": [
+    24649,
+    1796134590901866900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/chunk_000000_000024.npz": [
+    513019,
+    1796134114061936000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/chunk_000025_000049.npz": [
+    515304,
+    1796134137145525700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/chunk_000050_000074.npz": [
+    519866,
+    1796134159662307100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/chunk_000075_000099.npz": [
+    517492,
+    1796134182334913400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/chunk_000100_000124.npz": [
+    515688,
+    1796134205103153300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/chunk_000125_000149.npz": [
+    520321,
+    1796134228875778200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/label_maps/manifest.json": [
+    24652,
+    1796134229867176100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/samples/frame_0000_boundaries.png": [
+    392393,
+    1796134093419060100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796134093464152400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/samples/frame_0000_validity.png": [
+    1159,
+    1796134093469094500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/samples/frame_0149_boundaries.png": [
+    392111,
+    1796134229822101800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/samples/frame_0149_fixed_ids.png": [
+    389141,
+    1796134229856175300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/samples/frame_0149_validity.png": [
+    17472,
+    1796134229862189100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/chunk_000000_000024.npz": [
+    110629,
+    1796134114709423300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/chunk_000025_000049.npz": [
+    113766,
+    1796134137858914600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/chunk_000050_000074.npz": [
+    135607,
+    1796134160448637300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/chunk_000075_000099.npz": [
+    138684,
+    1796134183008903900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/chunk_000100_000124.npz": [
+    114502,
+    1796134205777982400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/chunk_000125_000149.npz": [
+    131948,
+    1796134229540919400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_propagation_r10_repeat1/validity_maps/manifest.json": [
+    24651,
+    1796134229870179400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/chunk_000000_000024.npz": [
+    503441,
+    1796133358631530400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/chunk_000025_000049.npz": [
+    506160,
+    1796133389047823800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/chunk_000050_000074.npz": [
+    507506,
+    1796133418431907500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/chunk_000075_000099.npz": [
+    507009,
+    1796133448245646500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/chunk_000100_000124.npz": [
+    510269,
+    1796133477325600100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/chunk_000125_000149.npz": [
+    509726,
+    1796133504052232100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/label_maps/manifest.json": [
+    24652,
+    1796133506225766700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/samples/frame_0000_boundaries.png": [
+    392393,
+    1796133333064876400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796133333094144500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/samples/frame_0000_validity.png": [
+    1159,
+    1796133333098217000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/samples/frame_0149_boundaries.png": [
+    392111,
+    1796133505904157700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/samples/frame_0149_fixed_ids.png": [
+    391340,
+    1796133506217775600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/samples/frame_0149_validity.png": [
+    17789,
+    1796133506222773500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/chunk_000000_000024.npz": [
+    529695,
+    1796133359535319800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/chunk_000025_000049.npz": [
+    561475,
+    1796133390044878800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/chunk_000050_000074.npz": [
+    567442,
+    1796133419320290600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/chunk_000075_000099.npz": [
+    558991,
+    1796133449265353700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/chunk_000100_000124.npz": [
+    558044,
+    1796133478272251500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/chunk_000125_000149.npz": [
+    556178,
+    1796133505471745700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cuda_baseline_r5_repeat1/validity_maps/manifest.json": [
+    24652,
+    1796133506228770900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/chunk_000000_000024.npz": [
+    512280,
+    1796133560658424700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/chunk_000025_000049.npz": [
+    511142,
+    1796133588168202800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/chunk_000050_000074.npz": [
+    517471,
+    1796133616464222700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/chunk_000075_000099.npz": [
+    514528,
+    1796133645033907600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/chunk_000100_000124.npz": [
+    514847,
+    1796133675190391500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/chunk_000125_000149.npz": [
+    519528,
+    1796133703610049400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/label_maps/manifest.json": [
+    24652,
+    1796133704766704600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/samples/frame_0000_boundaries.png": [
+    392393,
+    1796133534642346000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796133534669801300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/samples/frame_0000_validity.png": [
+    1159,
+    1796133534674814400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/samples/frame_0149_boundaries.png": [
+    392111,
+    1796133704703533600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/samples/frame_0149_fixed_ids.png": [
+    390182,
+    1796133704751527000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/samples/frame_0149_validity.png": [
+    17742,
+    1796133704760531500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/chunk_000000_000024.npz": [
+    153919,
+    1796133561414872800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/chunk_000025_000049.npz": [
+    178304,
+    1796133588946438600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/chunk_000050_000074.npz": [
+    177266,
+    1796133617219281600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/chunk_000075_000099.npz": [
+    178403,
+    1796133645721333700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/chunk_000100_000124.npz": [
+    176916,
+    1796133675892698700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/chunk_000125_000149.npz": [
+    195580,
+    1796133704381086700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r5_repeat1/validity_maps/manifest.json": [
+    24652,
+    1796133704772267600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/chunk_000000_000024.npz": [
+    511976,
+    1796134289843423000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/chunk_000025_000049.npz": [
+    511484,
+    1796134316334383900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/chunk_000050_000074.npz": [
+    519373,
+    1796134345137567200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/chunk_000075_000099.npz": [
+    514956,
+    1796134372205259000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/chunk_000100_000124.npz": [
+    517569,
+    1796134400467021400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/chunk_000125_000149.npz": [
+    524478,
+    1796134427825122000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/label_maps/manifest.json": [
+    24652,
+    1796134428552843400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/samples/frame_0000_boundaries.png": [
+    392393,
+    1796134264409762000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796134264437738500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/samples/frame_0000_validity.png": [
+    1159,
+    1796134264442758900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/samples/frame_0149_boundaries.png": [
+    392111,
+    1796134428515676900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/samples/frame_0149_fixed_ids.png": [
+    387955,
+    1796134428538757400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/samples/frame_0149_validity.png": [
+    17424,
+    1796134428544837200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/chunk_000000_000024.npz": [
+    87875,
+    1796134290454808200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/chunk_000025_000049.npz": [
+    113063,
+    1796134316971508300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/chunk_000050_000074.npz": [
+    111494,
+    1796134345871421400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/chunk_000075_000099.npz": [
+    114618,
+    1796134372915711900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/chunk_000100_000124.npz": [
+    91233,
+    1796134401121737000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/chunk_000125_000149.npz": [
+    132615,
+    1796134428305062100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r15_repeat1/validity_maps/manifest.json": [
+    24649,
+    1796134428555927300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/chunk_000000_000024.npz": [
+    512841,
+    1796133923245012900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/chunk_000025_000049.npz": [
+    511383,
+    1796133950688967700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/chunk_000050_000074.npz": [
+    518557,
+    1796133978367323000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/chunk_000075_000099.npz": [
+    515956,
+    1796134000179721400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/chunk_000100_000124.npz": [
+    518928,
+    1796134030172956800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/chunk_000125_000149.npz": [
+    528168,
+    1796134057988123400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/label_maps/manifest.json": [
+    24652,
+    1796134059020613400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/samples/frame_0000_boundaries.png": [
+    392393,
+    1796133897444356100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796133897491045200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/samples/frame_0000_validity.png": [
+    1159,
+    1796133897496110700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/samples/frame_0149_boundaries.png": [
+    389520,
+    1796134058976316500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/samples/frame_0149_fixed_ids.png": [
+    412763,
+    1796134059012617000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/samples/frame_0149_validity.png": [
+    1650,
+    1796134059016618300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/chunk_000000_000024.npz": [
+    110860,
+    1796133924155240600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/chunk_000025_000049.npz": [
+    134405,
+    1796133951251004500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/chunk_000050_000074.npz": [
+    134146,
+    1796133978992445000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/chunk_000075_000099.npz": [
+    136076,
+    1796134000904061800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/chunk_000100_000124.npz": [
+    133584,
+    1796134030834312100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/chunk_000125_000149.npz": [
+    113387,
+    1796134058699836200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_propagation_r10_repeat1/validity_maps/manifest.json": [
+    24651,
+    1796134059022623600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/chunk_000000_000024.npz": [
+    502280,
+    1796133129993770300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/chunk_000025_000049.npz": [
+    505637,
+    1796133164673669200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/chunk_000050_000074.npz": [
+    507795,
+    1796133199068468300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/chunk_000075_000099.npz": [
+    507190,
+    1796133232786519100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/chunk_000100_000124.npz": [
+    510741,
+    1796133266184223800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/chunk_000125_000149.npz": [
+    509646,
+    1796133300605251100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/label_maps/manifest.json": [
+    24652,
+    1796133301818817500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/samples/frame_0000_boundaries.png": [
+    392393,
+    1796133098551034600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796133098581154000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/samples/frame_0000_validity.png": [
+    1159,
+    1796133098586157800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/samples/frame_0149_boundaries.png": [
+    392111,
+    1796133301780442400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/samples/frame_0149_fixed_ids.png": [
+    391662,
+    1796133301806680500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/samples/frame_0149_validity.png": [
+    17846,
+    1796133301812799900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/chunk_000000_000024.npz": [
+    529647,
+    1796133130986274400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/chunk_000025_000049.npz": [
+    561452,
+    1796133165654355100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/chunk_000050_000074.npz": [
+    567562,
+    1796133200121988000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/chunk_000075_000099.npz": [
+    558832,
+    1796133233769913900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/chunk_000100_000124.npz": [
+    558201,
+    1796133267059838900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/chunk_000125_000149.npz": [
+    556248,
+    1796133301511578800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_1/benchmarks150_20261201/cpu_baseline_r5_repeat1/validity_maps/manifest.json": [
+    24652,
+    1796133301821298700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline_execution.txt": [
+    1466,
+    1796264186895283400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline_result.json": [
+    39024,
+    1796264187755139300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline_telemetry.json": [
+    142352,
+    1796264187720747700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_comparison.json": [
+    102574,
+    1796264438545032200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_decision.json": [
+    401,
+    1796264519280891200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_diagnostic_rgb.png": [
+    304889,
+    1796264435473058500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_fragmentation.png": [
+    205486,
+    1796264428118518000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_location_overlay_0700.png": [
+    1048014,
+    1796264436476417200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_location_overlay_0775.png": [
+    928457,
+    1796264437496944700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_location_overlay_0849.png": [
+    898900,
+    1796264438511118900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_matched_runs.json": [
+    85588,
+    1796264407094499700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair_execution.txt": [
+    1306,
+    1796264406621623900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair_result.json": [
+    38593,
+    1796264407088485800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair_telemetry.json": [
+    122381,
+    1796264407051413400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_stability.png": [
+    310189,
+    1796264431729952700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline_execution.txt": [
+    1453,
+    1796263633937660200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline_result.json": [
+    39095,
+    1796263634340768400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline_telemetry.json": [
+    152549,
+    1796263634300785400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_comparison.json": [
+    102753,
+    1796263911417134100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_decision.json": [
+    445,
+    1796263934851271300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_diagnostic_rgb.png": [
+    281632,
+    1796263907856497600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_fragmentation.png": [
+    192580,
+    1796263900911660400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_location_overlay_0000.png": [
+    1047793,
+    1796263909119398700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_location_overlay_0075.png": [
+    925737,
+    1796263910325589700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_location_overlay_0149.png": [
+    907437,
+    1796263911386129300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_matched_runs.json": [
+    85540,
+    1796263855478242300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair_execution.txt": [
+    1293,
+    1796263855141721000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair_result.json": [
+    38482,
+    1796263855470243900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair_telemetry.json": [
+    121460,
+    1796263855421177600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_stability.png": [
+    303575,
+    1796263904040501200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prior_artifacts_after_motion.json": [
+    78450,
+    1796264407827493600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prior_artifacts_after_prefix.json": [
+    78450,
+    1796263856775320700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prior_artifacts_after_smoke.json": [
+    78450,
+    1796263355545055200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prior_artifacts_before.json": [
+    78402,
+    1796263318172314900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair_execution.txt": [
+    577,
+    1796263354679002000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair_result.json": [
+    25051,
+    1796263354983986600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair_telemetry.json": [
+    21839,
+    1796263354949560000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/stage3_2_benchmark.csv": [
+    5864,
+    1796264438574627700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/stage3_2_summary.json": [
+    252451,
+    1796264560077094100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/stage3_2_verification_report.md": [
+    19551,
+    1796264550409477600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/test_log.txt": [
+    10864,
+    1796264454991991600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/frame_tracking_metrics.csv": [
+    37951,
+    1796264154771712700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/initial_labels.npy": [
+    1228928,
+    1796263952369492600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/region_tracking_metadata.csv": [
+    14351097,
+    1796264154771712700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/run_summary.json": [
+    38294,
+    1796264186814844700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/tracking_events.csv": [
+    953250,
+    1796264154766698700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/track_lifetimes.csv": [
+    234686,
+    1796264154853440000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/frame_tracking_metrics.csv": [
+    35477,
+    1796264377529333900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/initial_labels.npy": [
+    1228928,
+    1796264200163896500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/region_tracking_metadata.csv": [
+    12382839,
+    1796264377529333900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/run_summary.json": [
+    37855,
+    1796264406544398200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/tracking_events.csv": [
+    635196,
+    1796264377528335500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/track_lifetimes.csv": [
+    475135,
+    1796264377651833400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/frame_tracking_metrics.csv": [
+    37884,
+    1796263596377696100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/initial_labels.npy": [
+    1228928,
+    1796263362486112400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/region_tracking_metadata.csv": [
+    14116296,
+    1796263596376697000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/run_summary.json": [
+    38368,
+    1796263633810248200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/tracking_events.csv": [
+    995197,
+    1796263596375696600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/track_lifetimes.csv": [
+    234619,
+    1796263596442768100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/frame_tracking_metrics.csv": [
+    35172,
+    1796263824692000500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/initial_labels.npy": [
+    1228928,
+    1796263640934803300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/region_tracking_metadata.csv": [
+    12173146,
+    1796263824692000500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/run_summary.json": [
+    37746,
+    1796263855058064400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/tracking_events.csv": [
+    627757,
+    1796263824691447500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/track_lifetimes.csv": [
+    464874,
+    1796263824831536400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/frame_tracking_metrics.csv": [
+    7266,
+    1796263346997155200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/initial_labels.npy": [
+    1228928,
+    1796263321575401100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/region_tracking_metadata.csv": [
+    2344120,
+    1796263346997155200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/run_summary.json": [
+    24319,
+    1796263354658605800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/tracking_events.csv": [
+    111912,
+    1796263346996155500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/track_lifetimes.csv": [
+    97059,
+    1796263347023698700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/label_maps/chunk_000000_000024.npz": [
+    507144,
+    1796263340585609500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/label_maps/chunk_000025_000029.npz": [
+    103189,
+    1796263346429371000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/label_maps/manifest.json": [
+    5507,
+    1796263346560931600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/frame_0000_boundaries.png": [
+    392393,
+    1796263321781017500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796263321797018200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/frame_0000_validity.png": [
+    1159,
+    1796263321799020400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/frame_0029_boundaries.png": [
+    390737,
+    1796263346300899300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/frame_0029_fixed_ids.png": [
+    387389,
+    1796263346326017200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/frame_0029_validity.png": [
+    1715,
+    1796263346330014500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/source_0000_original.png": [
+    358441,
+    1796263321721404200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/source_0000_support.png": [
+    391732,
+    1796263321734479000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/source_0001_original.png": [
+    358320,
+    1796263322208517500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/source_0001_support.png": [
+    335766,
+    1796263322224441700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/source_0015_original.png": [
+    358266,
+    1796263330602936300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/source_0015_support.png": [
+    360207,
+    1796263330639452500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/source_0029_original.png": [
+    357866,
+    1796263346187454200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/samples/source_0029_support.png": [
+    335292,
+    1796263346215292600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/support_flags/chunk_000000_000024.npz": [
+    154260,
+    1796263339628394900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/support_flags/chunk_000025_000029.npz": [
+    35646,
+    1796263346892902900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/support_flags/manifest.json": [
+    5506,
+    1796263346953880900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/validity_maps/chunk_000000_000024.npz": [
+    158466,
+    1796263341399552300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/validity_maps/chunk_000025_000029.npz": [
+    36504,
+    1796263346760028800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/smoke_repair/validity_maps/manifest.json": [
+    5506,
+    1796263346816481800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/label_maps/chunk_000000_000024.npz": [
+    507144,
+    1796263675357817000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/label_maps/chunk_000025_000049.npz": [
+    507171,
+    1796263715531564700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/label_maps/chunk_000050_000074.npz": [
+    512762,
+    1796263743604116500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/label_maps/chunk_000075_000099.npz": [
+    509610,
+    1796263770695517500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/label_maps/chunk_000100_000124.npz": [
+    510680,
+    1796263796802108100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/label_maps/chunk_000125_000149.npz": [
+    514994,
+    1796263823581465900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/label_maps/manifest.json": [
+    24652,
+    1796263824651271000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/frame_0000_boundaries.png": [
+    392393,
+    1796263641721052900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796263641766990500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/frame_0000_validity.png": [
+    1159,
+    1796263641775985100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/frame_0149_boundaries.png": [
+    389387,
+    1796263824612035900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/frame_0149_fixed_ids.png": [
+    395838,
+    1796263824642274600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/frame_0149_validity.png": [
+    1704,
+    1796263824647272400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/source_0000_original.png": [
+    358441,
+    1796263641512267500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/source_0000_support.png": [
+    391732,
+    1796263641557859400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/source_0001_original.png": [
+    358320,
+    1796263643582354300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/source_0001_support.png": [
+    335766,
+    1796263643645285400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/source_0075_original.png": [
+    358144,
+    1796263745848631200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/source_0075_support.png": [
+    358263,
+    1796263745912727800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/source_0149_original.png": [
+    357663,
+    1796263822968503000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/samples/source_0149_support.png": [
+    334246,
+    1796263823002655000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/support_flags/chunk_000000_000024.npz": [
+    154260,
+    1796263674524595500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/support_flags/chunk_000025_000049.npz": [
+    179176,
+    1796263714738478900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/support_flags/chunk_000050_000074.npz": [
+    179842,
+    1796263742839520700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/support_flags/chunk_000075_000099.npz": [
+    180003,
+    1796263769907773000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/support_flags/chunk_000100_000124.npz": [
+    176440,
+    1796263796027725900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/support_flags/chunk_000125_000149.npz": [
+    176415,
+    1796263822691733800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/support_flags/manifest.json": [
+    24652,
+    1796263824656883600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/validity_maps/chunk_000000_000024.npz": [
+    158466,
+    1796263676069395100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/validity_maps/chunk_000025_000049.npz": [
+    185344,
+    1796263716216172200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/validity_maps/chunk_000050_000074.npz": [
+    186890,
+    1796263744296285000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/validity_maps/chunk_000075_000099.npz": [
+    186143,
+    1796263771422735500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/validity_maps/chunk_000100_000124.npz": [
+    183476,
+    1796263797463870100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/validity_maps/chunk_000125_000149.npz": [
+    183047,
+    1796263824298512600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_repair/validity_maps/manifest.json": [
+    24652,
+    1796263824653470900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/label_maps/chunk_000000_000024.npz": [
+    503441,
+    1796263392855894100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/label_maps/chunk_000025_000049.npz": [
+    506160,
+    1796263425933637200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/label_maps/chunk_000050_000074.npz": [
+    507506,
+    1796263476809887800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/label_maps/chunk_000075_000099.npz": [
+    507009,
+    1796263515128864400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/label_maps/chunk_000100_000124.npz": [
+    510269,
+    1796263556389066800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/label_maps/chunk_000125_000149.npz": [
+    509726,
+    1796263594727460600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/label_maps/manifest.json": [
+    24652,
+    1796263596312595300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/frame_0000_boundaries.png": [
+    392393,
+    1796263363069209600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/frame_0000_fixed_ids.png": [
+    381872,
+    1796263363104223200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/frame_0000_validity.png": [
+    1159,
+    1796263363111224900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/frame_0149_boundaries.png": [
+    392111,
+    1796263596262598600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/frame_0149_fixed_ids.png": [
+    391340,
+    1796263596301599400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/frame_0149_validity.png": [
+    17789,
+    1796263596307593400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/source_0000_original.png": [
+    358441,
+    1796263362920680800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/source_0000_support.png": [
+    391732,
+    1796263362950968500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/source_0001_original.png": [
+    358320,
+    1796263364434005200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/source_0001_support.png": [
+    356996,
+    1796263364460945600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/source_0075_original.png": [
+    358144,
+    1796263479877996700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/source_0075_support.png": [
+    356563,
+    1796263479918990200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/source_0149_original.png": [
+    357663,
+    1796263594038062400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/samples/source_0149_support.png": [
+    360340,
+    1796263594077983300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/support_flags/chunk_000000_000024.npz": [
+    546720,
+    1796263392090685800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/support_flags/chunk_000025_000049.npz": [
+    579819,
+    1796263425055516300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/support_flags/chunk_000050_000074.npz": [
+    586317,
+    1796263475893272600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/support_flags/chunk_000075_000099.npz": [
+    575835,
+    1796263514235764700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/support_flags/chunk_000100_000124.npz": [
+    576610,
+    1796263555490597600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/support_flags/chunk_000125_000149.npz": [
+    574265,
+    1796263593650154000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/support_flags/manifest.json": [
+    24652,
+    1796263596320594800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/validity_maps/chunk_000000_000024.npz": [
+    529695,
+    1796263393892973300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/validity_maps/chunk_000025_000049.npz": [
+    561475,
+    1796263426867702100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/validity_maps/chunk_000050_000074.npz": [
+    567442,
+    1796263477799291400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/validity_maps/chunk_000075_000099.npz": [
+    558991,
+    1796263516168114900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/validity_maps/chunk_000100_000124.npz": [
+    558081,
+    1796263557338378900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/validity_maps/chunk_000125_000149.npz": [
+    556205,
+    1796263595863723900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_baseline/validity_maps/manifest.json": [
+    24652,
+    1796263596317595200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/label_maps/chunk_000000_000024.npz": [
+    508059,
+    1796264227334440500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/label_maps/chunk_000025_000049.npz": [
+    509942,
+    1796264251807993100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/label_maps/chunk_000050_000074.npz": [
+    507949,
+    1796264287771487000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/label_maps/chunk_000075_000099.npz": [
+    508220,
+    1796264323926600200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/label_maps/chunk_000100_000124.npz": [
+    510265,
+    1796264349870663700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/label_maps/chunk_000125_000149.npz": [
+    515361,
+    1796264376482747300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/label_maps/manifest.json": [
+    24670,
+    1796264377488072500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/frame_0000_boundaries.png": [
+    392304,
+    1796264200631044500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/frame_0000_fixed_ids.png": [
+    382546,
+    1796264200665383800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/frame_0000_validity.png": [
+    1159,
+    1796264200669385600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/frame_0149_boundaries.png": [
+    388411,
+    1796264377451530000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/frame_0149_fixed_ids.png": [
+    391810,
+    1796264377480082300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/frame_0149_validity.png": [
+    1702,
+    1796264377484073000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/source_0700_original.png": [
+    357943,
+    1796264200496904200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/source_0700_support.png": [
+    391564,
+    1796264200527904500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/source_0701_original.png": [
+    357338,
+    1796264201761665100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/source_0701_support.png": [
+    334933,
+    1796264201793569500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/source_0775_original.png": [
+    357520,
+    1796264291329522200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/source_0775_support.png": [
+    356966,
+    1796264291367524800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/source_0849_original.png": [
+    357448,
+    1796264375805358600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/samples/source_0849_support.png": [
+    333348,
+    1796264375841359000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/support_flags/chunk_000000_000024.npz": [
+    157620,
+    1796264226563990700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/support_flags/chunk_000025_000049.npz": [
+    172913,
+    1796264250970362900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/support_flags/chunk_000050_000074.npz": [
+    174778,
+    1796264286787433100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/support_flags/chunk_000075_000099.npz": [
+    176930,
+    1796264323133584200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/support_flags/chunk_000100_000124.npz": [
+    176173,
+    1796264349020634700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/support_flags/chunk_000125_000149.npz": [
+    176265,
+    1796264375522214200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/support_flags/manifest.json": [
+    24670,
+    1796264377492189600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/validity_maps/chunk_000000_000024.npz": [
+    160594,
+    1796264227966595600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/validity_maps/chunk_000025_000049.npz": [
+    177577,
+    1796264252458898400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/validity_maps/chunk_000050_000074.npz": [
+    180137,
+    1796264288735553600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/validity_maps/chunk_000075_000099.npz": [
+    183746,
+    1796264324581301800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/validity_maps/chunk_000100_000124.npz": [
+    182431,
+    1796264350534121900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/validity_maps/chunk_000125_000149.npz": [
+    182134,
+    1796264377173063300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_repair/validity_maps/manifest.json": [
+    24670,
+    1796264377490171900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/label_maps/chunk_000000_000024.npz": [
+    506654,
+    1796263985455506400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/label_maps/chunk_000025_000049.npz": [
+    506533,
+    1796264018598004700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/label_maps/chunk_000050_000074.npz": [
+    502959,
+    1796264051346282200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/label_maps/chunk_000075_000099.npz": [
+    502340,
+    1796264083988516500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/label_maps/chunk_000100_000124.npz": [
+    507817,
+    1796264118073526800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/label_maps/chunk_000125_000149.npz": [
+    509684,
+    1796264153343934200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/label_maps/manifest.json": [
+    24670,
+    1796264154740931400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/frame_0000_boundaries.png": [
+    392304,
+    1796263953146880900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/frame_0000_fixed_ids.png": [
+    382546,
+    1796263953181879000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/frame_0000_validity.png": [
+    1159,
+    1796263953184813600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/frame_0149_boundaries.png": [
+    392018,
+    1796264154697595500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/frame_0149_fixed_ids.png": [
+    388927,
+    1796264154730318100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/frame_0149_validity.png": [
+    17332,
+    1796264154736662900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/source_0700_original.png": [
+    357943,
+    1796263952962674400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/source_0700_support.png": [
+    391564,
+    1796263953007371700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/source_0701_original.png": [
+    357338,
+    1796263955051599300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/source_0701_support.png": [
+    355772,
+    1796263955095670800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/source_0775_original.png": [
+    357520,
+    1796264054107623200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/source_0775_support.png": [
+    360305,
+    1796264054139548800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/source_0849_original.png": [
+    357448,
+    1796264152728415300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/samples/source_0849_support.png": [
+    356021,
+    1796264152757819400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/support_flags/chunk_000000_000024.npz": [
+    552382,
+    1796263984600776600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/support_flags/chunk_000025_000049.npz": [
+    562999,
+    1796264017772273300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/support_flags/chunk_000050_000074.npz": [
+    574434,
+    1796264050572537300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/support_flags/chunk_000075_000099.npz": [
+    575972,
+    1796264083147887100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/support_flags/chunk_000100_000124.npz": [
+    573948,
+    1796264117222471900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/support_flags/chunk_000125_000149.npz": [
+    579787,
+    1796264152395449600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/support_flags/manifest.json": [
+    24670,
+    1796264154748622600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/validity_maps/chunk_000000_000024.npz": [
+    534914,
+    1796263986475227700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/validity_maps/chunk_000025_000049.npz": [
+    546146,
+    1796264019645280500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/validity_maps/chunk_000050_000074.npz": [
+    557375,
+    1796264052350696600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/validity_maps/chunk_000075_000099.npz": [
+    557552,
+    1796264085010885000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/validity_maps/chunk_000100_000124.npz": [
+    557003,
+    1796264119054442800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/validity_maps/chunk_000125_000149.npz": [
+    560994,
+    1796264154349534400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/motion_baseline/validity_maps/manifest.json": [
+    24670,
+    1796264154743935300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/rgb_observations.csv.gz": [
+    27173695,
+    1796135649933144900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/stage4_review_evidence.json": [
+    12164,
+    1796135990332100400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/stage4_summary.json": [
+    60635,
+    1796135990414157500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/stage4_verification_report.md": [
+    14798,
+    1796135990334097800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/track_rgb_summary.csv": [
+    2944325,
+    1796135672010508100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/long20s_frame_0000.png": [
+    381532,
+    1796135505991503700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/long20s_frame_0683.png": [
+    385248,
+    1796135578549404200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/long20s_frame_1367.png": [
+    381277,
+    1796135649791770000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/original_frame_0000.png": [
+    358441,
+    1796135506087482200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/original_frame_0683.png": [
+    357586,
+    1796135578646221300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/original_frame_1367.png": [
+    357268,
+    1796135649919811900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/sample_frame_0000.png": [
+    351419,
+    1796135506061505200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/sample_frame_0683.png": [
+    349561,
+    1796135578616557100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/sample_frame_1367.png": [
+    351021,
+    1796135649886815200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00012_frame_0000.png": [
+    342340,
+    1796135505624945300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00015_frame_0000.png": [
+    342018,
+    1796135505693953300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00015_frame_0683.png": [
+    341551,
+    1796135578269194300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00015_frame_1367.png": [
+    341105,
+    1796135649431136600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00037_frame_0000.png": [
+    343211,
+    1796135505524702900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00037_frame_0683.png": [
+    342762,
+    1796135578023257300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00037_frame_1367.png": [
+    342321,
+    1796135649183247600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00038_frame_0000.png": [
+    343398,
+    1796135505557457000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00038_frame_0683.png": [
+    343047,
+    1796135578101441100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00038_frame_1367.png": [
+    342366,
+    1796135649233272000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00040_frame_0000.png": [
+    343639,
+    1796135505591456600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00040_frame_0001.png": [
+    343219,
+    1796135506204941400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00040_frame_0003.png": [
+    342909,
+    1796135506438438100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00052_frame_0000.png": [
+    342944,
+    1796135505728272300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00052_frame_0683.png": [
+    342767,
+    1796135578303121300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00052_frame_1367.png": [
+    342142,
+    1796135649466460000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00065_frame_0000.png": [
+    343138,
+    1796135505441235100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00065_frame_0001.png": [
+    342959,
+    1796135506238938700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00065_frame_0003.png": [
+    342514,
+    1796135506471462100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00068_frame_0000.png": [
+    342942,
+    1796135505474238500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00068_frame_0683.png": [
+    342477,
+    1796135577983334700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00068_frame_1367.png": [
+    342123,
+    1796135649271276000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00076_frame_0000.png": [
+    343135,
+    1796135505660952500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00076_frame_0683.png": [
+    342773,
+    1796135578196440500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00076_frame_1367.png": [
+    342302,
+    1796135649329277600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00085_frame_0000.png": [
+    343325,
+    1796135505761041800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00085_frame_0025.png": [
+    342952,
+    1796135508615537600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00085_frame_0051.png": [
+    342748,
+    1796135511475500600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00741_frame_0068.png": [
+    343265,
+    1796135513028261400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00741_frame_0095.png": [
+    343530,
+    1796135515692731300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_00741_frame_0123.png": [
+    342641,
+    1796135518786912400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_02168_frame_0233.png": [
+    342776,
+    1796135530049198600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_02168_frame_0332.png": [
+    341956,
+    1796135540762478900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_02168_frame_0431.png": [
+    342278,
+    1796135551503315300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_02368_frame_0261.png": [
+    343132,
+    1796135533360719500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_02368_frame_0262.png": [
+    343356,
+    1796135533500509600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_03359_frame_0363.png": [
+    342927,
+    1796135544174430900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_03359_frame_0364.png": [
+    342809,
+    1796135544321869900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_05847_frame_0636.png": [
+    343422,
+    1796135572738707800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_05847_frame_0662.png": [
+    342970,
+    1796135575852965400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_05847_frame_0689.png": [
+    343150,
+    1796135579302216400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_07533_frame_0840.png": [
+    343441,
+    1796135595099193800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_07533_frame_1103.png": [
+    343567,
+    1796135622342600700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_07533_frame_1367.png": [
+    342889,
+    1796135649396047300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_09284_frame_1030.png": [
+    343975,
+    1796135614763373100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_09284_frame_1198.png": [
+    343643,
+    1796135631691106600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_09284_frame_1367.png": [
+    343203,
+    1796135649147265500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_10769_frame_1192.png": [
+    343765,
+    1796135631055565200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_10769_frame_1200.png": [
+    343947,
+    1796135632090452100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/overlays/track_10769_frame_1208.png": [
+    343766,
+    1796135632935942300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_00012_raw_rgb.png": [
+    68403,
+    1796135687088275400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_00015_raw_rgb.png": [
+    157864,
+    1796135686075635100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_00037_raw_rgb.png": [
+    230581,
+    1796135690133374100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_00038_raw_rgb.png": [
+    311913,
+    1796135688167609500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_00040_raw_rgb.png": [
+    127308,
+    1796135689105946400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_00052_raw_rgb.png": [
+    353690,
+    1796135684887449400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_00065_raw_rgb.png": [
+    104554,
+    1796135692033410300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_00068_raw_rgb.png": [
+    350776,
+    1796135691084756700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_00076_raw_rgb.png": [
+    394870,
+    1796135683574979300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_00085_raw_rgb.png": [
+    184328,
+    1796135678124464400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_00741_raw_rgb.png": [
+    218555,
+    1796135677021637000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_02168_raw_rgb.png": [
+    230260,
+    1796135680851854500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_02368_raw_rgb.png": [
+    101870,
+    1796135673100251200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_03359_raw_rgb.png": [
+    89046,
+    1796135675786802200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_05847_raw_rgb.png": [
+    167044,
+    1796135679033923700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_07533_raw_rgb.png": [
+    234431,
+    1796135682061697700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_09284_raw_rgb.png": [
+    301449,
+    1796135680027916700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/plots/track_10769_raw_rgb.png": [
+    149870,
+    1796135674180803700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/rgb_observations.csv.gz": [
+    576509,
+    1796135454877250000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/stage4_summary.json": [
+    43070,
+    1796135479611301300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/stage4_verification_report.md": [
+    8472,
+    1796135479613385300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/track_rgb_summary.csv": [
+    90207,
+    1796135455098198300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/long20s_frame_0000.png": [
+    381532,
+    1796135450023347200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/long20s_frame_0014.png": [
+    382016,
+    1796135452450927900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/long20s_frame_0029.png": [
+    381249,
+    1796135454811125900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/original_frame_0000.png": [
+    358441,
+    1796135450116840700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/original_frame_0014.png": [
+    358459,
+    1796135452547931000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/original_frame_0029.png": [
+    357866,
+    1796135454874249200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/sample_frame_0000.png": [
+    357668,
+    1796135450093232500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/sample_frame_0014.png": [
+    357854,
+    1796135452522984400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/sample_frame_0029.png": [
+    356673,
+    1796135454857121200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00012_frame_0000.png": [
+    342340,
+    1796135449403067900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00015_frame_0000.png": [
+    342018,
+    1796135449494540700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00015_frame_0014.png": [
+    341896,
+    1796135452039536100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00015_frame_0029.png": [
+    341437,
+    1796135454530364400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00029_frame_0000.png": [
+    343507,
+    1796135449783027700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00029_frame_0014.png": [
+    343084,
+    1796135452229654600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00029_frame_0029.png": [
+    342623,
+    1796135454661349100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00037_frame_0000.png": [
+    343211,
+    1796135449159008000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00037_frame_0014.png": [
+    343091,
+    1796135451909203700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00037_frame_0029.png": [
+    342682,
+    1796135454439960500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00038_frame_0000.png": [
+    343398,
+    1796135449194814300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00038_frame_0014.png": [
+    343241,
+    1796135451939730200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00038_frame_0029.png": [
+    342702,
+    1796135454457960500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00040_frame_0000.png": [
+    343639,
+    1796135449228235800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00040_frame_0001.png": [
+    343219,
+    1796135450244336400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00040_frame_0003.png": [
+    342909,
+    1796135450674411200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00052_frame_0000.png": [
+    342944,
+    1796135449654826300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00052_frame_0014.png": [
+    343087,
+    1796135452135702500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00052_frame_0029.png": [
+    342609,
+    1796135454597930100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00054_frame_0000.png": [
+    343456,
+    1796135449698542800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00054_frame_0014.png": [
+    343410,
+    1796135452167440200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00054_frame_0029.png": [
+    342823,
+    1796135454618092200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00065_frame_0000.png": [
+    343138,
+    1796135449083637700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00065_frame_0001.png": [
+    342959,
+    1796135450378334200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00065_frame_0003.png": [
+    342514,
+    1796135450705165300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00068_frame_0000.png": [
+    342942,
+    1796135449122005000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00068_frame_0014.png": [
+    343155,
+    1796135451881203000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00068_frame_0029.png": [
+    342764,
+    1796135454421698500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00076_frame_0000.png": [
+    343135,
+    1796135449296181200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00076_frame_0014.png": [
+    343085,
+    1796135452001287700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00076_frame_0029.png": [
+    342627,
+    1796135454513364200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00083_frame_0000.png": [
+    343315,
+    1796135449583699700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00083_frame_0014.png": [
+    343191,
+    1796135452104079600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00083_frame_0029.png": [
+    342687,
+    1796135454575903900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00084_frame_0000.png": [
+    343336,
+    1796135449618637600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00084_frame_0009.png": [
+    343482,
+    1796135451254396500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00084_frame_0018.png": [
+    343488,
+    1796135453074571200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00091_frame_0000.png": [
+    343406,
+    1796135449739284000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00091_frame_0014.png": [
+    343234,
+    1796135452199402500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00091_frame_0029.png": [
+    342762,
+    1796135454639765400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00113_frame_0000.png": [
+    344576,
+    1796135449548068400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00113_frame_0014.png": [
+    344204,
+    1796135452073179800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00113_frame_0029.png": [
+    343872,
+    1796135454552365700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00139_frame_0000.png": [
+    343580,
+    1796135449261698900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00139_frame_0014.png": [
+    343529,
+    1796135451970243300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00139_frame_0029.png": [
+    343132,
+    1796135454495362100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00159_frame_0002.png": [
+    343122,
+    1796135450561364600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00159_frame_0003.png": [
+    342341,
+    1796135450735684200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00262_frame_0012.png": [
+    342831,
+    1796135451627335900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00262_frame_0019.png": [
+    342426,
+    1796135453218384100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00262_frame_0027.png": [
+    342207,
+    1796135454232826700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00298_frame_0018.png": [
+    343742,
+    1796135453041570200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00298_frame_0023.png": [
+    343010,
+    1796135453786617600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/overlays/track_00298_frame_0029.png": [
+    343114,
+    1796135454474979800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00012_raw_rgb.png": [
+    68403,
+    1796135468341603500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00015_raw_rgb.png": [
+    120119,
+    1796135467369294700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00029_raw_rgb.png": [
+    151035,
+    1796135459500958400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00037_raw_rgb.png": [
+    147663,
+    1796135471617534900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00038_raw_rgb.png": [
+    119323,
+    1796135469297901700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00040_raw_rgb.png": [
+    127308,
+    1796135470261927300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00052_raw_rgb.png": [
+    159105,
+    1796135472673652800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00054_raw_rgb.png": [
+    130335,
+    1796135466437656900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00065_raw_rgb.png": [
+    104554,
+    1796135474496237100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00068_raw_rgb.png": [
+    168836,
+    1796135473584479500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00076_raw_rgb.png": [
+    163812,
+    1796135465404756300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00083_raw_rgb.png": [
+    135107,
+    1796135463937378700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00084_raw_rgb.png": [
+    131667,
+    1796135456599737700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00091_raw_rgb.png": [
+    134304,
+    1796135460479189400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00113_raw_rgb.png": [
+    173293,
+    1796135461569950400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00139_raw_rgb.png": [
+    184777,
+    1796135458559545100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00159_raw_rgb.png": [
+    91738,
+    1796135455581638000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00262_raw_rgb.png": [
+    113660,
+    1796135457501027400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage4/smoke30/plots/track_00298_raw_rgb.png": [
+    116283,
+    1796135462686671800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/candidate_signals.csv.gz": [
+    19574133,
+    1796265460724395300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/rejected_windows.csv.gz": [
+    101,
+    1796265460723381100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/stage5_summary.json": [
+    28905,
+    1796265771024165000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/stage5_verification_report.md": [
+    9965,
+    1796265748688259600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/track_candidate_summary.csv": [
+    4804232,
+    1796265460723381100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/unittest.log": [
+    11652,
+    1796265771013167800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/plots/track_00012.png": [
+    50081,
+    1796265461704158900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/plots/track_00015.png": [
+    190051,
+    1796265463697480500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/plots/track_00052.png": [
+    300124,
+    1796265466202091200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/plots/track_00068.png": [
+    237962,
+    1796265467662274700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/plots/track_00076.png": [
+    225189,
+    1796265469722619300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/plots/track_00080.png": [
+    244309,
+    1796265471377262200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/plots/track_02368.png": [
+    68376,
+    1796265472469356600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/stage3_2_diagnostic/candidate_signals.csv.gz": [
+    17454853,
+    1796265610360769900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/stage3_2_diagnostic/rejected_windows.csv.gz": [
+    101,
+    1796265610359898300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/stage3_2_diagnostic/stage5_summary.json": [
+    33775,
+    1796265771028250500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/stage3_2_diagnostic/stage5_verification_report.md": [
+    568,
+    1796265617438573600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/stage3_2_diagnostic/track_candidate_summary.csv": [
+    8345200,
+    1796265610359898300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/stage3_2_diagnostic/plots/stage3_2/motion_paired.png": [
+    406734,
+    1796265724182804100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage5/stage3_2_diagnostic/plots/stage3_2/prefix_paired.png": [
+    425744,
+    1796265720548333600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage6/pulsatility_features.csv.gz": [
+    81448,
+    1796267022388344700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage6/stage6_summary.json": [
+    140841,
+    1796267116372696100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage6/stage6_verification_report.md": [
+    9956,
+    1796267091984199600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage6/test_results.txt": [
+    13214,
+    1796267038355678400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage6/window_eligibility.csv": [
+    13306581,
+    1796267022268413100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage6/window_summary.csv": [
+    15538,
+    1796267022467004800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage6/plots/probe_00015.png": [
+    178242,
+    1796267031107889600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage6/plots/probe_00052.png": [
+    153742,
+    1796267028824175800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage6/plots/probe_00068.png": [
+    153299,
+    1796267024364559100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage6/plots/probe_00076.png": [
+    180899,
+    1796267033620322400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage6/plots/probe_00080.png": [
+    149197,
+    1796267026323990300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage6/plots/window_distributions.png": [
+    287409,
+    1796267038347600800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/fixed_probe_review.csv": [
+    9083,
+    1796267963150077900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/frequency_groups.csv": [
+    6687,
+    1796267963030947600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/region_quality_scores.csv": [
+    789172,
+    1796267963026427100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/selected_regions.csv": [
+    1969,
+    1796267963033950300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/selection_sensitivity.csv": [
+    6636,
+    1796267963039475200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/stage7_config.json": [
+    4815,
+    1796267962731939700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/stage7_summary.json": [
+    26363,
+    1796268068316542800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/stage7_verification_report.md": [
+    11060,
+    1796268068142419000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/test_results.txt": [
+    14292,
+    1796267975134996300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/window_selection_summary.csv": [
+    5054,
+    1796267963035945900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/plots/group_evidence.png": [
+    44958,
+    1796268066777596100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/plots/score_distributions.png": [
+    64245,
+    1796268066078089100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/plots/selected_id_persistence.png": [
+    37993,
+    1796268068139419600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/plots/selection_counts.png": [
+    40113,
+    1796268067568750500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/stage6_anchor_one_nominal_frame/pulsatility_features.csv": [
+    282646,
+    1796267973797057500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/stage6_anchor_one_nominal_frame/summary.json": [
+    1088,
+    1796267973799057600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage7/stage6_anchor_one_nominal_frame/window_eligibility.csv": [
+    10698052,
+    1796267972973553100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/constituent_window_signals.csv.gz": [
+    170936,
+    1796270824960322000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/fused_timeline.csv": [
+    678861,
+    1796270825061059400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/fused_window_signals.csv.gz": [
+    190166,
+    1796270824832913500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/fusion_region_weights.csv": [
+    3750,
+    1796270824644723200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/fusion_window_summary.csv": [
+    5206,
+    1796270824623620300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/pairwise_correlations.csv": [
+    3919,
+    1796270824646716500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/stage8_config.json": [
+    2017,
+    1796270824385394600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/stage8_summary.json": [
+    27812,
+    1796270896283100900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/stage8_verification_report.md": [
+    7364,
+    1796270896265106700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/test_results.txt": [
+    15642,
+    1796270829435465600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/window_psd.csv": [
+    186739,
+    1796270824976812000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/window_spectral_metrics.csv": [
+    4795,
+    1796270824978318400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/plots/constituents_chrom_window_2.png": [
+    387174,
+    1796270827673897700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/plots/constituents_pos_window_0.png": [
+    285774,
+    1796270826576075400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/plots/constituents_pos_window_2.png": [
+    217090,
+    1796270827087594200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/plots/fusion_overview.png": [
+    275760,
+    1796270826028612100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/plots/spatial_chrom_frame_0888.png": [
+    124531,
+    1796270828536808400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/plots/spatial_pos_frame_0296.png": [
+    118985,
+    1796270827945787300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage8/plots/spatial_pos_frame_0888.png": [
+    119695,
+    1796270828223493700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage9/heart_rate_paired_comparison.csv": [
+    414,
+    1796278349173484500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage9/heart_rate_summary.json": [
+    9909,
+    1796278418454019500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage9/heart_rate_windows.csv": [
+    8989,
+    1796278349169485500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage9/saved_uniform_diagnostic.csv": [
+    856,
+    1796278349288567200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage9/spectral_peaks.csv": [
+    5581,
+    1796278349177563000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage9/stage9_config.json": [
+    1599,
+    1796278349115537200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage9/stage9_verification_report.md": [
+    6159,
+    1796278418414561000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage9/test_results.txt": [
+    16599,
+    1796278354069811400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage9/plots/candidate_bpm.png": [
+    38701,
+    1796278353611406500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage9/plots/saved_uniform_diagnostic.png": [
+    52638,
+    1796278354018066400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage9/plots/waveforms.png": [
+    219654,
+    1796278350610318500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage9/plots/window_psd.png": [
+    214903,
+    1796278352926353700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/alignment_sensitivity.csv": [
+    10424,
+    1796299278146804000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/evaluation_metrics.csv": [
+    1037,
+    1796299278142581800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/evaluation_windows.csv": [
+    5159,
+    1796299278141563800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/paired_comparison.csv": [
+    860,
+    1796299278143580000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/reference_timing_diagnostics.json": [
+    3444,
+    1796299278137142300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/reference_windows.csv": [
+    1557,
+    1796299278139156000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/stage10_config.json": [
+    3967,
+    1796299278069098800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/stage10_summary.json": [
+    16386,
+    1796299351590024600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/stage10_verification_report.md": [
+    7772,
+    1796299351564285600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/test_results.txt": [
+    17498,
+    1796299281191924900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/plots/absolute_error.png": [
+    37959,
+    1796299279449555500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/plots/coverage.png": [
+    39227,
+    1796299279891732300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/plots/hr_comparison.png": [
+    65570,
+    1796299278930137400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage10/plots/waveform_diagnostic.png": [
+    429385,
+    1796299281052711100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11/stage11_summary.json": [
+    21064,
+    1796299758671293700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11/stage11_verification_report.md": [
+    2339,
+    1796299758639816100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11/test_results.txt": [
+    17045,
+    1796299748093846700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/baseline_candidate_signals.csv.gz": [
+    53229,
+    1796300783688516500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/baseline_heart_rate_windows.csv": [
+    5192,
+    1796300784676815200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/baseline_prediction_freeze.json": [
+    24477,
+    1796300789442955300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/baseline_roi_rgb.csv.gz": [
+    113982,
+    1796300779730298200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/comparison_metrics.csv": [
+    3294,
+    1796300814481588700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/comparison_windows.csv": [
+    5358,
+    1796300814479194800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/detection_diagnostics.json": [
+    3236,
+    1796300784679815500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/matched_comparisons.csv": [
+    10052,
+    1796300814484577200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/stage11_config.json": [
+    15664,
+    1796300651688208000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/stage11_summary.json": [
+    50017,
+    1796300818297732000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/stage11_verification_report.md": [
+    9716,
+    1796300818150819700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/test_results.txt": [
+    18561,
+    1796300651691206400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/absolute_error_comparison.png": [
+    132074,
+    1796300815598453800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/baseline_psd.png": [
+    114410,
+    1796300784674814900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/baseline_waveforms.png": [
+    252012,
+    1796300784070717100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/coverage_comparison.png": [
+    54738,
+    1796300815877467300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/frame_0000_original.png": [
+    358441,
+    1796300779948565600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/frame_0000_overlay.png": [
+    359408,
+    1796300779984762300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/frame_0296_original.png": [
+    358232,
+    1796300780018406200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/frame_0296_overlay.png": [
+    359249,
+    1796300780048452600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/frame_0592_original.png": [
+    357776,
+    1796300780081328800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/frame_0592_overlay.png": [
+    358770,
+    1796300780111679900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/frame_0683_original.png": [
+    357586,
+    1796300780149510900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/frame_0683_overlay.png": [
+    358522,
+    1796300780187862000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/frame_0888_original.png": [
+    357861,
+    1796300780225880700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/frame_0888_overlay.png": [
+    358841,
+    1796300780264402500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/frame_1367_original.png": [
+    357268,
+    1796300780301404100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/frame_1367_overlay.png": [
+    358162,
+    1796300780336686400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/hr_four_methods.png": [
+    45592,
+    1796300814889384500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended/plots/roi_examples.png": [
+    1659111,
+    1796300783335924500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended_smoke/baseline_roi_rgb.csv.gz": [
+    2307,
+    1796300626330835900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended_smoke/smoke_summary.json": [
+    2314,
+    1796300627809924300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended_smoke/plots/frame_0000_original.png": [
+    358441,
+    1796300626437261600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended_smoke/plots/frame_0000_overlay.png": [
+    359408,
+    1796300626475342300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended_smoke/plots/frame_0023_original.png": [
+    357774,
+    1796300626503977200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended_smoke/plots/frame_0023_overlay.png": [
+    358882,
+    1796300626532433400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage11_amended_smoke/plots/roi_examples.png": [
+    579749,
+    1796300627727594400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/candidate_diagnostics.csv": [
+    2917269,
+    1796376599341664400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/failure_mechanisms.csv": [
+    3355,
+    1796376719679198700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/frequency_groups.csv": [
+    20219,
+    1796376598884700000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/fusion_diagnostics.csv": [
+    13585,
+    1796376600463936900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/global_rgb_observations.csv": [
+    382651,
+    1796376598866787800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/illumination_diagnostics.csv": [
+    1488964,
+    1796376599576124800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/input_hashes.json": [
+    211646,
+    1796376719447380600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/motion_diagnostics.csv": [
+    4398679,
+    1796376600264839900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/rgb_consistency_diagnostics.csv": [
+    1111451,
+    1796376600427786800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/selected_region_pairs.csv": [
+    47227,
+    1796376600458935400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/selection_gate_analysis.csv": [
+    54893,
+    1796376598878701200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/selection_windows.csv": [
+    3916,
+    1796376598886706200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/spatial_diagnostics.csv": [
+    104595,
+    1796376600448050800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/stage13_1_summary.json": [
+    1247,
+    1796376721804758600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/stage13_1_verification_report.md": [
+    23446,
+    1796376721802759400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/test_results.txt": [
+    20863,
+    1796376715275420700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/original_recording/selected_region_pairs.csv": [
+    1347,
+    1796376600475053300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/original_recording/selection_windows.csv": [
+    1182,
+    1796376600468937500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/original_recording/spatial_diagnostics.csv": [
+    12524,
+    1796376600473130600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/recording_02/selected_region_pairs.csv": [
+    46114,
+    1796376600504169500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/recording_02/selection_windows.csv": [
+    3041,
+    1796376600478146300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/recording_02/spatial_diagnostics.csv": [
+    93268,
+    1796376600494162700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/candidate_oracle_errors.csv": [
+    486933,
+    1796376600669976300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/frozen_window_comparison.csv": [
+    5032,
+    1796376600575453900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/fusion_oracle_comparison.csv": [
+    2365,
+    1796376600672984000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/oracle_candidate_analysis.csv": [
+    34597,
+    1796376600582980000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/plots/original_recording_primary/candidate_bpm_distributions.png": [
+    72804,
+    1796376604173738600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/plots/original_recording_primary/failure_summary.png": [
+    28439,
+    1796376720568117600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/plots/original_recording_primary/quality_vs_error.png": [
+    135604,
+    1796376606585118800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/plots/recording_02_primary/candidate_bpm_distributions.png": [
+    168170,
+    1796376621233580100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/plots/recording_02_primary/failure_summary.png": [
+    29397,
+    1796376721243292200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/plots/recording_02_primary/quality_vs_error.png": [
+    220764,
+    1796376626890052800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/plots/recording_02_secondary/candidate_bpm_distributions.png": [
+    163634,
+    1796376646401791100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/plots/recording_02_secondary/failure_summary.png": [
+    27987,
+    1796376721799762800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/reference_informed/plots/recording_02_secondary/quality_vs_error.png": [
+    228960,
+    1796376649936458000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/original_recording_primary/candidate_quality.png": [
+    40761,
+    1796376610487044100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/original_recording_primary/existing_spatial_overlays.png": [
+    148647,
+    1796376665141207400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/original_recording_primary/fused_waveforms.png": [
+    400884,
+    1796376615531775300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/original_recording_primary/gate_rejections.png": [
+    57186,
+    1796376608768573000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/original_recording_primary/illumination_spectra.png": [
+    189915,
+    1796376612293905700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/original_recording_primary/motion_spectra.png": [
+    428329,
+    1796376613758349000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/original_recording_primary/rgb_relationships.png": [
+    82792,
+    1796376616600146600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/original_recording_primary/selection_funnel.png": [
+    80343,
+    1796376607191249100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/original_recording_primary/spatial_chrom_frame_0888.png": [
+    124531,
+    1796376664559703400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/original_recording_primary/spatial_pos_frame_0296.png": [
+    118985,
+    1796376664630713900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/original_recording_primary/spatial_pos_frame_0888.png": [
+    119695,
+    1796376664694341900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_primary/candidate_quality.png": [
+    40566,
+    1796376630613446600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_primary/existing_spatial_overlays.png": [
+    802573,
+    1796376663326097000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_primary/fused_waveforms.png": [
+    826702,
+    1796376639618563800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_primary/gate_rejections.png": [
+    57827,
+    1796376629090229900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_primary/illumination_spectra.png": [
+    222983,
+    1796376632884404200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_primary/motion_spectra.png": [
+    583005,
+    1796376635747248000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_primary/primary_1_superpixel_chrom_0598.png": [
+    376080,
+    1796376662234619400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_primary/primary_2_superpixel_chrom_0897.png": [
+    377800,
+    1796376662294622700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_primary/primary_3_superpixel_chrom_1196.png": [
+    377651,
+    1796376662350698500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_primary/primary_4_superpixel_chrom_1495.png": [
+    378681,
+    1796376662407072200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_primary/rgb_relationships.png": [
+    114785,
+    1796376640842891600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_primary/selection_funnel.png": [
+    123936,
+    1796376627917164800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/candidate_quality.png": [
+    36240,
+    1796376652710561200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/existing_spatial_overlays.png": [
+    988815,
+    1796376664512710500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/fused_waveforms.png": [
+    965246,
+    1796376660988839700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/gate_rejections.png": [
+    58367,
+    1796376651602195000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/illumination_spectra.png": [
+    276334,
+    1796376654859464800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/motion_spectra.png": [
+    676210,
+    1796376657432801600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/rgb_relationships.png": [
+    121423,
+    1796376662118393600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/secondary_0_superpixel_chrom_0329.png": [
+    377048,
+    1796376663445043700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/secondary_1_superpixel_chrom_0628.png": [
+    376754,
+    1796376663493262300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/secondary_2_superpixel_chrom_0927.png": [
+    378803,
+    1796376663550261400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/secondary_3_superpixel_chrom_1226.png": [
+    378689,
+    1796376663594189000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/secondary_4_superpixel_chrom_1525.png": [
+    378318,
+    1796376663643103100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage13_1/plots/recording_02_secondary/selection_funnel.png": [
+    130109,
+    1796376650531149300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_checkpoint.json": [
+    5505,
+    1796307435851774900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_checkpoint.json": [
+    9475,
+    1796307248063739400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/post_run_verification.md": [
+    1576,
+    1796307499378198400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_checkpoint.json": [
+    4953,
+    1796307373376273600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/recording_manifest.json": [
+    1936,
+    1796303897713862700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/stage12_config.json": [
+    4853,
+    1796303898138081800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/stage12_protocol.json": [
+    2901,
+    1796303898140188700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/verification_report.md": [
+    9234,
+    1796307434959288100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/development_comparison_descriptive.csv": [
+    508,
+    1796307395861281400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/future_runtime_budget.csv": [
+    165,
+    1796307398012348500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/matched_comparisons.csv": [
+    20345,
+    1796307393020224000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/matched_metrics.json": [
+    9281,
+    1796307393021208300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/reference_timing_diagnostics.json": [
+    13272,
+    1796307393022211700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/robustness_metrics.csv": [
+    2693,
+    1796307393018209600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/robustness_windows.csv": [
+    61988,
+    1796307393017208800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/runtime.csv": [
+    870,
+    1796307397733877600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/summary.json": [
+    93649,
+    1796307398030797900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/test_results.txt": [
+    20263,
+    1796307392891424800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/clean_0000.png": [
+    396378,
+    1796303909640813200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/clean_0299.png": [
+    394492,
+    1796304419280521000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/clean_0329.png": [
+    394846,
+    1796304472644079900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/clean_0598.png": [
+    393548,
+    1796304861400640300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/clean_0628.png": [
+    393989,
+    1796304886242021100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/clean_0897.png": [
+    393366,
+    1796305244816668500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/clean_0927.png": [
+    393884,
+    1796305295854425400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/clean_1196.png": [
+    393279,
+    1796305779716359600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/clean_1226.png": [
+    394295,
+    1796305835124696200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/clean_1495.png": [
+    393932,
+    1796306331871227700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/clean_1525.png": [
+    393459,
+    1796306387631320500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/clean_2049.png": [
+    395199,
+    1796307244446815700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/frame_provenance.csv": [
+    684078,
+    1796307244673994100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/pixels_0000.png": [
+    358556,
+    1796303909666748200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/pixels_0299.png": [
+    355734,
+    1796304419305514900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/pixels_0329.png": [
+    356031,
+    1796304472675175700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/pixels_0598.png": [
+    356027,
+    1796304861416622700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/pixels_0628.png": [
+    355795,
+    1796304886262773100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/pixels_0897.png": [
+    355955,
+    1796305244839793500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/pixels_0927.png": [
+    355462,
+    1796305295882069000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/pixels_1196.png": [
+    355433,
+    1796305779742952300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/pixels_1226.png": [
+    355252,
+    1796305835152701600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/pixels_1495.png": [
+    355020,
+    1796306331895235800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/pixels_1525.png": [
+    355141,
+    1796306387657173000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/pixels_2049.png": [
+    357096,
+    1796307244458810100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/rgb.csv.gz": [
+    40658577,
+    1796307244462810400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/roi_rgb.json": [
+    1221328,
+    1796307244711997700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/tracking_diagnostics.csv": [
+    109985,
+    1796307244689994300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/analysis_provenance.json": [
+    272,
+    1796307319077581800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/estimator_waveforms.csv": [
+    1385805,
+    1796307372076343700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/extraction_manifest.json": [
+    9475,
+    1796307319071582600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/frequency_spectra.csv": [
+    98851,
+    1796307372090913200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/predictions.json": [
+    73010,
+    1796307371811303400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/prediction_diagnostics.json": [
+    6304,
+    1796307372092915700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/prediction_freeze.json": [
+    4119,
+    1796307373269866100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/recording_manifest.json": [
+    1936,
+    1796307319068580600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/roi_candidate_samples.csv": [
+    199949,
+    1796307348315244500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/stage12_config.json": [
+    4853,
+    1796307319041148700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/stage12_protocol.json": [
+    2901,
+    1796307319064581900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/superpixel_candidate_samples.csv.gz": [
+    8961866,
+    1796307348248355800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/track_lifetimes.csv": [
+    402380,
+    1796307342009444200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/constituent_window_signals.csv.gz": [
+    560601,
+    1796307359381160600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/eligibility_failure_counts.json": [
+    1339,
+    1796307358607514700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/fused_timeline.csv": [
+    974133,
+    1796307359568950300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/fused_window_signals.csv.gz": [
+    334793,
+    1796307358846473600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/fusion_region_weights.csv": [
+    13670,
+    1796307358626336400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/fusion_window_summary.csv": [
+    8144,
+    1796307358621319500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/pairwise_correlations.csv": [
+    33131,
+    1796307358637421200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/pulsatility_features.csv": [
+    777394,
+    1796307358589136100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/region_eligibility.csv.gz": [
+    284041,
+    1796307356922640100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/selected_regions.csv": [
+    5097,
+    1796307358616711200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/selection_decisions.csv": [
+    6906,
+    1796307358612636800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/window_psd.csv": [
+    486910,
+    1796307359445159400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/primary/window_spectral_metrics.csv": [
+    12538,
+    1796307359448206200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/constituent_window_signals.csv.gz": [
+    985305,
+    1796307371501416700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/eligibility_failure_counts.json": [
+    1337,
+    1796307370244899000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/fused_timeline.csv": [
+    974175,
+    1796307371778301200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/fused_window_signals.csv.gz": [
+    348321,
+    1796307370467113100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/fusion_region_weights.csv": [
+    24644,
+    1796307370255261800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/fusion_window_summary.csv": [
+    8587,
+    1796307370250823000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/pairwise_correlations.csv": [
+    96269,
+    1796307370271307900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/pulsatility_features.csv": [
+    859852,
+    1796307370240523100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/region_eligibility.csv.gz": [
+    283329,
+    1796307368274686200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/selected_regions.csv": [
+    8801,
+    1796307370248864800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/selection_decisions.csv": [
+    7733,
+    1796307370246864400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/window_psd.csv": [
+    776824,
+    1796307371627526800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/secondary/window_spectral_metrics.csv": [
+    19706,
+    1796307371634450600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000000_000049.npz": [
+    979518,
+    1796303998067999000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000050_000099.npz": [
+    981710,
+    1796304090260140100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000100_000149.npz": [
+    991990,
+    1796304182741534800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000150_000199.npz": [
+    986895,
+    1796304276181539100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000200_000249.npz": [
+    981125,
+    1796304329072005800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000250_000299.npz": [
+    977863,
+    1796304418802511900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000300_000349.npz": [
+    977048,
+    1796304509583564500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000350_000399.npz": [
+    982312,
+    1796304598167515400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000400_000449.npz": [
+    982036,
+    1796304689906376000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000450_000499.npz": [
+    990115,
+    1796304780065008600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000500_000549.npz": [
+    989968,
+    1796304820330623300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000550_000599.npz": [
+    983749,
+    1796304862844319100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000600_000649.npz": [
+    979024,
+    1796304904382056500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000650_000699.npz": [
+    980490,
+    1796304949715919400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000700_000749.npz": [
+    982354,
+    1796305000122742800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000750_000799.npz": [
+    990553,
+    1796305081907236400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000800_000849.npz": [
+    987384,
+    1796305166934225900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000850_000899.npz": [
+    978530,
+    1796305249272221600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000900_000949.npz": [
+    981279,
+    1796305334704299000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_000950_000999.npz": [
+    985356,
+    1796305419661843400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001000_001049.npz": [
+    986629,
+    1796305514475098600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001050_001099.npz": [
+    986108,
+    1796305604871099000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001100_001149.npz": [
+    993734,
+    1796305696469348500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001150_001199.npz": [
+    993412,
+    1796305786692496100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001200_001249.npz": [
+    988556,
+    1796305879482423300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001250_001299.npz": [
+    988448,
+    1796305968957017500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001300_001349.npz": [
+    983924,
+    1796306055981394600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001350_001399.npz": [
+    985499,
+    1796306150760466000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001400_001449.npz": [
+    992120,
+    1796306243311643900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001450_001499.npz": [
+    988343,
+    1796306340449152500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001500_001549.npz": [
+    994893,
+    1796306431632329200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001550_001599.npz": [
+    995024,
+    1796306523876322300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001600_001649.npz": [
+    986418,
+    1796306615385953200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001650_001699.npz": [
+    975953,
+    1796306706707779100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001700_001749.npz": [
+    974680,
+    1796306800914031000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001750_001799.npz": [
+    977531,
+    1796306893687008600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001800_001849.npz": [
+    974310,
+    1796306986978200300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001850_001899.npz": [
+    979706,
+    1796307079363102800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001900_001949.npz": [
+    980607,
+    1796307162420459300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_001950_001999.npz": [
+    987532,
+    1796307204302774800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/chunk_002000_002049.npz": [
+    981248,
+    1796307244153653700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/extraction_01/label_maps/manifest.json": [
+    313531,
+    1796307244635988700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/development_descriptive.png": [
+    52497,
+    1796307396067444400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/hr_error_coverage.png": [
+    173529,
+    1796307393860418100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/runtime.png": [
+    73278,
+    1796307398004222800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/waveforms_spectra_primary.png": [
+    389560,
+    1796307394840074600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/waveforms_spectra_secondary.png": [
+    394995,
+    1796307395851352700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/roi_review/detector_review.csv": [
+    69,
+    1796307397731158000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/roi_review/valid_0927.png": [
+    340149,
+    1796307397730621800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/primary_0_superpixel_chrom_0299.png": [
+    380201,
+    1796307396364802200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/primary_0_superpixel_pos_0299.png": [
+    378625,
+    1796307396330802200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/primary_1_superpixel_chrom_0598.png": [
+    376080,
+    1796307396626133100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/primary_1_superpixel_pos_0598.png": [
+    377559,
+    1796307396601059400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/primary_2_superpixel_chrom_0897.png": [
+    377800,
+    1796307396881276100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/primary_2_superpixel_pos_0897.png": [
+    377675,
+    1796307396860349900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/primary_3_superpixel_chrom_1196.png": [
+    377651,
+    1796307397143956600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/primary_3_superpixel_pos_1196.png": [
+    377409,
+    1796307397121953200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/primary_4_superpixel_chrom_1495.png": [
+    378681,
+    1796307397378412000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/primary_4_superpixel_pos_1495.png": [
+    378019,
+    1796307397358414900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/review.csv": [
+    2595,
+    1796307397572284200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/secondary_0_superpixel_chrom_0329.png": [
+    377048,
+    1796307396499312300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/secondary_0_superpixel_pos_0329.png": [
+    379020,
+    1796307396475311200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/secondary_1_superpixel_chrom_0628.png": [
+    376754,
+    1796307396765759000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/secondary_1_superpixel_pos_0628.png": [
+    378207,
+    1796307396740751900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/secondary_2_superpixel_chrom_0927.png": [
+    378803,
+    1796307397016763200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/secondary_2_superpixel_pos_0927.png": [
+    378200,
+    1796307396994753300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/secondary_3_superpixel_chrom_1226.png": [
+    378689,
+    1796307397261312100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/secondary_3_superpixel_pos_1226.png": [
+    378585,
+    1796307397240654100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/secondary_4_superpixel_chrom_1525.png": [
+    378318,
+    1796307397492722400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/evaluation_01/plots/selected_region_overlays/secondary_4_superpixel_pos_1525.png": [
+    377936,
+    1796307397472718700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/planned_runs.csv": [
+    480,
+    1796301743297836000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/prior_artifacts_manifest.json": [
+    74026,
+    1796301743158896900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/recording_inventory.csv": [
+    757,
+    1796301743297836000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/runtime_budget.csv": [
+    588,
+    1796301815922328900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/smoke_results.json": [
+    6269,
+    1796301815920327800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/stage12_config.json": [
+    3918,
+    1796301743290320600
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/stage12_protocol.json": [
+    2556,
+    1796301743159898200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/stage12_summary.json": [
+    11120,
+    1796301817534105500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/stage12_verification_report.md": [
+    3362,
+    1796301817032518800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/test_results.txt": [
+    19584,
+    1796301760725835200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/clean/clean_0000.png": [
+    395898,
+    1796301764073181400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/clean/clean_0029.png": [
+    395302,
+    1796301787880285400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/clean/frame_provenance.csv": [
+    10125,
+    1796301788619652400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/clean/pixels_0000.png": [
+    358441,
+    1796301764090196900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/clean/pixels_0029.png": [
+    357866,
+    1796301787897284400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/clean/rgb.csv.gz": [
+    574767,
+    1796301787902286000
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/clean/roi_rgb.json": [
+    17763,
+    1796301788622206800
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/clean/tracking_diagnostics.csv": [
+    1641,
+    1796301788621160300
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/translation/frame_provenance.csv": [
+    10956,
+    1796301815591657700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/translation/pixels_0000.png": [
+    358441,
+    1796301791417337500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/translation/pixels_0029.png": [
+    360940,
+    1796301814971150100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/translation/rgb.csv.gz": [
+    566559,
+    1796301815002234500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/translation/roi_rgb.json": [
+    17774,
+    1796301815594656700
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/translation/tracking_diagnostics.csv": [
+    1638,
+    1796301815593657200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/translation/translation_0000.png": [
+    396744,
+    1796301791401330100
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/translation/translation_0029.png": [
+    399026,
+    1796301814957415400
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/translation/label_maps/chunk_000000_000029.npz": [
+    589496,
+    1796301815472903200
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/translation/label_maps/manifest.json": [
+    5002,
+    1796301815589669900
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/clean/label_maps/chunk_000000_000029.npz": [
+    602984,
+    1796301788454482500
+  ],
+  "Temporal_Superpixel_rPPG/outputs/stage12/12a_20261203/clean/label_maps/manifest.json": [
+    5002,
+    1796301788618278200
+  ],
+  "Temporal_Superpixel_rPPG/benchmark_stage31.py": [
+    8256,
+    1796263227078197100
+  ],
+  "Temporal_Superpixel_rPPG/benchmark_stage32.py": [
+    5933,
+    1796263313422528400
+  ],
+  "Temporal_Superpixel_rPPG/cuda_smoke.py": [
+    3093,
+    1796130637617687000
+  ],
+  "Temporal_Superpixel_rPPG/main.py": [
+    7183,
+    1796045162114638000
+  ],
+  "Temporal_Superpixel_rPPG/prepare_cuda_compiler.py": [
+    3377,
+    1796057435962010000
+  ],
+  "Temporal_Superpixel_rPPG/review_stage32.py": [
+    14334,
+    1796264037802521800
+  ],
+  "Temporal_Superpixel_rPPG/stage10.py": [
+    35748,
+    1796299341542077700
+  ],
+  "Temporal_Superpixel_rPPG/stage11.py": [
+    28518,
+    1796300555099342400
+  ],
+  "Temporal_Superpixel_rPPG/stage12.py": [
+    30332,
+    1796301727257748000
+  ],
+  "Temporal_Superpixel_rPPG/stage12b.py": [
+    11904,
+    1796307312842672300
+  ],
+  "Temporal_Superpixel_rPPG/stage13_1.py": [
+    37836,
+    1796376344685600000
+  ],
+  "Temporal_Superpixel_rPPG/stage2.py": [
+    20838,
+    1796046641007148100
+  ],
+  "Temporal_Superpixel_rPPG/stage3.py": [
+    38059,
+    1796050107985199400
+  ],
+  "Temporal_Superpixel_rPPG/stage3_1.py": [
+    6129,
+    1796133066062723900
+  ],
+  "Temporal_Superpixel_rPPG/stage3_2.py": [
+    1991,
+    1796263224358860400
+  ],
+  "Temporal_Superpixel_rPPG/stage4.py": [
+    27648,
+    1796135419799751900
+  ],
+  "Temporal_Superpixel_rPPG/stage5.py": [
+    31782,
+    1796265689471889700
+  ],
+  "Temporal_Superpixel_rPPG/stage6.py": [
+    36228,
+    1796266827184468200
+  ],
+  "Temporal_Superpixel_rPPG/stage7.py": [
+    50289,
+    1796268035605504200
+  ],
+  "Temporal_Superpixel_rPPG/stage8.py": [
+    48476,
+    1796270882650331600
+  ],
+  "Temporal_Superpixel_rPPG/stage9.py": [
+    36530,
+    1796278409287745200
+  ],
+  "Temporal_Superpixel_rPPG/summarize_stage31_benchmark.py": [
+    9496,
+    1796134533879636100
+  ],
+  "Temporal_Superpixel_rPPG/src/adaptive_refinement.py": [
+    6448,
+    1796263021829923400
+  ],
+  "Temporal_Superpixel_rPPG/src/candidate_signals.py": [
+    7608,
+    1796265272129277900
+  ],
+  "Temporal_Superpixel_rPPG/src/evaluation.py": [
+    11147,
+    1796298995878408600
+  ],
+  "Temporal_Superpixel_rPPG/src/face_roi_baseline.py": [
+    8508,
+    1796300021714046200
+  ],
+  "Temporal_Superpixel_rPPG/src/flow_backend.py": [
+    6392,
+    1796131308971928200
+  ],
+  "Temporal_Superpixel_rPPG/src/ground_truth_loader.py": [
+    6358,
+    1796045093094992500
+  ],
+  "Temporal_Superpixel_rPPG/src/heart_rate.py": [
+    6265,
+    1796278034329840800
+  ],
+  "Temporal_Superpixel_rPPG/src/label_storage.py": [
+    5910,
+    1796047640086304700
+  ],
+  "Temporal_Superpixel_rPPG/src/pulsatility.py": [
+    11779,
+    1796267519637183400
+  ],
+  "Temporal_Superpixel_rPPG/src/region_selection.py": [
+    9387,
+    1796267507461870000
+  ],
+  "Temporal_Superpixel_rPPG/src/region_tracker.py": [
+    15500,
+    1796047547596811000
+  ],
+  "Temporal_Superpixel_rPPG/src/rgb_diagnostics.py": [
+    12310,
+    1796135111104138000
+  ],
+  "Temporal_Superpixel_rPPG/src/rgb_extraction.py": [
+    8741,
+    1796135106017141300
+  ],
+  "Temporal_Superpixel_rPPG/src/robustness.py": [
+    34270,
+    1796301725952042200
+  ],
+  "Temporal_Superpixel_rPPG/src/signal_fusion.py": [
+    9430,
+    1796270459949553100
+  ],
+  "Temporal_Superpixel_rPPG/src/stage11_comparison.py": [
+    31417,
+    1796300501739321000
+  ],
+  "Temporal_Superpixel_rPPG/src/stage13_diagnostics.py": [
+    7691,
+    1796376339815903800
+  ],
+  "Temporal_Superpixel_rPPG/src/stage13_reporting.py": [
+    39561,
+    1796375881804014400
+  ],
+  "Temporal_Superpixel_rPPG/src/stage31_runner.py": [
+    14205,
+    1796263535548592900
+  ],
+  "Temporal_Superpixel_rPPG/src/stage32_diagnostics.py": [
+    17325,
+    1796263205227532800
+  ],
+  "Temporal_Superpixel_rPPG/src/superpixel_segmentation.py": [
+    14156,
+    1796046845949728700
+  ],
+  "Temporal_Superpixel_rPPG/src/temporal_propagation.py": [
+    5756,
+    1796263019174678300
+  ],
+  "Temporal_Superpixel_rPPG/src/tracking_analysis.py": [
+    12720,
+    1796049337426668800
+  ],
+  "Temporal_Superpixel_rPPG/src/tracking_repair.py": [
+    7024,
+    1796263049079361700
+  ],
+  "Temporal_Superpixel_rPPG/src/tracking_visualization.py": [
+    4845,
+    1796048359089080900
+  ],
+  "Temporal_Superpixel_rPPG/src/video_loader.py": [
+    11814,
+    1796047638971577600
+  ],
+  "Temporal_Superpixel_rPPG/src/__init__.py": [
+    82,
+    1796048915315721600
+  ],
+  "Temporal_Superpixel_rPPG/src/stage12b_analysis/__init__.py": [
+    55992,
+    1796307427974542500
+  ]
+}

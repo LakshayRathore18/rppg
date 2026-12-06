@@ -1,0 +1,16 @@
+[
+  {
+    "id": "Microsoft.VisualCpp.Tools.Core.x86",
+    "version": "14.44.35208",
+    "url": "https://download.visualstudio.microsoft.com/download/pr/d2fa077f-a814-4fb2-b903-1fca7658d17e/9f74a7ef5ce9aa6171673ec33a25d89f5513d8d1803682c79661f458ff2bc19e/Microsoft.VisualCpp.Tools.Core.x86.vsix",
+    "sha256": "9f74a7ef5ce9aa6171673ec33a25d89f5513d8d1803682c79661f458ff2bc19e",
+    "verified": true
+  },
+  {
+    "id": "Microsoft.VisualCpp.Tools.HostX64.TargetX64",
+    "version": "14.44.35230",
+    "url": "https://download.visualstudio.microsoft.com/download/pr/68398668-2749-47a9-a7be-0f777acfa4bf/fe796f7def7a8054f6ea1b7c476aa5be7c5cbc5b6d0a282e30427a0e3ab44eeb/Microsoft.VisualCpp.Tools.HostX64.TargetX64.vsix",
+    "sha256": "fe796f7def7a8054f6ea1b7c476aa5be7c5cbc5b6d0a282e30427a0e3ab44eeb",
+    "verified": true
+  }
+]

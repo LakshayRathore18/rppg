@@ -1,0 +1,842 @@
+[
+  {
+    "frame_index": 0,
+    "decoder_timestamp_seconds": 0.0,
+    "nominal_timestamp_seconds": 0.0,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        181,
+        161,
+        161
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      205,
+      404,
+      318
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.64245962959583,
+    "mean_g": 153.94261472493386,
+    "mean_b": 151.12343764255087
+  },
+  {
+    "frame_index": 1,
+    "decoder_timestamp_seconds": 0.0337731,
+    "nominal_timestamp_seconds": 0.03377310189932495,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        181,
+        160,
+        160
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      205,
+      403,
+      317
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.99441964285714,
+    "mean_g": 154.27287946428572,
+    "mean_b": 151.595703125
+  },
+  {
+    "frame_index": 2,
+    "decoder_timestamp_seconds": 0.0675462,
+    "nominal_timestamp_seconds": 0.0675462037986499,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        181,
+        160,
+        160
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      205,
+      403,
+      317
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 187.01692708333334,
+    "mean_g": 154.318359375,
+    "mean_b": 151.5576636904762
+  },
+  {
+    "frame_index": 3,
+    "decoder_timestamp_seconds": 0.1013193,
+    "nominal_timestamp_seconds": 0.10131930569797484,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        274,
+        181,
+        161,
+        161
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      306,
+      205,
+      403,
+      318
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.48526594288842,
+    "mean_g": 153.84581698750114,
+    "mean_b": 151.11358452695922
+  },
+  {
+    "frame_index": 4,
+    "decoder_timestamp_seconds": 0.1350924,
+    "nominal_timestamp_seconds": 0.1350924075972998,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        159,
+        159
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      306,
+      205,
+      403,
+      318
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.45543289845816,
+    "mean_g": 153.89681598394307,
+    "mean_b": 151.05884499589453
+  },
+  {
+    "frame_index": 5,
+    "decoder_timestamp_seconds": 0.1688655,
+    "nominal_timestamp_seconds": 0.16886550949662474,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        181,
+        162,
+        162
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      205,
+      405,
+      319
+    ],
+    "roi_pixels": 11172,
+    "mean_r": 186.27730039384176,
+    "mean_g": 153.8091657715718,
+    "mean_b": 150.92006802721087
+  },
+  {
+    "frame_index": 6,
+    "decoder_timestamp_seconds": 0.2026386,
+    "nominal_timestamp_seconds": 0.20263861139594969,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        160,
+        160
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      206,
+      403,
+      318
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.79966517857142,
+    "mean_g": 154.25074404761904,
+    "mean_b": 151.43833705357142
+  },
+  {
+    "frame_index": 7,
+    "decoder_timestamp_seconds": 0.2364117,
+    "nominal_timestamp_seconds": 0.23641171329527463,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        159,
+        159
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      306,
+      205,
+      403,
+      318
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.54228628774746,
+    "mean_g": 154.03065413739623,
+    "mean_b": 151.19450780038318
+  },
+  {
+    "frame_index": 8,
+    "decoder_timestamp_seconds": 0.2701848,
+    "nominal_timestamp_seconds": 0.2701848151945996,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        159,
+        159
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      306,
+      205,
+      403,
+      318
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.47741994343582,
+    "mean_g": 153.87327798558525,
+    "mean_b": 151.15281452422224
+  },
+  {
+    "frame_index": 9,
+    "decoder_timestamp_seconds": 0.3039579,
+    "nominal_timestamp_seconds": 0.30395791709392456,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        276,
+        183,
+        158,
+        158
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      206,
+      403,
+      318
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.71875,
+    "mean_g": 153.85537574404762,
+    "mean_b": 151.28524925595238
+  },
+  {
+    "frame_index": 10,
+    "decoder_timestamp_seconds": 0.337731,
+    "nominal_timestamp_seconds": 0.3377310189932495,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        276,
+        183,
+        159,
+        159
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      206,
+      404,
+      319
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.36474774199434,
+    "mean_g": 153.47413557157194,
+    "mean_b": 150.8241948727306
+  },
+  {
+    "frame_index": 11,
+    "decoder_timestamp_seconds": 0.3715041,
+    "nominal_timestamp_seconds": 0.37150412089257445,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        276,
+        183,
+        158,
+        158
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      206,
+      403,
+      318
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.71037946428572,
+    "mean_g": 153.69800967261904,
+    "mean_b": 151.16173735119048
+  },
+  {
+    "frame_index": 12,
+    "decoder_timestamp_seconds": 0.4052772,
+    "nominal_timestamp_seconds": 0.40527722279189937,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        181,
+        161,
+        161
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      205,
+      404,
+      318
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.62530790986224,
+    "mean_g": 153.65559711705137,
+    "mean_b": 151.09944348143418
+  },
+  {
+    "frame_index": 13,
+    "decoder_timestamp_seconds": 0.4390503,
+    "nominal_timestamp_seconds": 0.43905032469122435,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        160,
+        160
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      206,
+      403,
+      318
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.69689360119048,
+    "mean_g": 153.6728050595238,
+    "mean_b": 151.1938244047619
+  },
+  {
+    "frame_index": 14,
+    "decoder_timestamp_seconds": 0.4728234,
+    "nominal_timestamp_seconds": 0.47282342659054927,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        161,
+        161
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      206,
+      404,
+      319
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.29668825837058,
+    "mean_g": 153.31028190858498,
+    "mean_b": 150.77100629504608
+  },
+  {
+    "frame_index": 15,
+    "decoder_timestamp_seconds": 0.5065965,
+    "nominal_timestamp_seconds": 0.5065965284898742,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        160,
+        160
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      206,
+      403,
+      318
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.6865699404762,
+    "mean_g": 153.60611979166666,
+    "mean_b": 151.07635788690476
+  },
+  {
+    "frame_index": 16,
+    "decoder_timestamp_seconds": 0.5403696,
+    "nominal_timestamp_seconds": 0.5403696303891992,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        161,
+        161
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      206,
+      404,
+      319
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.3453152084664,
+    "mean_g": 153.27561353891068,
+    "mean_b": 150.7019432533528
+  },
+  {
+    "frame_index": 17,
+    "decoder_timestamp_seconds": 0.5741427,
+    "nominal_timestamp_seconds": 0.5741427322885241,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        160,
+        160
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      206,
+      403,
+      318
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.7451636904762,
+    "mean_g": 153.63141741071428,
+    "mean_b": 151.08630952380952
+  },
+  {
+    "frame_index": 18,
+    "decoder_timestamp_seconds": 0.6079158,
+    "nominal_timestamp_seconds": 0.6079158341878491,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        159,
+        159
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      306,
+      205,
+      403,
+      318
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.48371498950826,
+    "mean_g": 153.48371498950826,
+    "mean_b": 150.86287747468296
+  },
+  {
+    "frame_index": 19,
+    "decoder_timestamp_seconds": 0.6416889,
+    "nominal_timestamp_seconds": 0.641688936087174,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        160,
+        160
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      206,
+      403,
+      318
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.7953869047619,
+    "mean_g": 153.6801525297619,
+    "mean_b": 151.0766369047619
+  },
+  {
+    "frame_index": 20,
+    "decoder_timestamp_seconds": 0.675462,
+    "nominal_timestamp_seconds": 0.675462037986499,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        183,
+        159,
+        159
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      306,
+      206,
+      403,
+      319
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.24596295958398,
+    "mean_g": 153.29851290940607,
+    "mean_b": 150.57731958762886
+  },
+  {
+    "frame_index": 21,
+    "decoder_timestamp_seconds": 0.7092351,
+    "nominal_timestamp_seconds": 0.709235139885824,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        274,
+        182,
+        160,
+        160
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      306,
+      206,
+      402,
+      318
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.64667038690476,
+    "mean_g": 153.68238467261904,
+    "mean_b": 151.12341889880952
+  },
+  {
+    "frame_index": 22,
+    "decoder_timestamp_seconds": 0.7430082,
+    "nominal_timestamp_seconds": 0.7430082417851489,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        274,
+        182,
+        160,
+        160
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      306,
+      206,
+      402,
+      318
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.69986979166666,
+    "mean_g": 153.64090401785714,
+    "mean_b": 151.07877604166666
+  },
+  {
+    "frame_index": 23,
+    "decoder_timestamp_seconds": 0.7767813,
+    "nominal_timestamp_seconds": 0.7767813436844738,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        160,
+        160
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      307,
+      206,
+      403,
+      318
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.81780133928572,
+    "mean_g": 153.63216145833334,
+    "mean_b": 151.12165178571428
+  },
+  {
+    "frame_index": 24,
+    "decoder_timestamp_seconds": 0.8105544,
+    "nominal_timestamp_seconds": 0.8105544455837987,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        274,
+        182,
+        159,
+        159
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      305,
+      205,
+      402,
+      318
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.2191405893623,
+    "mean_g": 153.10026457440014,
+    "mean_b": 150.68451783596387
+  },
+  {
+    "frame_index": 25,
+    "decoder_timestamp_seconds": 0.8443275,
+    "nominal_timestamp_seconds": 0.8443275474831238,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        159,
+        159
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      306,
+      205,
+      403,
+      318
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.44366389927927,
+    "mean_g": 153.09606787701853,
+    "mean_b": 150.69281999817534
+  },
+  {
+    "frame_index": 26,
+    "decoder_timestamp_seconds": 0.8781006,
+    "nominal_timestamp_seconds": 0.8781006493824487,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        274,
+        182,
+        160,
+        160
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      306,
+      206,
+      402,
+      318
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.57886904761904,
+    "mean_g": 152.99925595238096,
+    "mean_b": 150.64229910714286
+  },
+  {
+    "frame_index": 27,
+    "decoder_timestamp_seconds": 0.9118738,
+    "nominal_timestamp_seconds": 0.9118737512817736,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        275,
+        182,
+        159,
+        159
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      306,
+      205,
+      403,
+      318
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.41793631967886,
+    "mean_g": 152.97609707143508,
+    "mean_b": 150.58781133108292
+  },
+  {
+    "frame_index": 28,
+    "decoder_timestamp_seconds": 0.9456469,
+    "nominal_timestamp_seconds": 0.9456468531810985,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        274,
+        182,
+        160,
+        160
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      306,
+      206,
+      402,
+      318
+    ],
+    "roi_pixels": 10752,
+    "mean_r": 186.5288318452381,
+    "mean_g": 152.96149553571428,
+    "mean_b": 150.64508928571428
+  },
+  {
+    "frame_index": 29,
+    "decoder_timestamp_seconds": 0.97942,
+    "nominal_timestamp_seconds": 0.9794199550804236,
+    "fps_metadata": 29.609362,
+    "frame_count_metadata": 1368,
+    "decoder_backend": "MSMF",
+    "detection_count": 1,
+    "detections": [
+      [
+        274,
+        182,
+        159,
+        159
+      ]
+    ],
+    "roi_status": "valid",
+    "roi_xyxy": [
+      305,
+      205,
+      402,
+      318
+    ],
+    "roi_pixels": 10961,
+    "mean_r": 186.2387555879938,
+    "mean_g": 152.77529422497946,
+    "mean_b": 150.48727305902747
+  }
+]

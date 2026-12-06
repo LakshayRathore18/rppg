@@ -1,0 +1,3164 @@
+[
+  {
+    "elapsed_seconds": 0.15515059999597725,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 144, 5859, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 0.5281806999992114,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 144, 5859, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 0.8906312000035541,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 144, 5859, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 1.349943199995323,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 144, 5859, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 1.699664899992058,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 144, 5859, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 2.1424497999978485,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 144, 5859, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 2.4973370999941835,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 144, 5859, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 2.8629982999991626,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 144, 5859, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 3.221556199991028,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 144, 5859, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 3.5697867999988375,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 144, 5859, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 3.9266858999908436,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 144, 5859, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 4.273348100003204,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 144, 5859, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 4.618907299998682,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 152, 5851, 8\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 4.986135799990734,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 154, 5849, 8\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 5.3306679999950575,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 154, 5849, 8\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 5.677025099997991,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 154, 5849, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 6.016482999999425,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 154, 5849, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 6.364454800001113,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 154, 5849, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 6.727435399996466,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 7.087902600003872,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 7.450063800002681,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 7.8108743999910075,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 8.17155929999717,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 8.527908799995203,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 8.875573500001337,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 9.222339600004489,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 9.56794949999312,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 9.927498299992294,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 10.284947699998156,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 10.634303400001954,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 10.998706300000777,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 11.359075100001064,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 11.705168200001935,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 12.062839699996402,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 12.422980699993786,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 12.781837300004554,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 4\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 13.124958699991112,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 4\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 13.484843700003694,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 9\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 13.85496329999296,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 9\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 14.46440270000312,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 9\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 14.833182899994426,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 15.220998999997391,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 15.575823599996511,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 15.930320400002529,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 16.290057099991827,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 16.65025510000123,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 16.995161600003485,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 17.336836999995285,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 17.6977082999947,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 18.054144599998835,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 18.403438699999242,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 18.762945700000273,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 19.109050500002922,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 19.459676899990882,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 19.832617399995797,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 20.18054420000408,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 20.543726799995056,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 20.904120999999577,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 21.271018400002504,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 21.615604799997527,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 7\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 21.9747509000008,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 7\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 22.33436029999575,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 7\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 22.697550700002466,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 23.052452100004302,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 23.412105399998836,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 23.761139700000058,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 24.116109299997333,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 24.458686700003454,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 24.826735099995858,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 25.18546900000365,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 25.533652500002063,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 25.895122200003243,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 26.26514020000468,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 26.613958100002492,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 26.97604599999613,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 27.320426499994937,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 27.682204199998523,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 28.047491299992544,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 28.397180100000696,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 28.754683299994213,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 29.11407209999743,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 29.462126099999296,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 29.809484500001417,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 30.168931899999734,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 30.52601560000039,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 30.8778336999967,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 31.23526299999503,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 31.574068400004762,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 31.935272899994743,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 32.29791559999285,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 32.64081329999317,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 33.12427060000482,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 33.48781219999364,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 33.947128899992094,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 34.32286669999303,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 34.67993139999453,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 35.021156499991775,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 35.36996270000236,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 35.71775159999379,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 36.07524320000084,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 36.42482459999155,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 36.78567800000019,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 37.13074150000466,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 37.48072969999339,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 37.82904789999884,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 38.17301129999396,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 38.52244960000098,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 38.867444399991655,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 39.21757729999081,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 39.583712799998466,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 39.94555190000392,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 40.29578610000317,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 40.64252729999134,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 41.00504190000356,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 41.36805530000129,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 41.71516520000296,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 42.149970600003144,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 42.49361900000076,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 42.91574039999978,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 43.263292699994054,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 43.62255749999895,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 43.98683270000038,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 44.36068119999254,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 44.71996119999676,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 45.08164889999898,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 45.44465819999459,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 45.80603289999999,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 46.15646709999419,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 46.519258999993326,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 46.88453229999868,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 47.23258129999158,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 47.57419189999928,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 47.920667099999264,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 48.27063400000043,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 48.631245199998375,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 48.99241369999072,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 49.337192099992535,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 49.68205000000307,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 50.02643030000036,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 50.38875630000257,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 50.73433639999712,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 51.082265199991525,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 51.4436612999998,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 51.79128789999231,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 52.14894389999972,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 52.496618999997736,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 52.85823519999394,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 53.20288929999515,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 53.56634019999183,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 53.92834879999282,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 54.29217649999191,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 54.638803499998176,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 54.99091389999376,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 55.35236609999265,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 55.70118279999588,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 56.04825419999543,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 56.392384999999194,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 56.73850019999372,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 4\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 57.08569049999642,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 4\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 57.42915209999774,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 4\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 57.77930939999351,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 58.14176959999895,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 58.48643710000033,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 58.851745199994184,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 59.1964200999937,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 59.684218299997156,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 60.03043440000329,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 60.459840800001984,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 60.815944100002525,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 61.17804929999693,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 61.534309499998926,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 61.87846290000016,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 62.24331930000335,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 62.59286289999727,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 62.939017600001534,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 63.30338420000044,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 63.663148299994646,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 64.02675429999363,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 64.39030159999675,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 64.751883799996,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 65.09214969999448,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 65.47504069999559,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 65.84227330000431,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 5\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 66.23345379999955,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 5\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 66.59257710000384,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 66.93489530000079,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 67.28589369999827,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 67.63606089999666,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 67.99837610000395,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 68.38444710000476,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 68.75162460000138,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 69.1160644999909,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 69.49207189999288,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 69.8443649999972,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 70.22476379999716,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 70.56923510000343,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 70.91828939999687,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 71.28591540000343,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 71.6440120000043,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 72.00509039999451,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 72.365661799995,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 72.72442189999856,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 73.10272239999904,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 73.46227859999635,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 73.82258739999088,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 74.1824934000033,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 74.55957099999068,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 74.9353010999912,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 75.29785819999233,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 75.64032289999886,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 76.00715399999171,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 76.35254029999487,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 76.72946799999045,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 77.07685810000112,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 77.52183050000167,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 77.88345779999509,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 78.23957740000333,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 78.59030110000458,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 78.93542559999332,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 79.28595819999464,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 79.63328579999506,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 79.98317189999216,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 80.3269169999985,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 80.89291229999799,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 81.35177029999613,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 81.70888849999756,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 82.05889069999103,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 82.42282510000223,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 82.76956790000258,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 83.13556609999796,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 83.5010348999931,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 83.84542539999529,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 84.21580779999204,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 84.57585900000413,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 84.91976550000254,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 85.28369889999158,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 85.64923889999045,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 85.99222440000449,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 86.35823589999927,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 86.71425079999608,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 87.08084129999042,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 87.42543229999137,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 87.79257299999881,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 88.14932399999816,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 88.4980835000024,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 88.85278149999795,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 89.21461789999739,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 89.55749550000473,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 89.93451710000227,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 90.29325039999094,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 155, 5848, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 90.65599709999515,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 27\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 91.01481090000016,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 27\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 91.3610245000018,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 27\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 91.72224639999331,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 92.09764949999226,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 92.45007599999371,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 92.81204299999808,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 93.17503359999682,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 93.53820369999448,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 93.89958879999176,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 94.26121709999279,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 94.6215469000017,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 94.9836140999978,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 95.33229989999381,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 95.69990439999674,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 96.0571304000041,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 96.42333299999882,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 96.77788819999842,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 97.15631809999468,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 97.50605369999539,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 97.88075499999104,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 98.24691760000132,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 98.59939459999441,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 98.95626379999158,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 99.31273720000172,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 99.66012859999319,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 100.01935649999359,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 100.38104039999598,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 100.72475999999733,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 101.08727039999212,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 101.45272479999403,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 101.81950080000388,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 102.16354769999452,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 102.52418589999434,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 102.89265159999195,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 103.27096029999666,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 103.62696999999753,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 103.97474189999048,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 104.33806039999763,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 104.68338079999376,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 105.02733090000402,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 105.37778850000177,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 105.73664350000035,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 106.0814609999943,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 106.42700369999511,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 106.7866745999927,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 107.1480237999931,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 107.50763949999237,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 107.86996379999619,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 108.21355469999253,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 108.59075029999076,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 108.9539694999985,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 109.31755959999282,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 109.6779547999904,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 110.04132469999604,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 110.39777949999552,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 110.76473719999194,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 111.12939449999249,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 111.49231760000112,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 111.85324329999276,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 112.21699210000224,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 112.568577500002,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 112.92838679999113,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 113.27756429999135,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 113.62882250000257,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 113.99160379999375,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 114.359641499992,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 114.71853909999481,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 115.08006819999719,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 115.44574339999235,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 115.79466230000253,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 116.19567790000292,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 116.56368079999811,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 116.93034559999069,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 117.30306089999794,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 117.67736509999668,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 118.03982669999823,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 118.40778280000086,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 118.76941269999952,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 119.11540529999183,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 119.47778400000243,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 119.82342249999056,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 120.18565699999453,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 120.54841039999155,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 120.90869399999792,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 121.27340429999458,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 121.63828450000437,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 121.99793169999612,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 122.35124219999125,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 122.70901029999368,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 123.06264730000112,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 123.42268419999164,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 123.78623879999213,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 124.15464179999253,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 124.5940597000008,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 124.95135979999031,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 125.33084519999102,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 125.70170099999814,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 126.04373920000216,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 126.39797479999834,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 126.73973390000174,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 127.09206389999599,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 127.43228629999794,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 127.78279369999655,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 9\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 128.14365640000324,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 9\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 128.4924017000012,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 9\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 128.85990599999786,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 129.20706289999362,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 129.55299470000318,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 129.91519519999565,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 130.28260409999348,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 130.67594679999456,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 131.02542209999228,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 131.40518400000292,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 131.7662316999922,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 132.11432140000397,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 132.46058089999133,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 132.82373419999203,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 133.2144738999923,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 133.6052664000017,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 133.96406840000418,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 134.35084250000364,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 134.70925970000098,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 135.05690609999874,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 135.42026389999955,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 135.77144460000272,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 136.12472579999303,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 136.48963640000147,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 136.85051589999057,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 137.21336619999784,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 137.56009699999413,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 138.1316269999952,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 138.63298949999444,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 138.99419669999043,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 139.35228300000017,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 139.70169909999822,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 140.05189970000356,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 140.4053886000038,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 140.76365149999037,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 141.12487739999779,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 141.4748469000042,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 156, 5847, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 141.83880789999967,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 173, 5830, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 142.21915679999802,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 197, 5806, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 142.5765168999933,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 206, 5797, 15\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 142.92340810000314,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 206, 5797, 15\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 143.26735789999657,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 206, 5797, 15\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 143.62373849999858,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 206, 5797, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 143.9900110000017,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 203, 5800, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 144.35158829999273,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 144.69754189999367,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 175, 5828, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 145.04680630000075,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 287, 5716, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 145.40397659999144,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 298, 5705, 6\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 145.75886499999615,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 297, 5706, 5\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 146.1188153999974,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 297, 5706, 5\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 146.46572659999947,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 326, 5677, 5\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 146.82825179999054,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 326, 5677, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 147.1784520999936,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 331, 5672, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 147.5416155999992,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 331, 5672, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 147.8920356000017,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 329, 5674, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 148.24461310000333,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 329, 5674, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 148.61279539999668,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 328, 5675, 36\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 148.97444180000457,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 328, 5675, 36\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 149.3379772999906,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 328, 5675, 36\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 149.7019733999914,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 319, 5684, 1\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 150.06466160000127,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 319, 5684, 1\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 150.42402120000042,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 319, 5684, 1\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 150.77366690000053,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 213, 5790, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 151.12480249999498,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 213, 5790, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 151.48505139999907,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 213, 5790, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 151.84582799999043,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 181, 5822, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 152.19049870000163,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 181, 5822, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 152.53560409999045,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 181, 5822, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 152.90904600000067,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 181, 5822, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 153.2562700999988,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 181, 5822, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 153.62046550000377,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 181, 5822, 41\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 153.96473059999698,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 181, 5822, 41\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 154.31411229999503,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 181, 5822, 41\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 154.68105909999576,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 181, 5822, 7\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 155.03599839999515,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 181, 5822, 7\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 155.4132702999923,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 181, 5822, 7\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 155.7807230000035,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 182, 5821, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 156.14431809999223,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 182, 5821, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 156.50428880000254,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 182, 5821, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 156.85241099999985,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 182, 5821, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 157.23058989999117,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 182, 5821, 3\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 157.57244380000338,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 182, 5821, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 157.93207280000206,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 182, 5821, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 158.2972398999991,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 182, 5821, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 158.6445362999948,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 182, 5821, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 159.00636600000144,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 182, 5821, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 159.35004140000092,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 180, 5823, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 159.7123896999983,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 180, 5823, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 160.06148580000445,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 180, 5823, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 160.42050839999865,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 180, 5823, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 160.76854819999426,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 180, 5823, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 161.11751759999606,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 180, 5823, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 161.4721550999966,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 175, 5828, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 161.83752649999224,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 175, 5828, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 162.1888048999972,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 175, 5828, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 162.54361379999318,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 205, 5798, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 162.85481509999954,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 205, 5798, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 163.32006679999176,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 205, 5798, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 163.7352705999947,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 205, 5798, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 164.13068119999662,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 205, 5798, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 164.50381939999352,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 164.8510554999957,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 165.20085890000337,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 165.54508470000292,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 165.9257448999997,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 166.30260189999535,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 166.6481660999998,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 166.99518179999723,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 167.3442556999944,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 167.693895599994,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 168.03598539999803,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 168.3468678999925,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 168.64744430000428,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 168.96165830000245,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 169.3088604999939,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 169.64210009999806,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 200, 5803, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 169.98750149999978,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 170.31537189999653,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 170.63322309999785,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 170.94938340000226,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 171.27715300000273,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 171.58736249999492,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 171.890599499995,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 172.20534249999037,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 172.5032971000037,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 172.80536080000456,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 173.1021957000048,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 173.3995789000037,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 173.71838609999395,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 174.03366309999547,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 174.33122110000113,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 188, 5815, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 174.6809695999982,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 187, 5816, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 175.03108449999127,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 289, 5714, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 175.37865240000247,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 308, 5695, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 175.72751470000367,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 308, 5695, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 176.06961740000406,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 324, 5679, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 176.41863220000232,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 324, 5679, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 176.76332159999583,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 317, 5686, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 177.11950729999808,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 224, 5779, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 177.46070349999354,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 321, 5682, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 177.8243713999982,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 321, 5682, 2\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 178.16690339999332,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 321, 5682, 2\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 178.51629089999187,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 321, 5682, 2\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 178.8648175999988,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 321, 5682, 1\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 179.2116578999994,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 321, 5682, 1\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 179.5700513000047,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 2\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 179.91810209999676,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 2\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 180.3616112000018,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 2\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 180.7066623999999,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 181.055340299994,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 285, 5718, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 181.42474609999044,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 284, 5719, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 181.78914949999307,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 284, 5719, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 182.1420439999929,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 220, 5783, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 182.49609469999268,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 310, 5693, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 182.83667059999425,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 324, 5679, 41\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 183.18342859999393,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 324, 5679, 41\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 183.5331787000032,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 7\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 183.87672459999158,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 7\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 184.2443809999968,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 7\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 184.58734209999966,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 184.95549449999817,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 185.30888749999576,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 185.67417159999604,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 186.03717339999275,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 186.39520329999505,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 322, 5681, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 186.77708780000103,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 314, 5689, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 187.14084439999715,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 314, 5689, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 187.4964406999934,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 313, 5690, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 187.85658029999468,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 313, 5690, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 188.21802440000465,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 305, 5698, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 188.601602499999,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 305, 5698, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 188.97575830000278,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 305, 5698, 0\n",
+    "stderr": ""
+  },
+  {
+    "elapsed_seconds": 189.35086009999213,
+    "returncode": 0,
+    "stdout": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 305, 5698, 0\n",
+    "stderr": ""
+  }
+]

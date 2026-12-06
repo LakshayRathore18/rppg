@@ -1,0 +1,59 @@
+{
+  "stage": "13.3",
+  "spectral": {
+    "fps": 29.609362,
+    "window_seconds": 20.0,
+    "stride_seconds": 10.0,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "peak_radius_hz": 0.1,
+    "peer_radius_hz": 0.1,
+    "harmonic_power_fraction": 0.2,
+    "lag_fraction": 0.1,
+    "std_floor": 1e-12,
+    "band_power_floor": 1e-24,
+    "band_fraction_floor": 1e-08,
+    "ratio_fraction_floor": 1e-12
+  },
+  "candidate": {
+    "fps": 29.609362,
+    "seconds": 1.6,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "order": 3,
+    "intensity_floor": 1e-08,
+    "projection_floor": 1e-10
+  },
+  "sizes": {
+    "S1": 1,
+    "P3": 3,
+    "P5": 5
+  },
+  "context_seconds": 2.0,
+  "min_neighbor_frames": 2,
+  "peak_separation_hz": 0.1,
+  "near_bpm": [
+    3,
+    5,
+    10
+  ],
+  "delta_tolerance": 1e-12,
+  "groups": "target first/lower midpoint/last, 4-connected, persistence/boundary/ID rank",
+  "weights": "median target area, fixed over actual context",
+  "example": "lowest positive-start window per grid with P5 support, median available P5 anchor",
+  "grid_anchors": {
+    "original_recording": {
+      "primary": 0.0
+    },
+    "recording_02": {
+      "primary": 0.0,
+      "secondary": 1.0
+    }
+  },
+  "recording_fps": {
+    "original_recording": 29.609362,
+    "recording_02": 29.91989
+  },
+  "strict_reference": "unavailable",
+  "conditional_reference": "historical nominal-zero targets"
+}

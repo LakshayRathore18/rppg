@@ -1,0 +1,70 @@
+{
+  "schema_version": "stage13.7-independent-intake-v1",
+  "status": "awaiting_new_development_data",
+  "authorized_to_process": false,
+  "dataset": {
+    "provider": null,
+    "dataset_version": null,
+    "official_source_url": null,
+    "terms_or_permission_receipt": null,
+    "consent_and_authorized_use": null,
+    "custodian": null,
+    "metadata_inventory_sha256": null
+  },
+  "selection": {
+    "minimum_distinct_subjects": 2,
+    "preferred_conditions": ["steady", "slow_translation"],
+    "rule": "Lexicographic provider subject key, then session key within condition, after metadata-only eligibility",
+    "excluded_recording_ids": ["original_recording", "recording_02", "recording_03", "recording_04"],
+    "excluded_identity_receipt": null,
+    "frozen_roster_sha256": null
+  },
+  "processing_freeze": {
+    "adapter_version": null,
+    "adapter_sha256": null,
+    "protocol_sha256": null,
+    "comparator_sha256": null,
+    "approved_clock_policy": null,
+    "prediction_allowlist_sha256": null
+  },
+  "recordings": [],
+  "recording_record_template": {
+    "recording_id": null,
+    "provider_subject_key": null,
+    "provider_session_key": null,
+    "condition": null,
+    "metadata_selection_basis": null,
+    "development_and_holdout_separation_evidence": null,
+    "authorized_local_paths": {"frames_or_video": null, "frame_timestamps": null, "reference": null},
+    "input_sha256": {"frames_or_video": null, "frame_timestamps": null, "reference": null},
+    "video": {
+      "camera": null,
+      "nominal_fps": null,
+      "dimensions": null,
+      "frame_count": null,
+      "timestamp_units": null,
+      "timestamp_origin": null,
+      "clock_domain": null,
+      "clock_validation_receipt": null,
+      "resampling_policy": null
+    },
+    "reference": {
+      "sensor": null,
+      "waveform_available": null,
+      "reported_hr_available": null,
+      "nominal_sampling_hz": null,
+      "timestamp_units": null,
+      "timestamp_origin": null,
+      "clock_domain": null,
+      "quality_or_dropout_receipt": null
+    },
+    "alignment": {
+      "status": "unassessed",
+      "documented_clock_mapping": null,
+      "trigger_or_calibration_evidence": null,
+      "documented_offset_seconds": null,
+      "documented_latency_seconds": null,
+      "strict_reference_available": false
+    }
+  }
+}

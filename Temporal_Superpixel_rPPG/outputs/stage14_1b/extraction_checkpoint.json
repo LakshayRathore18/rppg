@@ -1,0 +1,248 @@
+{
+  "directory": "extraction",
+  "results": {
+    "frames": 2016,
+    "wall_seconds": 3524.7768310999963,
+    "phases": {
+      "decode_transform_hash_seconds": 64.43166789972747,
+      "tracking_rgb_seconds": 3248.7339108995075,
+      "detector_seconds": 104.16238879982848
+    },
+    "detector": {
+      "interpreter": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe",
+      "python": "3.13.13",
+      "opencv": "5.1.0",
+      "numpy": "2.5.5",
+      "cv2_module": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+      "xml": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml",
+      "xml_sha256": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+      "classifier": "cv2.CascadeClassifier",
+      "threads": 1
+    },
+    "label_connectivity_verified": true,
+    "detection_status": {
+      "valid": 2015,
+      "multiple_detections": 1
+    },
+    "tracking_regions": 298451,
+    "inherited": 278510,
+    "births": 19795,
+    "retirements": 19793
+  },
+  "plans": {
+    "primary": {
+      "windows": [
+        {
+          "index": 0,
+          "start": 0.0,
+          "end": 20.0,
+          "first_frame": 0,
+          "stop_frame": 591
+        },
+        {
+          "index": 1,
+          "start": 10.0,
+          "end": 30.0,
+          "first_frame": 296,
+          "stop_frame": 886
+        },
+        {
+          "index": 2,
+          "start": 20.0,
+          "end": 40.0,
+          "first_frame": 591,
+          "stop_frame": 1181
+        },
+        {
+          "index": 3,
+          "start": 30.0,
+          "end": 50.0,
+          "first_frame": 886,
+          "stop_frame": 1476
+        },
+        {
+          "index": 4,
+          "start": 40.0,
+          "end": 60.0,
+          "first_frame": 1181,
+          "stop_frame": 1771
+        }
+      ],
+      "excluded": [
+        {
+          "index": 5,
+          "start_seconds": 50.0,
+          "end_seconds": 70.0,
+          "reason": "incomplete_timeline"
+        },
+        {
+          "index": 6,
+          "start_seconds": 60.0,
+          "end_seconds": 80.0,
+          "reason": "incomplete_timeline"
+        }
+      ],
+      "clocks": {
+        "decoder": {
+          "first_seconds": 0.0,
+          "last_seconds": 68.29240089999999,
+          "measured_fps": 29.505478991001475,
+          "max_period_error_fraction": 2.6448164005543617e-06,
+          "max_absolute_drift_seconds": 4.999087899193455e-08
+        },
+        "nominal": {
+          "first_seconds": 0.0,
+          "last_seconds": 68.2924008791723,
+          "measured_fps": 29.505479,
+          "max_period_error_fraction": 2.8688162956314045e-13,
+          "max_absolute_drift_seconds": 0.0
+        }
+      }
+    },
+    "secondary": {
+      "windows": [
+        {
+          "index": 0,
+          "start": 1.0,
+          "end": 21.0,
+          "first_frame": 30,
+          "stop_frame": 620
+        },
+        {
+          "index": 1,
+          "start": 11.0,
+          "end": 31.0,
+          "first_frame": 325,
+          "stop_frame": 915
+        },
+        {
+          "index": 2,
+          "start": 21.0,
+          "end": 41.0,
+          "first_frame": 620,
+          "stop_frame": 1210
+        },
+        {
+          "index": 3,
+          "start": 31.0,
+          "end": 51.0,
+          "first_frame": 915,
+          "stop_frame": 1505
+        },
+        {
+          "index": 4,
+          "start": 41.0,
+          "end": 61.0,
+          "first_frame": 1210,
+          "stop_frame": 1800
+        }
+      ],
+      "excluded": [
+        {
+          "index": 5,
+          "start_seconds": 51.0,
+          "end_seconds": 71.0,
+          "reason": "incomplete_timeline"
+        },
+        {
+          "index": 6,
+          "start_seconds": 61.0,
+          "end_seconds": 81.0,
+          "reason": "incomplete_timeline"
+        }
+      ],
+      "clocks": {
+        "decoder": {
+          "first_seconds": 0.0,
+          "last_seconds": 68.29240089999999,
+          "measured_fps": 29.505478991001475,
+          "max_period_error_fraction": 2.6448164005543617e-06,
+          "max_absolute_drift_seconds": 4.999087899193455e-08
+        },
+        "nominal": {
+          "first_seconds": 0.0,
+          "last_seconds": 68.2924008791723,
+          "measured_fps": 29.505479,
+          "max_period_error_fraction": 2.8688162956314045e-13,
+          "max_absolute_drift_seconds": 0.0
+        }
+      }
+    }
+  },
+  "bytes": 94753538,
+  "seconds": 3527.7971052000066,
+  "manifest_sha256": "68ed6f3229abbc1370ea04e460952c2e223503eb24e16516e871b6bb806ec1cc",
+  "config_sha256": "26ef483dbe3da603893e5b00468320212ff5fabd9c3166e8c1c5cbb09e31bb6b",
+  "files": {
+    "extraction/clean_0000.png": "583724ec1c1a7a0ddb7f3d2583b31dddb299fe6a7a7460382fdf5a848346ebe1",
+    "extraction/clean_0295.png": "21a0bd4972f873c781345e3ac405feb680148c7c5f51fec4a97c1000927ad84d",
+    "extraction/clean_0324.png": "9778a056ce8a746d8d5d6dc0aea8766d9fd317b0fe37d8e85136c87f50527de0",
+    "extraction/clean_0590.png": "01af641499914f7f2ac6ecc69fd40ee2637fcb4917d1429c2b71b868a75152dd",
+    "extraction/clean_0619.png": "088674911ca0a437e9ad07e5f2e29d94da9433320348b84da33cc3d715238297",
+    "extraction/clean_0885.png": "93e159ab87ec32b5ddb5544567e5f9ab5ebb8ee4612db203d494a5cf4e703fb4",
+    "extraction/clean_0914.png": "8429eece04c833f95b06f243132cc1ab928ab9d888a9727d388dc9e8aa4b6a41",
+    "extraction/clean_1180.png": "64ae45d085abb4de3d7c8ad4a210d9cb6861de2102add23953a3cdfe4ddf7c1f",
+    "extraction/clean_1209.png": "682b621de9f658ad3381d262dc4b296cee11037f8c8f4e8cdd73bf2d11567bde",
+    "extraction/clean_1475.png": "2801950169fbb3d5c70fc90f7bace862f2b69b355f400024ff09adf93a023578",
+    "extraction/clean_1504.png": "16d8d7a62d630babda97bdc03e1b8b6ec8f670b52b1fca4257c547c91505f8d7",
+    "extraction/clean_2015.png": "43872edbbe35d9db3a7a9800548251286b534fa9a8288055c48eb6eea19e117f",
+    "extraction/frame_provenance.csv": "2d3bda2c2816614636fc0373dddfc604a47a44b1d7ac6513541b7d8ed8177e1b",
+    "extraction/label_maps/chunk_000000_000049.npz": "37ba951a1c9f401d57e8326e67491322571f179634a0d4820cf86b2919144744",
+    "extraction/label_maps/chunk_000050_000099.npz": "c47cc276efb9ea6f242d10af70743f8bd9144fde48fee70ccb90ef66639df759",
+    "extraction/label_maps/chunk_000100_000149.npz": "a7f279436b7eaf7e5a4c09f34238b2d2169db94507ff32cbb88c6a05df273a51",
+    "extraction/label_maps/chunk_000150_000199.npz": "d15f9793317d7491de1af49029ba0621577a7f3c1dfc93008a410fe5ac74f02c",
+    "extraction/label_maps/chunk_000200_000249.npz": "f9bec101ce77e6e1bb12902067ca995669063f20e166a06132b9a22d8a0b8eb7",
+    "extraction/label_maps/chunk_000250_000299.npz": "ad4ea09d34d120bd2e773e3f0b8ff43efe49e53576f42d3335119ccdb9b41e12",
+    "extraction/label_maps/chunk_000300_000349.npz": "e420d522d17372545d230d566cb09cf6e9371d7a0b79c845858db6d2342b372a",
+    "extraction/label_maps/chunk_000350_000399.npz": "98e6f43bb6d56404272f0b94e675744f639d13e813459ce1ac944d11d2b48bb1",
+    "extraction/label_maps/chunk_000400_000449.npz": "5c53a3d9159fd6cf607b7207ab5ed31863ce1f396e090f058ea6d75023bea77f",
+    "extraction/label_maps/chunk_000450_000499.npz": "8a6f8bd69dfe8a24430bbebd047deb1159db837e71dbdf2bffc1c3d4171baab1",
+    "extraction/label_maps/chunk_000500_000549.npz": "8fd37bfe2d5609aa182eef9d2896343c339cfa5042c843f9dbc7c4bf3a106be4",
+    "extraction/label_maps/chunk_000550_000599.npz": "442150b8a8bf596f00aa660c97baf91db145bad072b3e5e8cd1a1d0ca011c7ff",
+    "extraction/label_maps/chunk_000600_000649.npz": "4865475fa8599059af6921fc0f4c135edbed5bbbd42058f337216cd96200e50b",
+    "extraction/label_maps/chunk_000650_000699.npz": "305327a0fae30b0cfdc9be40263d8c3866bde97fe005f5663496ef60f8a9e108",
+    "extraction/label_maps/chunk_000700_000749.npz": "1703d3a6ec524273db9c8809dce77ecbc704e9c29e10ea5cb8d525423f51067a",
+    "extraction/label_maps/chunk_000750_000799.npz": "b64940cbb60ef17def4985e62f1c9c730b8fe0918d99bf64ec0c5c1215b5b0a1",
+    "extraction/label_maps/chunk_000800_000849.npz": "2e4bd165449083fba808e8a4e62a2f16aef0440bd0e760a6926388fefc6d3a6e",
+    "extraction/label_maps/chunk_000850_000899.npz": "96c062209d14483f54c78aaa672bbe51033def65fb6fa44b5542dbea346ffc5a",
+    "extraction/label_maps/chunk_000900_000949.npz": "d3ad6f8041e0fcf8930210159e3aafc36e447084713e5e684ed4c14669bfe2f6",
+    "extraction/label_maps/chunk_000950_000999.npz": "cf286734808d16189a187c76c47749ba7fe9eb3172e625d0b250675442a12f18",
+    "extraction/label_maps/chunk_001000_001049.npz": "5231c0d71c4c30caccd1770b1b87590595e85693713b38e4c242d7ada7b21fac",
+    "extraction/label_maps/chunk_001050_001099.npz": "7330fbfcd83988bdf7eea5f11facdcb14ff9b8e099a1706767fb30093a6231b0",
+    "extraction/label_maps/chunk_001100_001149.npz": "804d78006e2fe191ca6f043bd588d07c87ad5f22da21ba27cbb6d1e1f2d87730",
+    "extraction/label_maps/chunk_001150_001199.npz": "30f671e5f17b863e604899d3d990eb9ad7a4826dd8567242cbbd9f7a8b0a152b",
+    "extraction/label_maps/chunk_001200_001249.npz": "261a3a111c68e9a9994c0ccbebeca274f4f83be91bb822748d7b318935d01ced",
+    "extraction/label_maps/chunk_001250_001299.npz": "0e018cc0213a9e8133952469ea853979fd72393d9c7f33aa5cef27677b3d6950",
+    "extraction/label_maps/chunk_001300_001349.npz": "89db9b4f1292019fb5ef58e2862f7d371020c404afd86e7b8204928b02985d4c",
+    "extraction/label_maps/chunk_001350_001399.npz": "86ff306bbd980964f27f4bdda9bf432a1f8fbc0177f10ee096e32fbf1ec27c46",
+    "extraction/label_maps/chunk_001400_001449.npz": "d8f53680e99b24d03ab30f37744b6ab9170928b062b04b15750baa010a5d82a3",
+    "extraction/label_maps/chunk_001450_001499.npz": "4ae0e3c73a083a39abf3fe1ca400bb403e86ac131f2cab20c006b2f2515de60f",
+    "extraction/label_maps/chunk_001500_001549.npz": "526150e75772624ac23b8a205741e75656fc2242739c41976e3042cc46acc9ce",
+    "extraction/label_maps/chunk_001550_001599.npz": "b8eaa2e14ec25233841ac3d8699f410811410d353336cba1aef4e19fc3406462",
+    "extraction/label_maps/chunk_001600_001649.npz": "b25332f343aac8c536927071ed8cefc615ce8c24f7f4ec46dfba51ce06472b25",
+    "extraction/label_maps/chunk_001650_001699.npz": "e3f04d6c816a6a5190199d551a841ed414fce0d75ad9a40f04c1392c45d283e8",
+    "extraction/label_maps/chunk_001700_001749.npz": "b885a255efe26231d67ee6a5884681ce5ddfb85f43e893be09d86b067dbd423c",
+    "extraction/label_maps/chunk_001750_001799.npz": "b65794bdf7d7a490861ae6faaa078b6cb4c6997de8311c99a2b758bd5a0ca31c",
+    "extraction/label_maps/chunk_001800_001849.npz": "35548a2c60c860ec987184ae8361f36a5f2f06f559579c05a10041ec467a333c",
+    "extraction/label_maps/chunk_001850_001899.npz": "10347f1c768b77235eb7f3b6c7971799edfd87b5caac8b2960cde89d741f051e",
+    "extraction/label_maps/chunk_001900_001949.npz": "2b561aaf5d52ef592cda4f215dc2e500335d9e6363b6a2a082439fbd59974c4a",
+    "extraction/label_maps/chunk_001950_001999.npz": "40c002dddea443a05d101987ebd1bec0a4ae5366c182c98a92e165fc817aa929",
+    "extraction/label_maps/chunk_002000_002015.npz": "15e83db796d678fc7301e2c5e31ce36d4f1a9c201117b7cc4f6b75c1497922d4",
+    "extraction/label_maps/manifest.json": "4951ef85ca988527e1af640a83475f010bc516d8193556d3fa9de81f84323e42",
+    "extraction/pixels_0000.png": "e0cfc1f35153c748d0340fec6b1e8f8e7a36f1a47ead1efcc772c7d7fdb3095d",
+    "extraction/pixels_0295.png": "4c900cb3877427b6f19f67b3dc1b127f7b441836af4d2a851db4bd0cf6aa5e69",
+    "extraction/pixels_0324.png": "97f88002bb87a3dfa017a0c57081c316c0efaf7a8ce39e2d3160995406a1523a",
+    "extraction/pixels_0590.png": "7fc4e8f7fc110d233cf5b2a72907fc3b0a5ad4130479246bbf24a977b1d5bf61",
+    "extraction/pixels_0619.png": "cf413ccbd7ffca60cf1b881d44ab3f763d81d08330f83b87fe6dd9c4964e3133",
+    "extraction/pixels_0885.png": "3e8e1ed838f2c3f80d4f78a6731ed073fc0d041ed371991661f13f19cf8a7ae8",
+    "extraction/pixels_0914.png": "df767af34a9d93013f1c40b3042329dc3540ac1f928ef24a9046942a5fbbff72",
+    "extraction/pixels_1180.png": "9befbf322df8bbd44ba2a4d9e7552f97ab25f7bf49ded9ea5d6d5817bff2c90c",
+    "extraction/pixels_1209.png": "66a0434e20967bd54225aa2bec4b25631457511ecec1cc90f0573ee0acaaa0ae",
+    "extraction/pixels_1475.png": "914be246f56776f59eff96102b9f4f97f42266f9ce095b8d9855491c1d9199fc",
+    "extraction/pixels_1504.png": "4875a6fba7bd2861ee4415f1009c436d76e957e0079b145cad7e5869315a4eb9",
+    "extraction/pixels_2015.png": "14cd348b085987a141903030eac3e9b3d3fc917e1b7186b271f2f63ff0b7a15b",
+    "extraction/rgb.csv.gz": "7312088b55283c73be59d1b66a662be7b2f697e0479deb7d5c6c59b54bceb0e5",
+    "extraction/roi_rgb.json": "3c6a169fe1fa5ae1e7ed17c355200948adb922fcde01034b25985c3e7dbe5a67",
+    "extraction/tracking_diagnostics.csv": "a5701578f537e34f8e5e935a143f60f09f5719559d2ab921b7f1383bf89dcffb"
+  }
+}

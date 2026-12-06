@@ -1,0 +1,21 @@
+pipeline,scope,comparison_grid_windows,window_indices,unavailable_predictions,planned_windows,prediction_available,reference_available,algorithmically_unavailable,selection_rejected,fusion_rejected,unresolved_spectrum,evaluable_windows,mae_bpm,rmse_bpm,signed_bias_bpm,inference_status
+face_roi_pos,all_planned,3,"[0, 1, 2]",0,3,3,3,0,0,0,0,3,8.997443355483634,10.880588127161689,-7.989502121249406,insufficient_data_single_recording
+face_roi_pos,common_planned,2,"[1, 2]",0,2,2,2,0,0,0,0,2,5.246903077702697,6.440508626477231,-3.7349912263513545,insufficient_data_single_recording
+face_roi_chrom,all_planned,3,"[0, 1, 2]",1,3,2,3,1,0,0,0,2,6.747377503378374,8.54032808308038,-5.235465652027031,insufficient_data_single_recording
+face_roi_chrom,common_planned,2,"[1, 2]",0,2,2,2,0,0,0,0,2,6.747377503378374,8.54032808308038,-5.235465652027031,insufficient_data_single_recording
+superpixel_pos,all_planned,3,"[0, 1, 2]",1,3,2,3,0,1,0,0,2,7.495836340851589,9.605685856308568,-7.495836340851589,insufficient_data_single_recording
+superpixel_pos,common_planned,2,"[1, 2]",1,2,1,2,0,1,0,0,1,1.4890369999999962,1.4890369999999962,-1.4890369999999962,insufficient_data_single_recording
+superpixel_chrom,all_planned,3,"[0, 1, 2]",2,3,1,3,1,1,0,0,1,37.50042321621622,37.50042321621622,-37.50042321621622,insufficient_data_single_recording
+superpixel_chrom,common_planned,2,"[1, 2]",1,2,1,2,0,1,0,0,1,37.50042321621622,37.50042321621622,-37.50042321621622,insufficient_data_single_recording
+face_roi_pos,roi_vs_superpixel_pos,3,"[0, 2]",0,2,2,2,0,0,0,0,2,9.005217881198426,11.715100697168529,-7.4933060298470835,insufficient_data_single_recording
+superpixel_pos,roi_vs_superpixel_pos,3,"[0, 2]",0,2,2,2,0,0,0,0,2,7.495836340851589,9.605685856308568,-7.495836340851589,insufficient_data_single_recording
+face_roi_chrom,roi_vs_superpixel_chrom,3,[2],0,1,1,1,0,0,0,0,1,1.5119118513513428,1.5119118513513428,1.5119118513513428,insufficient_data_single_recording
+superpixel_chrom,roi_vs_superpixel_chrom,3,[2],0,1,1,1,0,0,0,0,1,37.50042321621622,37.50042321621622,-37.50042321621622,insufficient_data_single_recording
+face_roi_pos,roi_pos_vs_chrom,3,"[1, 2]",0,2,2,2,0,0,0,0,2,5.246903077702697,6.440508626477231,-3.7349912263513545,insufficient_data_single_recording
+face_roi_chrom,roi_pos_vs_chrom,3,"[1, 2]",0,2,2,2,0,0,0,0,2,6.747377503378374,8.54032808308038,-5.235465652027031,insufficient_data_single_recording
+superpixel_pos,superpixel_pos_vs_chrom,3,[2],0,1,1,1,0,0,0,0,1,1.4890369999999962,1.4890369999999962,-1.4890369999999962,insufficient_data_single_recording
+superpixel_chrom,superpixel_pos_vs_chrom,3,[2],0,1,1,1,0,0,0,0,1,37.50042321621622,37.50042321621622,-37.50042321621622,insufficient_data_single_recording
+face_roi_pos,all_four,3,[2],0,1,1,1,0,0,0,0,1,1.5119118513513428,1.5119118513513428,1.5119118513513428,insufficient_data_single_recording
+face_roi_chrom,all_four,3,[2],0,1,1,1,0,0,0,0,1,1.5119118513513428,1.5119118513513428,1.5119118513513428,insufficient_data_single_recording
+superpixel_pos,all_four,3,[2],0,1,1,1,0,0,0,0,1,1.4890369999999962,1.4890369999999962,-1.4890369999999962,insufficient_data_single_recording
+superpixel_chrom,all_four,3,[2],0,1,1,1,0,0,0,0,1,37.50042321621622,37.50042321621622,-37.50042321621622,insufficient_data_single_recording

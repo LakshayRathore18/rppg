@@ -1,0 +1,12 @@
+test_distinct_ids_per_supported_interval_and_weight_bounds (test_tracklet_spectra.TrackletTests.test_distinct_ids_per_supported_interval_and_weight_bounds) ... ok
+test_fragmentation_gain_and_recorded_false_positives (test_tracklet_spectra.TrackletTests.test_fragmentation_gain_and_recorded_false_positives) ... ok
+test_half_open_anchors_and_frame_exposure (test_tracklet_spectra.TrackletTests.test_half_open_anchors_and_frame_exposure) ... ok
+test_noise_floor_constant_and_edge (test_tracklet_spectra.TrackletTests.test_noise_floor_constant_and_edge) ... ok
+test_overlap_split_order_duplicate_and_coverage (test_tracklet_spectra.TrackletTests.test_overlap_split_order_duplicate_and_coverage) ... ok
+test_probability_mass_resolution_and_invariant_polarity (test_tracklet_spectra.TrackletTests.test_probability_mass_resolution_and_invariant_polarity) ... ok
+test_rgb_gap_and_chrom_endpoint_loss_are_preserved (test_tracklet_spectra.TrackletTests.test_rgb_gap_and_chrom_endpoint_loss_are_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.257s
+
+OK

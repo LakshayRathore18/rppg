@@ -1,0 +1,110 @@
+{
+  "path": "C:\\CODING\\rppg_btp\\ground_truth.txt",
+  "format": "UBFC-rPPG Dataset 2: PPG, HR (BPM), timestamps (s)",
+  "row_count": 3,
+  "sample_counts": {
+    "ppg": 1368,
+    "heart_rate": 1368,
+    "timestamps": 1368
+  },
+  "timestamp_start_seconds": 0.0,
+  "timestamp_end_seconds": 46.234,
+  "duration_first_to_last_seconds": 46.234,
+  "timestamps_strictly_increasing": false,
+  "timestamps_nondecreasing": true,
+  "zero_length_interval_count": 1,
+  "duplicate_timestamp_pairs": [
+    {
+      "sample_indices_zero_based": [
+        857,
+        858
+      ],
+      "timestamp_seconds": 29.023
+    }
+  ],
+  "sampling_interval_seconds": {
+    "minimum": 0.0,
+    "maximum": 0.15700000000000003,
+    "mean": 0.03382150694952451,
+    "median": 0.03500000000000014,
+    "std": 0.01008009067490956
+  },
+  "effective_sampling_frequency_hz": 29.566985335467404,
+  "median_interval_frequency_hz": 28.571428571428456,
+  "heart_rate_bpm": {
+    "minimum": 106.0,
+    "maximum": 116.0,
+    "mean": 112.27390350877194,
+    "finite_sample_count": 1368
+  },
+  "nonfinite_values": {
+    "ppg": {
+      "nonfinite": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0
+    },
+    "heart_rate": {
+      "nonfinite": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0
+    },
+    "timestamps": {
+      "nonfinite": 0,
+      "nan": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0
+    }
+  },
+  "missing_values": "Empty rows and unequal sample counts are rejected. Omitted samples cannot be inferred from whitespace-delimited text.",
+  "warnings": [
+    "Found 1 zero-length timestamp interval(s); timestamps are not strictly increasing. Duplicate-time samples are retained unchanged. The effective frequency is an average sample-count/span rate.",
+    "Ground-truth sampling intervals are irregular; mean and median rates differ."
+  ],
+  "file_identity": {
+    "path": "C:/CODING/rppg_btp/ground_truth.txt",
+    "stage1_path": "C:/CODING/rppg_btp/ground_truth.txt",
+    "same_path": true,
+    "sha256_matches_stage1": true,
+    "same_subject_and_recording": "assumed_from_supplied_pair_unverified"
+  },
+  "timestamp_units": "seconds per supplied format and Stage 1 metadata",
+  "alignment_assumption": "A_shared_zero_origin_unverified",
+  "same_index_clock_diagnostic_only": {
+    "decoder": {
+      "min_seconds": -0.02870539999999977,
+      "max_seconds": 0.29486809999999863,
+      "mean_seconds": 0.10521862368421062,
+      "max_absolute_seconds": 0.29486809999999863,
+      "max_absolute_sample_index": 352
+    },
+    "nominal": {
+      "min_seconds": -0.02870541965747142,
+      "max_seconds": 0.29486813143761736,
+      "mean_seconds": 0.10521862374122197,
+      "max_absolute_seconds": 0.29486813143761736,
+      "max_absolute_sample_index": 352
+    }
+  },
+  "decoder_span_seconds": 46.1678303,
+  "nominal_span_seconds": 46.167830296377204,
+  "decoder_span_minus_reference_seconds": -0.06616970000000322,
+  "nominal_span_minus_reference_seconds": -0.06616970362279773,
+  "duplicates_in_derived_hr": [
+    {
+      "timestamp_seconds": 29.023,
+      "sample_count": 2,
+      "raw_sample_indices": [
+        857,
+        858
+      ],
+      "raw_hr_bpm": [
+        108.0,
+        108.0
+      ],
+      "derived_mean_hr_bpm": 108.0
+    }
+  ],
+  "raw_measurements_preserved": true
+}

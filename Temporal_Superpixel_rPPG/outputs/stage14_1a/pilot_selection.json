@@ -1,0 +1,35 @@
+{
+  "rule": "Stage 13.7 provider subject key (trimmed, lexicographic), then provider session key within condition. Prefer the frozen steady and slow-translation roster. Use its first recording for a one-recording pilot, without waiving the two-subject comparison minimum.",
+  "eligible_population": [],
+  "selected_pilot": null,
+  "provisional_pilot": null,
+  "minimum_distinct_subjects_for_comparison": 2,
+  "justification": "No verified provider keys are available for the frozen order.",
+  "unresolved_gates": {
+    "subject_01_placeholder": [
+      "Provider subject/session mapping and separation from development and held-out subjects are unverified",
+      "Download source receipt, consent or permission basis, and authorized uses for the local pairs are undocumented",
+      "Native frame acquisition timestamps and Stage 5 clock compatibility are unverified",
+      "Clock policy, compatible adapter freeze, reviewer-approved roster and prediction allowlist are pending"
+    ],
+    "subject_02_placeholder": [
+      "Provider subject/session mapping and separation from development and held-out subjects are unverified",
+      "Download source receipt, consent or permission basis, and authorized uses for the local pairs are undocumented",
+      "Native frame acquisition timestamps and Stage 5 clock compatibility are unverified",
+      "Clock policy, compatible adapter freeze, reviewer-approved roster and prediction allowlist are pending"
+    ],
+    "subject_03_placeholder": [
+      "Provider subject/session mapping and separation from development and held-out subjects are unverified",
+      "Download source receipt, consent or permission basis, and authorized uses for the local pairs are undocumented",
+      "Native frame acquisition timestamps and Stage 5 clock compatibility are unverified",
+      "Clock policy, compatible adapter freeze, reviewer-approved roster and prediction allowlist are pending",
+      "Video prefix or reference structural validation did not pass", "subject_03_placeholder has 1 duplicate reference timestamp(s)"
+    ],
+    "subject_04_placeholder": [
+      "Provider subject/session mapping and separation from development and held-out subjects are unverified",
+      "Download source receipt, consent or permission basis, and authorized uses for the local pairs are undocumented",
+      "Native frame acquisition timestamps and Stage 5 clock compatibility are unverified",
+      "Clock policy, compatible adapter freeze, reviewer-approved roster and prediction allowlist are pending"
+    ]
+  }
+}

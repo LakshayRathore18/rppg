@@ -1,0 +1,239 @@
+{
+  "grids": {
+    "primary": {
+      "windows": [
+        {
+          "index": 0,
+          "start": 0.0,
+          "end": 20.0,
+          "first_frame": 0,
+          "stop_frame": 591
+        },
+        {
+          "index": 1,
+          "start": 10.0,
+          "end": 30.0,
+          "first_frame": 296,
+          "stop_frame": 886
+        },
+        {
+          "index": 2,
+          "start": 20.0,
+          "end": 40.0,
+          "first_frame": 591,
+          "stop_frame": 1181
+        },
+        {
+          "index": 3,
+          "start": 30.0,
+          "end": 50.0,
+          "first_frame": 886,
+          "stop_frame": 1476
+        },
+        {
+          "index": 4,
+          "start": 40.0,
+          "end": 60.0,
+          "first_frame": 1181,
+          "stop_frame": 1771
+        }
+      ],
+      "exclusions": [
+        {
+          "index": 5,
+          "start_seconds": 50.0,
+          "end_seconds": 70.0,
+          "reason": "incomplete_timeline"
+        },
+        {
+          "index": 6,
+          "start_seconds": 60.0,
+          "end_seconds": 80.0,
+          "reason": "incomplete_timeline"
+        }
+      ],
+      "clocks": {
+        "decoder": {
+          "first_seconds": 0.0,
+          "last_seconds": 68.29240089999999,
+          "measured_fps": 29.505478991001475,
+          "max_period_error_fraction": 2.6448164005543617e-06,
+          "max_absolute_drift_seconds": 4.999087899193455e-08
+        },
+        "nominal": {
+          "first_seconds": 0.0,
+          "last_seconds": 68.2924008791723,
+          "measured_fps": 29.505479,
+          "max_period_error_fraction": 2.8688162956314045e-13,
+          "max_absolute_drift_seconds": 0.0
+        }
+      }
+    },
+    "secondary": {
+      "windows": [
+        {
+          "index": 0,
+          "start": 1.0,
+          "end": 21.0,
+          "first_frame": 30,
+          "stop_frame": 620
+        },
+        {
+          "index": 1,
+          "start": 11.0,
+          "end": 31.0,
+          "first_frame": 325,
+          "stop_frame": 915
+        },
+        {
+          "index": 2,
+          "start": 21.0,
+          "end": 41.0,
+          "first_frame": 620,
+          "stop_frame": 1210
+        },
+        {
+          "index": 3,
+          "start": 31.0,
+          "end": 51.0,
+          "first_frame": 915,
+          "stop_frame": 1505
+        },
+        {
+          "index": 4,
+          "start": 41.0,
+          "end": 61.0,
+          "first_frame": 1210,
+          "stop_frame": 1800
+        }
+      ],
+      "exclusions": [
+        {
+          "index": 5,
+          "start_seconds": 51.0,
+          "end_seconds": 71.0,
+          "reason": "incomplete_timeline"
+        },
+        {
+          "index": 6,
+          "start_seconds": 61.0,
+          "end_seconds": 81.0,
+          "reason": "incomplete_timeline"
+        }
+      ],
+      "clocks": {
+        "decoder": {
+          "first_seconds": 0.0,
+          "last_seconds": 68.29240089999999,
+          "measured_fps": 29.505478991001475,
+          "max_period_error_fraction": 2.6448164005543617e-06,
+          "max_absolute_drift_seconds": 4.999087899193455e-08
+        },
+        "nominal": {
+          "first_seconds": 0.0,
+          "last_seconds": 68.2924008791723,
+          "measured_fps": 29.505479,
+          "max_period_error_fraction": 2.8688162956314045e-13,
+          "max_absolute_drift_seconds": 0.0
+        }
+      }
+    }
+  },
+  "lifecycle": {
+    "region_observations": 298451,
+    "persistent_ids": 19941,
+    "births": 19795,
+    "retirements": 19793,
+    "inherited": 278510,
+    "detector_status": {
+      "valid": 2015,
+      "multiple_detections": 1
+    },
+    "interframe_retention": 0.9336417425118587,
+    "ids_with_internal_gaps": 0,
+    "single_frame_ids": 9829,
+    "track_lifetime_frames": {
+      "count": 19941,
+      "minimum": 1.0,
+      "p05": 1.0,
+      "median": 2.0,
+      "p95": 23.0,
+      "maximum": 2016.0,
+      "mean": 14.966701770222155
+    },
+    "track_lifetime_seconds": {
+      "count": 19941,
+      "minimum": 0.03389201036187211,
+      "p05": 0.03389201036187211,
+      "median": 0.06778402072374422,
+      "p95": 0.7795162383230585,
+      "maximum": 68.32629288953417,
+      "mean": 0.5072516114794188
+    },
+    "inherited_confidence": {
+      "count": 278510,
+      "minimum": 0.1753520609245594,
+      "p05": 0.38631313506080395,
+      "median": 0.8371355839999788,
+      "p95": 0.9283229693697703,
+      "maximum": 0.9995278564683664,
+      "mean": 0.7748486832653328
+    },
+    "region_area_pixels": {
+      "count": 298451,
+      "minimum": 499.0,
+      "p05": 1029.0,
+      "median": 2075.0,
+      "p95": 3070.0,
+      "maximum": 7307.0,
+      "mean": 2075.0984248670634
+    },
+    "current_support": {
+      "count": 278510,
+      "minimum": 0.5,
+      "p05": 0.6878329873236599,
+      "median": 0.9442993907745866,
+      "p95": 0.9814814814814815,
+      "maximum": 1.0,
+      "mean": 0.9103689996558243
+    }
+  },
+  "timings": {
+    "stage5_superpixel_and_rgb_cache_audit_seconds": 63.808947700003046,
+    "tracking_diagnostics_export_seconds": 0.6605647999967914,
+    "stage5_face_roi_seconds": 0.11298589999205433,
+    "candidate_cache_export_seconds": 9.79147589999775,
+    "stage6_timing_and_features_seconds": 54.47857929999009,
+    "stage7_region_selection_seconds": 15.18379689998983,
+    "stage8_signal_fusion_seconds": 0.6425144999957411,
+    "stage9_superpixel_estimation_seconds": 0.0709089000010863,
+    "stage6_to_9_export_seconds": 2.2942420999897877,
+    "stage8_9_face_roi_normalization_estimation_seconds": 0.0769424999889452
+  },
+  "total_prediction_seconds": 147.55515800000285,
+  "candidate_support": {
+    "samples": 48,
+    "pos_stride": 1,
+    "chrom_stride": 24
+  },
+  "superpixel_candidate_status": {
+    "pos/valid": 224492,
+    "chrom/zero_hann_weight": 984,
+    "chrom/valid": 219288,
+    "pos/run_too_short": 73959,
+    "chrom/run_too_short": 73959,
+    "chrom/tail_without_complete_window": 4220
+  },
+  "face_candidate_status": {
+    "pos": {
+      "valid": 2015,
+      "multiple_detections": 1
+    },
+    "chrom": {
+      "zero_hann_weight": 4,
+      "valid": 1988,
+      "multiple_detections": 1,
+      "tail_without_complete_window": 23
+    }
+  }
+}

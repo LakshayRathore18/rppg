@@ -1,0 +1,22 @@
+[
+  {
+    "package": "Microsoft.VisualCpp.Tools.Core.x86",
+    "path": "C:\\CODING\\rppg_btp\\.cuda-build\\compiler\\VC\\Auxiliary\\Build\\Microsoft.VCToolsVersion.default.props",
+    "sha256": "700b0f21c92704263695a111659181204704203ac3fbadca95c0210a9aaa80ab"
+  },
+  {
+    "package": "Microsoft.VisualCpp.Tools.Core.x86",
+    "path": "C:\\CODING\\rppg_btp\\.cuda-build\\compiler\\VC\\Auxiliary\\Build\\Microsoft.VCToolsVersion.default.txt",
+    "sha256": "030613df718548a88970e4c1844a8605d17aba9aa36bfea0b4359d8f28fd62bf"
+  },
+  {
+    "package": "Microsoft.VisualCpp.Tools.Core.x86",
+    "path": "C:\\CODING\\rppg_btp\\.cuda-build\\compiler\\VC\\Auxiliary\\Build\\vcvarsall.bat",
+    "sha256": "ee67e4181ae2578b7842f9f1549a7f66e2166638fa544ce6838d9e9033a02275"
+  },
+  {
+    "package": "Microsoft.VisualCpp.Tools.HostX64.TargetX64",
+    "path": "C:\\CODING\\rppg_btp\\.cuda-build\\compiler\\VC\\Auxiliary\\Build\\vcvars64.bat",
+    "sha256": "6b516d8fcf543c14b2d861e1f45661e0029230fe0dc48e86ce78522801822209"
+  }
+]

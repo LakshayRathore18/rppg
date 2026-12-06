@@ -1,0 +1,4 @@
+stage,condition,frames,smoke_wall_seconds,smoke_bytes,extrapolated_wall_seconds,extrapolated_bytes,limitations
+12C first pair,clean,650,27.895695400016848,2719789,604.41,58928762,Linear decode/tracking/ROI/cache extrapolation. Downstream analysis excluded.
+12C first pair,translation,650,26.561269199999515,2706576,575.49,58642480,Linear decode/tracking/ROI/cache extrapolation. Downstream analysis excluded.
+12B development-sized pilot illustration,clean,1368,27.895695400016848,2719789,1272.04,124022378,Linear decode/tracking/ROI/cache extrapolation. Downstream analysis excluded.

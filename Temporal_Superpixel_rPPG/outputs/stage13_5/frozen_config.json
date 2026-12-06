@@ -1,0 +1,182 @@
+{
+  "stage": "13.5",
+  "clips": [
+    {
+      "clip": "recording_02_10_30",
+      "recording": "recording_02",
+      "source_index": 1,
+      "grid": "primary",
+      "window_index": 1,
+      "start_seconds": 10,
+      "end_seconds": 30,
+      "first_frame": 300,
+      "last_frame": 897,
+      "context_first": 240,
+      "context_stop": 958,
+      "historical_total_frames": 2050,
+      "shape": [
+        480,
+        640
+      ],
+      "candidate": {
+        "fps": 29.91989,
+        "seconds": 1.6,
+        "low_hz": 0.7,
+        "high_hz": 3.5,
+        "order": 3,
+        "intensity_floor": 1e-08,
+        "projection_floor": 1e-10
+      },
+      "spectral": {
+        "fps": 29.91989,
+        "window_seconds": 20.0,
+        "stride_seconds": 10.0,
+        "low_hz": 0.7,
+        "high_hz": 3.5,
+        "peak_radius_hz": 0.1,
+        "peer_radius_hz": 0.1,
+        "harmonic_power_fraction": 0.2,
+        "lag_fraction": 0.1,
+        "std_floor": 1e-12,
+        "band_power_floor": 1e-24,
+        "band_fraction_floor": 1e-08,
+        "ratio_fraction_floor": 1e-12
+      },
+      "representative_pixels": {}
+    },
+    {
+      "clip": "recording_02_30_50",
+      "recording": "recording_02",
+      "source_index": 1,
+      "grid": "primary",
+      "window_index": 3,
+      "start_seconds": 30,
+      "end_seconds": 50,
+      "first_frame": 898,
+      "last_frame": 1495,
+      "context_first": 838,
+      "context_stop": 1556,
+      "historical_total_frames": 2050,
+      "shape": [
+        480,
+        640
+      ],
+      "candidate": {
+        "fps": 29.91989,
+        "seconds": 1.6,
+        "low_hz": 0.7,
+        "high_hz": 3.5,
+        "order": 3,
+        "intensity_floor": 1e-08,
+        "projection_floor": 1e-10
+      },
+      "spectral": {
+        "fps": 29.91989,
+        "window_seconds": 20.0,
+        "stride_seconds": 10.0,
+        "low_hz": 0.7,
+        "high_hz": 3.5,
+        "peak_radius_hz": 0.1,
+        "peer_radius_hz": 0.1,
+        "harmonic_power_fraction": 0.2,
+        "lag_fraction": 0.1,
+        "std_floor": 1e-12,
+        "band_power_floor": 1e-24,
+        "band_fraction_floor": 1e-08,
+        "ratio_fraction_floor": 1e-12
+      },
+      "representative_pixels": {}
+    },
+    {
+      "clip": "original_recording_20_40",
+      "recording": "original_recording",
+      "source_index": 0,
+      "grid": "primary",
+      "window_index": 2,
+      "start_seconds": 20,
+      "end_seconds": 40,
+      "first_frame": 593,
+      "last_frame": 1184,
+      "context_first": 533,
+      "context_stop": 1244,
+      "historical_total_frames": 1368,
+      "shape": [
+        480,
+        640
+      ],
+      "candidate": {
+        "fps": 29.609362,
+        "seconds": 1.6,
+        "low_hz": 0.7,
+        "high_hz": 3.5,
+        "order": 3,
+        "intensity_floor": 1e-08,
+        "projection_floor": 1e-10
+      },
+      "spectral": {
+        "fps": 29.609362,
+        "window_seconds": 20.0,
+        "stride_seconds": 10.0,
+        "low_hz": 0.7,
+        "high_hz": 3.5,
+        "peak_radius_hz": 0.1,
+        "peer_radius_hz": 0.1,
+        "harmonic_power_fraction": 0.2,
+        "lag_fraction": 0.1,
+        "std_floor": 1e-12,
+        "band_power_floor": 1e-24,
+        "band_fraction_floor": 1e-08,
+        "ratio_fraction_floor": 1e-12
+      },
+      "representative_pixels": {
+        "683": "Temporal_Superpixel_rPPG/outputs/stage1/frame_03.png",
+        "1025": "Temporal_Superpixel_rPPG/outputs/stage1/frame_04.png"
+      }
+    }
+  ],
+  "flow": {
+    "pyr_scale": 0.5,
+    "levels": 3,
+    "winsize": 21,
+    "iterations": 3,
+    "poly_n": 5,
+    "poly_sigma": 1.2,
+    "flags": 0,
+    "fb_threshold_pixels": 1.5
+  },
+  "backend": "cuda",
+  "f1_filter": {
+    "order": 2,
+    "padlen": 15,
+    "padtype": "odd",
+    "minimum_run_samples": 45,
+    "cutoffs_hz": [
+      0.7,
+      3.5
+    ],
+    "edge_diagnostic_samples": 30
+  },
+  "decoder_backend": "MSMF",
+  "decoder_seconds_atol": 1e-06,
+  "decoded_rgb_max_abs_tolerance": 1e-08,
+  "seed_grid_step": 6,
+  "minimum_points": 16,
+  "minimum_fraction": 0.25,
+  "fb_pixels": 1.5,
+  "near_bpm": [
+    3,
+    5,
+    10
+  ],
+  "peak_separation_hz": 0.1,
+  "pairing_tolerance": 1e-12,
+  "erode": "3x3 square, one iteration, outside frame is absent",
+  "cohort": "Frame-global grid at first target frame. Equal weights over all target survivors. Context RGB present only when all target survivors are observed. Leaving ID is recorded.",
+  "correspondence": "Bilinear for cohort flow and RGB. Dense remap linear (OpenCV 1/32 fractions) for reverse vector, nearest for ID; bounds checked before sampling.",
+  "phase": "Context-start modulo CHROM half-window stride; clip usable runs trimmed to that phase. POS uses native unit stride. Additional identical-context comparison for each R0/R2 pair.",
+  "tracklets": "4/8 s, nonoverlapping starts within each window, all anchor IDs, same floors. Report POS and CHROM spectra on the shared interior sample span; no rate comparison.",
+  "sensitivity": "Descriptive 8/16/32 counts crossed with 10/25/50 percent; primary remains 16 and 25%.",
+  "support_rationale": "Grid spans the interior. Sixteen equally weighted points bound independent pixel noise SD to 1/4 of single-point SD in the synthetic control. The 25% floor limits loss to three quarters; correlated real noise can be higher.",
+  "overlays": "Lowest eligible ID per tertile of final survival (ties by ID), exact early/middle/late frames.",
+  "synchronization": "Nominal zero retrospective only; strict unavailable"
+}

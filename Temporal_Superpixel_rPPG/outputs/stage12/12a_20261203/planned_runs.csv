@@ -1,0 +1,9 @@
+stage,condition,frame_limit,status
+12A,development clean,30,authorized
+12A,development translation,30,authorized
+12B,"one independent recording, documented condition",,requires data and approval
+12C,clean,650,requires approval
+12C,translation,650,requires approval
+12C,illumination,,deferred pending first pair and separate approval
+12C,periodic_lighting,,deferred pending first pair and separate approval
+12C,occlusion,,deferred pending first pair and separate approval

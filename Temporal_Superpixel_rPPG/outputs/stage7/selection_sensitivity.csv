@@ -1,0 +1,49 @@
+source,run,stream,window_index,start_seconds,end_seconds,method,population,variant,gated_count,status,reason,selected_ids,selected_count,shared_ids,union_ids,jaccard_vs_primary
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,native,periodicity_0.05,4,selected,,"[68, 80]",2,2,2,1.0
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,native,periodicity_0.15,2,selected,,"[68, 80]",2,2,2,1.0
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,native,half_difference_0.20,3,selected,,"[68, 80]",2,2,2,1.0
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,native,half_difference_0.30,3,selected,,"[68, 80]",2,2,2,1.0
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,paired,periodicity_0.05,0,no_reliable_selection,no_candidates,[],0,0,0,
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,paired,periodicity_0.15,0,no_reliable_selection,no_candidates,[],0,0,0,
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,paired,half_difference_0.20,0,no_reliable_selection,no_candidates,[],0,0,0,
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,pos,paired,half_difference_0.30,0,no_reliable_selection,no_candidates,[],0,0,0,
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,native,periodicity_0.05,0,no_reliable_selection,no_candidates,[],0,0,0,
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,native,periodicity_0.15,0,no_reliable_selection,no_candidates,[],0,0,0,
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,native,half_difference_0.20,0,no_reliable_selection,no_candidates,[],0,0,0,
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,native,half_difference_0.30,0,no_reliable_selection,no_candidates,[],0,0,0,
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,paired,periodicity_0.05,0,no_reliable_selection,no_candidates,[],0,0,0,
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,paired,periodicity_0.15,0,no_reliable_selection,no_candidates,[],0,0,0,
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,paired,half_difference_0.20,0,no_reliable_selection,no_candidates,[],0,0,0,
+stage4,original_cpu_stage3,full_region,0,0.0,20.0,chrom,paired,half_difference_0.30,0,no_reliable_selection,no_candidates,[],0,0,0,
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,native,periodicity_0.05,4,no_reliable_selection,no_group_with_minimum_distinct_ids,[],0,0,0,
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,native,periodicity_0.15,1,no_reliable_selection,no_group_with_minimum_distinct_ids,[],0,0,0,
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,native,half_difference_0.20,2,no_reliable_selection,no_group_with_minimum_distinct_ids,[],0,0,0,
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,native,half_difference_0.30,2,no_reliable_selection,no_group_with_minimum_distinct_ids,[],0,0,0,
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,paired,periodicity_0.05,4,no_reliable_selection,no_group_with_minimum_distinct_ids,[],0,0,0,
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,paired,periodicity_0.15,1,no_reliable_selection,no_group_with_minimum_distinct_ids,[],0,0,0,
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,paired,half_difference_0.20,2,no_reliable_selection,no_group_with_minimum_distinct_ids,[],0,0,0,
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,pos,paired,half_difference_0.30,2,no_reliable_selection,no_group_with_minimum_distinct_ids,[],0,0,0,
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,native,periodicity_0.05,9,selected,,"[80, 132, 115, 68]",4,0,4,0.0
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,native,periodicity_0.15,6,selected,,"[80, 132, 68]",3,0,3,0.0
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,native,half_difference_0.20,5,selected,,"[80, 132, 68]",3,0,3,0.0
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,native,half_difference_0.30,7,no_reliable_selection,insufficient_disjoint_dominance|ambiguous_competing_groups,[],0,0,0,
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,paired,periodicity_0.05,9,selected,,"[80, 132, 115, 68]",4,0,4,0.0
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,paired,periodicity_0.15,6,selected,,"[80, 132, 68]",3,0,3,0.0
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,paired,half_difference_0.20,5,selected,,"[80, 132, 68]",3,0,3,0.0
+stage4,original_cpu_stage3,full_region,1,10.0,30.0,chrom,paired,half_difference_0.30,7,no_reliable_selection,insufficient_disjoint_dominance|ambiguous_competing_groups,[],0,0,0,
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,native,periodicity_0.05,4,selected,,"[80, 5425, 117]",3,2,3,0.6666666666666666
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,native,periodicity_0.15,1,no_reliable_selection,no_group_with_minimum_distinct_ids,[],0,0,2,0.0
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,native,half_difference_0.20,1,no_reliable_selection,no_group_with_minimum_distinct_ids,[],0,0,2,0.0
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,native,half_difference_0.30,2,selected,,"[80, 5425]",2,2,2,1.0
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,paired,periodicity_0.05,4,selected,,"[80, 5425, 117]",3,2,3,0.6666666666666666
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,paired,periodicity_0.15,1,no_reliable_selection,no_group_with_minimum_distinct_ids,[],0,0,2,0.0
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,paired,half_difference_0.20,1,no_reliable_selection,no_group_with_minimum_distinct_ids,[],0,0,2,0.0
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,pos,paired,half_difference_0.30,2,selected,,"[80, 5425]",2,2,2,1.0
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,native,periodicity_0.05,11,selected,,"[145, 137, 9, 115]",4,4,4,1.0
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,native,periodicity_0.15,6,selected,,"[145, 137, 9, 115]",4,4,4,1.0
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,native,half_difference_0.20,6,selected,,"[145, 137, 9]",3,3,4,0.75
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,native,half_difference_0.30,7,selected,,"[145, 137, 9, 115]",4,4,4,1.0
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,paired,periodicity_0.05,11,selected,,"[145, 137, 9, 115]",4,4,4,1.0
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,paired,periodicity_0.15,6,selected,,"[145, 137, 9, 115]",4,4,4,1.0
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,paired,half_difference_0.20,6,selected,,"[145, 137, 9]",3,3,4,0.75
+stage4,original_cpu_stage3,full_region,2,20.0,40.0,chrom,paired,half_difference_0.30,7,selected,,"[145, 137, 9, 115]",4,4,4,1.0

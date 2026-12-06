@@ -1,0 +1,86 @@
+{
+  "stage": "13.2",
+  "variants": [
+    "V1",
+    "V2-A",
+    "V2-B"
+  ],
+  "evidence": {
+    "weights": [
+      0.3,
+      0.3,
+      0.25,
+      0.1,
+      0.05
+    ],
+    "minimum_q": 0.2,
+    "harmonic_multiplier": 0.8,
+    "minimum_half_radius_hz": 0.1,
+    "redundancy_correlation": 0.8,
+    "minimum_clusters": 2
+  },
+  "ordinary_selector": {
+    "min_concentration": 0.15,
+    "min_periodicity": 0.1,
+    "max_half_difference_hz": 0.25,
+    "stability_scale_hz": 0.5,
+    "spectral_weight": 0.3,
+    "periodicity_weight": 0.3,
+    "stability_weight": 0.25,
+    "geometry_weight": 0.1,
+    "tracking_weight": 0.05,
+    "harmonic_multiplier": 0.8,
+    "tolerance_hz": 0.1,
+    "min_group_ids": 2,
+    "min_disjoint_dominance": 1.2,
+    "ambiguity_jaccard_below": 0.5,
+    "ambiguity_ratio_min": 0.8
+  },
+  "fusion": {
+    "correlation_min": 0.2,
+    "scale_floor": 1e-10,
+    "weight_tolerance": 1e-12,
+    "correlation_slack": 1e-12,
+    "minimum_regions": 2
+  },
+  "spectral": {
+    "fps": 29.609362,
+    "window_seconds": 20.0,
+    "stride_seconds": 10.0,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "peak_radius_hz": 0.1,
+    "peer_radius_hz": 0.1,
+    "harmonic_power_fraction": 0.2,
+    "lag_fraction": 0.1,
+    "std_floor": 1e-12,
+    "band_power_floor": 1e-24,
+    "band_fraction_floor": 1e-08,
+    "ratio_fraction_floor": 1e-12
+  },
+  "grid_anchors": {
+    "original_recording": {
+      "primary": 0.0
+    },
+    "recording_02": {
+      "primary": 0.0,
+      "secondary": 1.0
+    }
+  },
+  "recording_fps": {
+    "original_recording": 29.609362,
+    "recording_02": 29.91989
+  },
+  "estimator_tie_rtol": 1e-12,
+  "common_mode_std_floor": 1e-12,
+  "amendments": [
+    "Use the inherited Stage 6 detrended scale floor for degenerate common mode.",
+    "For unsupported B groups, ordinary sum-Q is a conservative upper bound. Abstain if the bound could change the leader or trigger either unchanged competitor veto.",
+    "During prediction replay pilot V1 HR from the saved superpixel-only waveforms. Verify against stored pilot superpixel estimates after freeze to avoid the mixed face/superpixel table.",
+    "Spatial coordinates and exact pixels are opened only in retrospective evaluation.",
+    "The first execution stopped before any prediction freeze or evaluation when the adapter queried the abstention map for a valid fusion status. Route validated waveforms directly to Stage 9 and limit the abstention map to missing primary traces. No scoring rule changed.",
+    "The descriptive pilot face rows omit first and last frame indices. Verify their frozen grid, absolute time bounds, expected length, and shared reference target. Read their method from the frozen face pipeline label and use frame bounds as an extra check where the baseline archive supplies them.",
+    "The cache-only dry run finished all grids while that evaluator schema amendment was pending. The code hash check stopped the freeze, and the final run preregistered the amended evaluator before starting prediction again.",
+    "A subsequent prediction freeze succeeded. Its retrospective adapter stopped while joining the pilot face rows because they omit the method column as well. The final run preregistered pipeline-label parsing and used a separate output directory. The selector and downstream settings stayed fixed."
+  ]
+}

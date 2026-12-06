@@ -1,0 +1,21 @@
+grid,window_index,pipeline,frame_index,exact_source_png,selected_ids,retained_ids,roi_status,selected_pixel_fraction_in_conventional_roi,image
+primary,0,superpixel_pos,299,pixels_0299.png,[],[],valid,,primary_0_superpixel_pos_0299.png
+primary,0,superpixel_chrom,299,pixels_0299.png,[],[],valid,,primary_0_superpixel_chrom_0299.png
+secondary,0,superpixel_pos,329,pixels_0329.png,[],[],valid,,secondary_0_superpixel_pos_0329.png
+secondary,0,superpixel_chrom,329,pixels_0329.png,"[14, 59, 57, 2, 96, 19, 60, 52, 49, 8, 27, 33, 65, 105, 13, 53, 24]","[14, 59, 96, 60, 52, 8, 27, 33, 65, 105, 24]",valid,0.0,secondary_0_superpixel_chrom_0329.png
+primary,1,superpixel_pos,598,pixels_0598.png,[],[],valid,,primary_1_superpixel_pos_0598.png
+primary,1,superpixel_chrom,598,pixels_0598.png,"[21, 14, 28, 60, 96, 27, 4, 0, 80]","[21, 14, 28, 60, 27, 0, 80]",valid,0.0,primary_1_superpixel_chrom_0598.png
+secondary,1,superpixel_pos,628,pixels_0628.png,[],[],valid,,secondary_1_superpixel_pos_0628.png
+secondary,1,superpixel_chrom,628,pixels_0628.png,"[14, 28, 21, 60, 48, 4, 96, 27, 80, 79, 6]","[14, 28, 21, 60, 48, 27, 80, 79, 6]",valid,0.0,secondary_1_superpixel_chrom_0628.png
+primary,2,superpixel_pos,897,pixels_0897.png,[],[],valid,,primary_2_superpixel_pos_0897.png
+primary,2,superpixel_chrom,897,pixels_0897.png,"[16, 30, 28, 57, 13, 60, 84, 71]","[16, 30, 28, 60]",valid,0.0,primary_2_superpixel_chrom_0897.png
+secondary,2,superpixel_pos,927,pixels_0927.png,[],[],valid,,secondary_2_superpixel_pos_0927.png
+secondary,2,superpixel_chrom,927,pixels_0927.png,"[13, 16, 57, 60, 28, 71, 59, 105, 84]","[13, 28, 59]",valid,0.0,secondary_2_superpixel_chrom_0927.png
+primary,3,superpixel_pos,1196,pixels_1196.png,[],[],valid,,primary_3_superpixel_pos_1196.png
+primary,3,superpixel_chrom,1196,pixels_1196.png,"[15, 25, 2134, 60]","[15, 25]",valid,0.0,primary_3_superpixel_chrom_1196.png
+secondary,3,superpixel_pos,1226,pixels_1226.png,[],[],valid,,secondary_3_superpixel_pos_1226.png
+secondary,3,superpixel_chrom,1226,pixels_1226.png,"[71, 1721, 121, 136, 105, 84, 110, 126]","[71, 105, 84]",valid,0.0,secondary_3_superpixel_chrom_1226.png
+primary,4,superpixel_pos,1495,pixels_1495.png,[],[],valid,,primary_4_superpixel_pos_1495.png
+primary,4,superpixel_chrom,1495,pixels_1495.png,"[25, 57, 15, 71, 50, 490]","[25, 15]",valid,0.0,primary_4_superpixel_chrom_1495.png
+secondary,4,superpixel_pos,1525,pixels_1525.png,[],[],valid,,secondary_4_superpixel_pos_1525.png
+secondary,4,superpixel_chrom,1525,pixels_1525.png,"[25, 90, 50, 104]",[25],valid,0.0,secondary_4_superpixel_chrom_1525.png

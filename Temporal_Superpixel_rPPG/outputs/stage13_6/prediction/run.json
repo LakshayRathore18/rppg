@@ -1,0 +1,42 @@
+{
+  "recordings": [
+    {
+      "recording": "original_recording",
+      "map_frames": 1368,
+      "observations": 204781,
+      "runs": 12270,
+      "distinct_ids": 12270,
+      "full_counts": [
+        83,
+        79,
+        81
+      ],
+      "complete_rgb": 2691,
+      "psds": 5362
+    },
+    {
+      "recording": "recording_02",
+      "map_frames": 2050,
+      "observations": 302642,
+      "runs": 7470,
+      "distinct_ids": 7470,
+      "full_counts": [
+        101,
+        104,
+        101,
+        106,
+        106,
+        101,
+        103,
+        101,
+        108,
+        106
+      ],
+      "complete_rgb": 11356,
+      "psds": 22654
+    }
+  ],
+  "failure": null,
+  "seconds": 120.17233739999938,
+  "peak_bytes": 656334848
+}

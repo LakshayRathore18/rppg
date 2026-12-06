@@ -1,0 +1,260 @@
+{
+  "status": "passed",
+  "errors": [],
+  "tests": {
+    "command": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe -B -m unittest discover -s tests -v",
+    "exit_code": 0,
+    "elapsed_seconds": 17.426049999980023,
+    "tests_run": 134
+  },
+  "smoke": {
+    "status": "passed",
+    "evidence": "engineering_only",
+    "conditions": {
+      "clean": {
+        "frames": 30,
+        "wall_seconds": 27.895695400016848,
+        "phases": {
+          "decode_transform_hash_seconds": 1.120071299985284,
+          "tracking_rgb_seconds": 23.10228449999704,
+          "detector_seconds": 1.8768483000458218
+        },
+        "detector": {
+          "interpreter": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe",
+          "python": "3.13.13",
+          "opencv": "5.1.0",
+          "numpy": "2.5.5",
+          "cv2_module": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+          "xml": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml",
+          "xml_sha256": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+          "classifier": "cv2.CascadeClassifier",
+          "threads": 1
+        },
+        "label_connectivity_verified": true,
+        "detection_status": {
+          "valid": 30
+        },
+        "tracking_regions": 4472,
+        "inherited": 4111,
+        "births": 212,
+        "retirements": 212,
+        "grids": {
+          "primary": {
+            "windows": [],
+            "exclusions": [
+              {
+                "index": 0,
+                "start_seconds": 0.0,
+                "end_seconds": 20.0,
+                "reason": "incomplete_timeline"
+              }
+            ],
+            "clock": {
+              "decoder": {
+                "first_seconds": 0.0,
+                "last_seconds": 0.97942,
+                "measured_fps": 29.60936064201262,
+                "max_period_error_fraction": 2.9046983984759578e-06,
+                "max_absolute_drift_seconds": 4.938244868579744e-08
+              },
+              "nominal": {
+                "first_seconds": 0.0,
+                "last_seconds": 0.9794199550804236,
+                "measured_fps": 29.609362,
+                "max_period_error_fraction": 2.4424906541753444e-15,
+                "max_absolute_drift_seconds": 0.0
+              }
+            }
+          },
+          "secondary": {
+            "windows": [],
+            "exclusions": [],
+            "clock": {
+              "decoder": {
+                "first_seconds": 0.0,
+                "last_seconds": 0.97942,
+                "measured_fps": 29.60936064201262,
+                "max_period_error_fraction": 2.9046983984759578e-06,
+                "max_absolute_drift_seconds": 4.938244868579744e-08
+              },
+              "nominal": {
+                "first_seconds": 0.0,
+                "last_seconds": 0.9794199550804236,
+                "measured_fps": 29.609362,
+                "max_period_error_fraction": 2.4424906541753444e-15,
+                "max_absolute_drift_seconds": 0.0
+              }
+            }
+          }
+        },
+        "rgb_observations": 4472,
+        "sp_candidate_status": {
+          "pos/run_too_short": 4472,
+          "chrom/run_too_short": 4472
+        },
+        "baseline_candidate_status": {
+          "pos": {
+            "run_too_short": 30
+          },
+          "chrom": {
+            "run_too_short": 30
+          }
+        },
+        "stage5_window_samples": 48,
+        "storage_bytes": 2719789
+      },
+      "translation": {
+        "frames": 30,
+        "wall_seconds": 26.561269199999515,
+        "phases": {
+          "decode_transform_hash_seconds": 0.5537805999920238,
+          "tracking_rgb_seconds": 22.585660700075096,
+          "detector_seconds": 1.8765055000549182
+        },
+        "detector": {
+          "interpreter": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe",
+          "python": "3.13.13",
+          "opencv": "5.1.0",
+          "numpy": "2.5.5",
+          "cv2_module": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+          "xml": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml",
+          "xml_sha256": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+          "classifier": "cv2.CascadeClassifier",
+          "threads": 1
+        },
+        "label_connectivity_verified": true,
+        "detection_status": {
+          "valid": 30
+        },
+        "tracking_regions": 4453,
+        "inherited": 3999,
+        "births": 305,
+        "retirements": 306,
+        "grids": {
+          "primary": {
+            "windows": [],
+            "exclusions": [
+              {
+                "index": 0,
+                "start_seconds": 0.0,
+                "end_seconds": 20.0,
+                "reason": "incomplete_timeline"
+              }
+            ],
+            "clock": {
+              "decoder": {
+                "first_seconds": 0.0,
+                "last_seconds": 0.97942,
+                "measured_fps": 29.60936064201262,
+                "max_period_error_fraction": 2.9046983984759578e-06,
+                "max_absolute_drift_seconds": 4.938244868579744e-08
+              },
+              "nominal": {
+                "first_seconds": 0.0,
+                "last_seconds": 0.9794199550804236,
+                "measured_fps": 29.609362,
+                "max_period_error_fraction": 2.4424906541753444e-15,
+                "max_absolute_drift_seconds": 0.0
+              }
+            }
+          },
+          "secondary": {
+            "windows": [],
+            "exclusions": [],
+            "clock": {
+              "decoder": {
+                "first_seconds": 0.0,
+                "last_seconds": 0.97942,
+                "measured_fps": 29.60936064201262,
+                "max_period_error_fraction": 2.9046983984759578e-06,
+                "max_absolute_drift_seconds": 4.938244868579744e-08
+              },
+              "nominal": {
+                "first_seconds": 0.0,
+                "last_seconds": 0.9794199550804236,
+                "measured_fps": 29.609362,
+                "max_period_error_fraction": 2.4424906541753444e-15,
+                "max_absolute_drift_seconds": 0.0
+              }
+            }
+          }
+        },
+        "rgb_observations": 4453,
+        "sp_candidate_status": {
+          "pos/run_too_short": 4453,
+          "chrom/run_too_short": 4453
+        },
+        "baseline_candidate_status": {
+          "pos": {
+            "run_too_short": 30
+          },
+          "chrom": {
+            "run_too_short": 30
+          }
+        },
+        "stage5_window_samples": 48,
+        "storage_bytes": 2706576
+      }
+    }
+  },
+  "stage12b": "blocked_pending_independent_data_and_approval",
+  "stage12c": "awaiting_approval",
+  "inventory_count": 1,
+  "prior_hashes_verified": true,
+  "elapsed_seconds": 78.99037069999031,
+  "input_sha256": {
+    "video_sha256": "cbe1743bed513aa31c5177f73101dbee223beafa08255e406a44634d95a08a14",
+    "reference_sha256": "6ec2611db62dbfc3d8f5941e82a60c16cc4e88b46fb517ca27870bc64c917d70"
+  },
+  "environment": {
+    "interpreter": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe",
+    "python": "3.13.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "logical_cpus": 12,
+    "nvidia_hardware": "NVIDIA GeForce RTX 3050 6GB Laptop GPU, 581.86, 6144 MiB",
+    "opencv": "5.1.0",
+    "opencv_module": "C:\\CODING\\rppg_btp\\.venv-cuda\\Lib\\site-packages\\cv2\\__init__.py",
+    "opencv_threads_initial": 12,
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "reference_values_opened": false,
+  "timestamp": "2026-12-03T18:13:37.031395+05:30",
+  "limitations": [
+    "Engineering smoke only",
+    "Development provenance and physical sync unverified"
+  ],
+  "output_sha256": {
+    "clean/clean_0000.png": "3d9153272cd066c23c7ae03fe698b338c1ddc032d11566f31dd5d7d17e30627e",
+    "clean/clean_0029.png": "80859424a0e8386f9d2c8fee58ef692d5c3ab831bf23539d45cca6cad41f2141",
+    "clean/frame_provenance.csv": "8d74db2590b896c7dba78343247293a6c6770763c8c11bc7c94800a00d543534",
+    "clean/label_maps/chunk_000000_000029.npz": "79d57d49b3131aaf0a588b09a95b9e5c3fc408477cef54e5e8e4d67fa9f968d0",
+    "clean/label_maps/manifest.json": "51faf05613ba4e0d9dc30d3ce33aaacc326f03fbce874436705b6a1c66fb4aae",
+    "clean/pixels_0000.png": "50415273b1abe0b0a37f04ab7b56e81d15dc9cbd32b96f96cb5aa6b9913234a2",
+    "clean/pixels_0029.png": "f3a023d7d6ef8a0367a4646d34525262da1f05812fe13a0542992e795490aa91",
+    "clean/rgb.csv.gz": "e5974dc19d5eaadda7ac3cb07ccd910a33f1699308442434b0d838a6fa9cbf9f",
+    "clean/roi_rgb.json": "ab97756c0fc3f1c230aa3b435f5d7b2d0fbddab6944587f9b0c493f98545bbc0",
+    "clean/tracking_diagnostics.csv": "b271e823d7f8677d96f627c4ee1d96c82238859aa969901bd9b9ec0991516b63",
+    "planned_runs.csv": "9b9a1474f552f79260200957efe6d4874e93539af29115143d54a7dab0933739",
+    "prior_artifacts_manifest.json": "bb764683803f9b9fed44f63d260b6c7920443b2196d4d9d5725946f8af4e0105",
+    "recording_inventory.csv": "4a06cdcc840d23e32254e4bbb1b40fa8cdcb513f9a31cc566d616ad05ec7ac6f",
+    "runtime_budget.csv": "b09f3abadca6026e36abb7ea416703169c3366854febea9f219ce8e7afceb1a2",
+    "smoke_results.json": "c8f4f5fe744f1adb1fbf9f932969f13c11dff668de2407e9f732ca170258ff2f",
+    "stage12_config.json": "9f48e18777c05da6f5e9fad78d2334cea3ad1c32bb3bd3144909af86c45643dc",
+    "stage12_protocol.json": "394a822b4e3d1e854f8fc8880ff1a185f4695aab812e870f5bc0489d666680d8",
+    "stage12_verification_report.md": "260a9d5cef5061b759f4c51f0b1d789d395ddc69a4fcfda75e0bd87f7dc8dfd7",
+    "test_results.txt": "a02a90e436af7353e98830a1a020d3f49a83748c0c11047253b9819cf5104698",
+    "translation/frame_provenance.csv": "932b7330bbee9127f55d3388a25d95748ea4b157dcdb060fecab9026c3469540",
+    "translation/label_maps/chunk_000000_000029.npz": "d161453837425fc76b186938361b80d2fbc732196f47f00457f12a8d78a9a767",
+    "translation/label_maps/manifest.json": "0bce2ee62906167d6a9bd036b644235a1e9ff160364d620011d90f81e3822cfd",
+    "translation/pixels_0000.png": "50415273b1abe0b0a37f04ab7b56e81d15dc9cbd32b96f96cb5aa6b9913234a2",
+    "translation/pixels_0029.png": "37ff9cb793aedcf29eaad3e4275d14522013d2b7d9298df9f84ab8bb24112bf5",
+    "translation/rgb.csv.gz": "45cad7b2dcf7c7790eeb4319df2da5d1a64b8ae11261245fb55de3c5772f1758",
+    "translation/roi_rgb.json": "98867872d50bd88ef4719f04b645f06c4a48bd68bf9cfc670a784e73fcb66d2f",
+    "translation/tracking_diagnostics.csv": "797ace1a288d3317c0c0218345256c9f745d24028994959b37f9341729467a34",
+    "translation/translation_0000.png": "a0dfc49faa2d29e0a20aaa730a12fccb37a88721c4884001af5faf306e4f8f96",
+    "translation/translation_0029.png": "934c0ee15a8c9d9f09936713bfbf292d1cb27a3dba5dc10460644fdfa312f50d"
+  }
+}

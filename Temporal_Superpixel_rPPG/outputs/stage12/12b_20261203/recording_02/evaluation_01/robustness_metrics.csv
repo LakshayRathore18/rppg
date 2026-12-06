@@ -1,0 +1,17 @@
+recording_id,grid,pipeline,evaluation_policy,condition,planned_windows,predicted_windows,evaluable_windows,window_coverage,expected_samples,valid_samples,sample_coverage,status_counts,reference_unavailable,mae_bpm,rmse_bpm,bias_bpm
+recording_02,primary,superpixel_pos,strict,,5,0,0,0.0,2992,0,0.0,"{""selection_rejected"": 5}",5,,,
+recording_02,primary,superpixel_chrom,strict,,5,4,0,0.8,2992,2393,0.7997994652406417,"{""algorithmically_unavailable"": 1, ""valid_estimate"": 4}",5,,,
+recording_02,primary,face_roi_pos,strict,,5,5,0,1.0,2992,2992,1.0,"{""valid_estimate"": 5}",5,,,
+recording_02,primary,face_roi_chrom,strict,,5,4,0,0.8,2992,2991,0.9996657754010695,"{""algorithmically_unavailable"": 1, ""valid_estimate"": 4}",5,,,
+recording_02,secondary,superpixel_pos,strict,,5,0,0,0.0,2992,0,0.0,"{""selection_rejected"": 5}",5,,,
+recording_02,secondary,superpixel_chrom,strict,,5,4,0,0.8,2992,2393,0.7997994652406417,"{""valid_estimate"": 4, ""fusion_rejected"": 1}",5,,,
+recording_02,secondary,face_roi_pos,strict,,5,5,0,1.0,2992,2992,1.0,"{""valid_estimate"": 5}",5,,,
+recording_02,secondary,face_roi_chrom,strict,,5,5,0,1.0,2992,2992,1.0,"{""valid_estimate"": 5}",5,,,
+recording_02,primary,superpixel_pos,conditional_nominal_zero_unverified,,5,0,0,0.0,2992,0,0.0,"{""selection_rejected"": 5}",0,,,
+recording_02,primary,superpixel_chrom,conditional_nominal_zero_unverified,,5,4,4,0.8,2992,2393,0.7997994652406417,"{""algorithmically_unavailable"": 1, ""valid_estimate"": 4}",0,30.204716719586994,30.721628677058277,-30.204716719586994
+recording_02,primary,face_roi_pos,conditional_nominal_zero_unverified,,5,5,5,1.0,2992,2992,1.0,"{""valid_estimate"": 5}",0,1.3943856379509412,1.6369105491519178,-0.994964122592009
+recording_02,primary,face_roi_chrom,conditional_nominal_zero_unverified,,5,4,4,0.8,2992,2991,0.9996657754010695,"{""algorithmically_unavailable"": 1, ""valid_estimate"": 4}",0,1.4445593628602076,1.7300638103035275,-0.9452824686615422
+recording_02,secondary,superpixel_pos,conditional_nominal_zero_unverified,,5,0,0,0.0,2992,0,0.0,"{""selection_rejected"": 5}",0,,,
+recording_02,secondary,superpixel_chrom,conditional_nominal_zero_unverified,,5,4,4,0.8,2992,2393,0.7997994652406417,"{""valid_estimate"": 4, ""fusion_rejected"": 1}",0,38.15665157952177,38.18800684674569,-38.15665157952177
+recording_02,secondary,face_roi_pos,conditional_nominal_zero_unverified,,5,5,5,1.0,2992,2992,1.0,"{""valid_estimate"": 5}",0,1.3026974950937984,1.5653654291847683,-0.9348909797348653
+recording_02,secondary,face_roi_chrom,conditional_nominal_zero_unverified,,5,5,5,1.0,2992,2992,1.0,"{""valid_estimate"": 5}",0,1.3026974950937984,1.5653654291847683,-0.9348909797348653

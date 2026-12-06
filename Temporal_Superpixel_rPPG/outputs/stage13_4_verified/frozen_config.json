@@ -1,0 +1,109 @@
+{
+  "stage": "13.4",
+  "ordinary_selector": {
+    "min_concentration": 0.15,
+    "min_periodicity": 0.1,
+    "max_half_difference_hz": 0.25,
+    "stability_scale_hz": 0.5,
+    "spectral_weight": 0.3,
+    "periodicity_weight": 0.3,
+    "stability_weight": 0.25,
+    "geometry_weight": 0.1,
+    "tracking_weight": 0.05,
+    "harmonic_multiplier": 0.8,
+    "tolerance_hz": 0.1,
+    "min_group_ids": 2,
+    "min_disjoint_dominance": 1.2,
+    "ambiguity_jaccard_below": 0.5,
+    "ambiguity_ratio_min": 0.8
+  },
+  "fusion": {
+    "correlation_min": 0.2,
+    "scale_floor": 1e-10,
+    "weight_tolerance": 1e-12,
+    "correlation_slack": 1e-12,
+    "minimum_regions": 2
+  },
+  "spectral": {
+    "fps": 29.609362,
+    "window_seconds": 20.0,
+    "stride_seconds": 10.0,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "peak_radius_hz": 0.1,
+    "peer_radius_hz": 0.1,
+    "harmonic_power_fraction": 0.2,
+    "lag_fraction": 0.1,
+    "std_floor": 1e-12,
+    "band_power_floor": 1e-24,
+    "band_fraction_floor": 1e-08,
+    "ratio_fraction_floor": 1e-12
+  },
+  "grid_anchors": {
+    "original_recording": {
+      "primary": 0.0
+    },
+    "recording_02": {
+      "primary": 0.0,
+      "secondary": 1.0
+    }
+  },
+  "recording_fps": {
+    "original_recording": 29.609362,
+    "recording_02": 29.91989
+  },
+  "estimator_tie_rtol": 1e-12,
+  "branches": [
+    "F0",
+    "F1",
+    "H1",
+    "H2",
+    "H3",
+    "A"
+  ],
+  "candidate": {
+    "fps": 29.609362,
+    "seconds": 1.6,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "order": 3,
+    "intensity_floor": 1e-08,
+    "projection_floor": 1e-10
+  },
+  "sequences": "Historical native eligible S1 track windows. Full recording contiguous runs for filter context.",
+  "eligibility": "A intersects historical F1 support with ASF/extractor validity. No gap filling.",
+  "filter": {
+    "order": 2,
+    "padlen": 15,
+    "padtype": "odd",
+    "minimum_run_samples": 45,
+    "cutoffs_hz": [
+      0.7,
+      3.5
+    ],
+    "edge_diagnostic_samples": 30
+  },
+  "harmonic": {
+    "radius_hz": 0.1,
+    "relative_floor": 1e-12,
+    "minimum_contributors": 2,
+    "normalization": "mean removed and unit RMS, natural polarity",
+    "exponents": {
+      "H1": 1,
+      "H2": 10
+    },
+    "H3": "H1-weighted unit-mass in-band PSD",
+    "hypothesis": "Stage 9 observed peak, retain harmonic ambiguity"
+  },
+  "asf": {
+    "length": 128,
+    "threshold": 0.002,
+    "delta": 0.0001,
+    "hop": 64,
+    "synthesis": "uniform overlap average, terminal complete block aligned to run end"
+  },
+  "policies": [
+    "strict",
+    "conditional_nominal_zero_unverified"
+  ]
+}

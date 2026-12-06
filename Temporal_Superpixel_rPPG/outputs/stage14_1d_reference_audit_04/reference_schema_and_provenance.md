@@ -1,0 +1,17 @@
+﻿# Reference schema and provenance
+
+Sources accessed 5 December 2026. The UBFC provider describes a CMS50E transmissive pulse oximeter recording a contact PPG waveform and device-reported heart rates alongside webcam video. The public page gives the acquisition setup and links to basic MATLAB and Python readers. The linked Google Drive view exposed no reader contents, and the linked OneDrive view was inaccessible. The precise row mapping and timestamp definitions could not be verified directly against the provider reader. [Official provider page](https://sites.google.com/view/ybenezeth/ubfcrppg) · [Provider Google Drive folder](https://drive.google.com/drive/folders/1o0XU4gTIo46YfwaWjIgbtCncc-oF44Xk?usp=drive_link) · [Provider OneDrive folder](https://univbourgogne-my.sharepoint.com/%3Af%3A/g/personal/yannick_benezeth_u-bourgogne_fr/IgDQvHIcDjiMSrzknzArGE25AVSjt4fjw11QgLpsJX2QPec?e=ySQtZt)
+
+The rPPG-Toolbox UBFC loader independently reads the first physical row as the BVP waveform. It does not read the HR or timestamp rows. Its repository discussion corroborates the existence of all three signals but does not establish row indices for the other two or clock semantics. [UBFC loader source, read_wave](https://raw.githubusercontent.com/ubicomplab/rPPG-Toolbox/main/dataset/data_loader/UBFCrPPGLoader.py#L99) · [Toolbox reader discussion](https://github.com/ubicomplab/rPPG-Toolbox/issues/363)
+
+| Zero-based index | Audit interpretation | Units and evidence |
+|---|---|---|
+| 0 | Contact PPG waveform | Raw file amplitude units. The provider describes contact PPG and the toolbox identifies this row as BVP. Sensor amplitude calibration is unavailable. |
+| 1 | Device-reported HR | BPM under the archived Dataset 2 contract. The replay tests that contract. Exact provider reader, invalid-code semantics and encoding limits remain unverified. |
+| 2 | Reference sample timestamps | Seconds under the archived contract. A median 0.033 s interval and 68.329 s span corroborate seconds. The clock origin, capture semantics, drift and sensor latency relative to the video are undocumented for this pair. |
+
+All three rows have 2,016 observations. The bytes of the pilot video and reference match both the intake record and the sealed recording manifest. Their matching sample counts and similar time spans provide a structural check. The local README instructs the operator to retain original subject names and paired files, but this folder retains its placeholder name. The Stage 14.1B manifest records confirmation of the Dataset 2 download and research use, with null provider subject and session keys. A filename and metadata scan of the dataset root, pilot directory, workspace root and local Downloads folder found no identifiable original UBFC archive or folder mapping. No archives or additional recordings were opened. Pairing and subject independence remain unestablished.
+
+The saved decoder and reference clocks both start at 0 s. The frozen policy subtracts each clock's original first timestamp and assumes the rebased zero instants coincide. Exact bounds and frame membership are taken from the Stage 14.1B extraction checkpoint and checked against Stage 14.1C. A physiologically meaningful error requires a documented clock mapping including latency.
+
+[Input digest receipt](input_hash_receipt.json) · [Scope receipt](access_receipt.json) · [Raw row summary](raw_row_summary.csv)

@@ -1,0 +1,9 @@
+{
+  "flow_backend": "cuda",
+  "variant": "baseline",
+  "slic_every_frame": true,
+  "threads": 4,
+  "selection": "stability and speed balance on frames 0..149",
+  "full_video_authorized": false,
+  "stage4_implemented": false
+}

@@ -1,0 +1,310 @@
+{
+  "status": "complete_bounded_segment",
+  "variant": "propagation",
+  "backend": "cpu",
+  "fallback_reason": null,
+  "device": null,
+  "diagnostics": "minimal",
+  "refresh_interval": 5,
+  "frames": 5,
+  "source_start_frame": 0,
+  "phase_seconds": {
+    "decoding_seconds": 13.515571900001305,
+    "initialization_seconds": 0.6098802999986219,
+    "io_diagnostics_seconds": 3.083450299996912,
+    "grayscale_seconds": 0.0012948000003234483,
+    "upload_seconds": 0.0,
+    "synchronized_compute_seconds": 0.6022704999995767,
+    "download_seconds": 0.0,
+    "total_seconds": 0.6058250000005501,
+    "flow_and_warp_seconds": 1.0810008000007656,
+    "segmentation_refinement_seconds": 0.6861786999979813,
+    "association_and_anchor_seconds": 0.46943950000240875
+  },
+  "warmup_seconds_excluded": 0.5117042000001675,
+  "processing_wall_seconds": 20.65923880000082,
+  "processing_cpu_seconds_including_warmup": 3.875,
+  "processing_fps": 0.2420224698694998,
+  "validation_seconds": 0.4891533000009076,
+  "end_to_end_seconds_excluding_warmup_and_prefix_decode": 39.01962780000031,
+  "validation": {
+    "passed": true,
+    "frames_checked": 5,
+    "observations_checked": 1123,
+    "tracks_checked": 375,
+    "disconnected_label_observations": 0,
+    "all_map_hashes_and_chunk_indices_verified": true,
+    "all_geometries_ages_and_lifecycles_consistent": true
+  },
+  "quantitative_review": {
+    "active_regions": {
+      "count": 5,
+      "mean": 224.6,
+      "minimum": 149.0,
+      "p05": 159.6,
+      "p25": 202.0,
+      "median": 229.0,
+      "p75": 261.0,
+      "p95": 277.8,
+      "p99": 281.16,
+      "maximum": 282.0
+    },
+    "distinct_ids": 375,
+    "initial_ids": 149,
+    "births_including_initial": 375,
+    "births_after_initialization": 226,
+    "retired_ids": 93,
+    "end_censored_ids": 282,
+    "initial_ids_active_at_final_frame": 149,
+    "transition_count": 4,
+    "retention_per_transition": {
+      "count": 4,
+      "mean": 0.9006153062226867,
+      "minimum": 0.8467432950191571,
+      "p05": 0.8494261239103884,
+      "p25": 0.8601574394753133,
+      "median": 0.8778589649357948,
+      "p75": 0.9183168316831684,
+      "p95": 0.9836633663366336,
+      "p99": 0.9967326732673267,
+      "maximum": 1.0
+    },
+    "inherited_fraction_of_current_regions": {
+      "count": 4,
+      "mean": 0.766489649041796,
+      "minimum": 0.7376237623762376,
+      "p05": 0.7407733014680778,
+      "p25": 0.7533714578354387,
+      "median": 0.7711543164587918,
+      "p75": 0.7842725076651491,
+      "p95": 0.7856754622317197,
+      "p99": 0.7859560531450338,
+      "maximum": 0.7860262008733624
+    },
+    "pooled_retention_inherited_over_previous": 0.8894173602853745,
+    "accepted_inherited_observations": 748,
+    "unmatched_current_observations": 226,
+    "unmatched_previous_observations": 93,
+    "current_observation_opportunities_excluding_frame_zero": 974,
+    "frames_with_no_inherited_ids_excluding_zero": 0,
+    "accepted_match_distributions": {
+      "iou": {
+        "count": 748,
+        "mean": 0.992504737933905,
+        "minimum": 0.5181159420289855,
+        "p05": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "maximum": 1.0
+      },
+      "current_support": {
+        "count": 748,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "p05": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "maximum": 1.0
+      },
+      "previous_support": {
+        "count": 748,
+        "mean": 0.992504737933905,
+        "minimum": 0.5181159420289855,
+        "p05": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "maximum": 1.0
+      },
+      "motion_median_pixels": {
+        "count": 748,
+        "mean": 0.028645969548779217,
+        "minimum": 4.504083221945621e-06,
+        "p05": 0.0001200466573209269,
+        "p25": 0.0013399472081800923,
+        "median": 0.0029819172923453152,
+        "p75": 0.041931822430342436,
+        "p95": 0.11667255666106938,
+        "p99": 0.23969434410333632,
+        "maximum": 0.4713824391365051
+      },
+      "fb_error_mean_pixels": {
+        "count": 748,
+        "mean": 0.01160506769969703,
+        "minimum": 1.8557559395530687e-07,
+        "p05": 6.048562296506009e-07,
+        "p25": 2.6706278939956163e-06,
+        "median": 0.001232032679964818,
+        "p75": 0.007026423756007856,
+        "p95": 0.051625855744255766,
+        "p99": 0.19508348444476722,
+        "maximum": 0.7228601046583869
+      },
+      "fb_error_median_pixels": {
+        "count": 748,
+        "mean": 0.006343720857568539,
+        "minimum": 5.841782702020737e-08,
+        "p05": 2.99602913145236e-07,
+        "p25": 1.4389628120170528e-06,
+        "median": 2.4924264835135546e-05,
+        "p75": 0.0028032927948515862,
+        "p95": 0.025523393321782342,
+        "p99": 0.16456879064440608,
+        "maximum": 0.6538072228431702
+      },
+      "tracking_confidence": {
+        "count": 748,
+        "mean": 0.992504737933905,
+        "minimum": 0.5181159420289855,
+        "p05": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "maximum": 1.0
+      }
+    },
+    "all_pixel_valid_flow_fraction_per_transition": {
+      "count": 4,
+      "mean": 0.9964444986979167,
+      "minimum": 0.9960774739583333,
+      "p05": 0.9960882161458333,
+      "p25": 0.9961311848958333,
+      "median": 0.996376953125,
+      "p75": 0.9966902669270833,
+      "p95": 0.9968953450520833,
+      "p99": 0.9969363606770834,
+      "maximum": 0.9969466145833333
+    },
+    "lifetime_consecutive_observations": {
+      "count": 375,
+      "mean": 2.994666666666667,
+      "minimum": 1.0,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 5.0,
+      "p95": 5.0,
+      "p99": 5.0,
+      "maximum": 5.0
+    },
+    "lifetime_nominal_span_seconds": {
+      "count": 375,
+      "mean": 0.06736608058852016,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.03377310189932495,
+      "p75": 0.1350924075972998,
+      "p95": 0.1350924075972998,
+      "p99": 0.1350924075972998,
+      "maximum": 0.1350924075972998
+    },
+    "lifetime_decoder_span_seconds": {
+      "count": 375,
+      "mean": 0.0673660768,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0337731,
+      "p75": 0.1350924,
+      "p95": 0.1350924,
+      "p99": 0.1350924,
+      "maximum": 0.1350924
+    },
+    "event_counts": {
+      "birth": 375,
+      "potential_split": 7,
+      "retirement": 93
+    },
+    "candidate_decision_counts": {
+      "accepted_mutual_best": 748,
+      "iou;previous_support": 33,
+      "previous_support": 9
+    },
+    "denominators": "Retention excludes frame zero; unweighted frame-transition distributions plus pooled ratio. Accepted metrics are per accepted region-pair observation, not all regions/pixels. Lifetime distributions include every ID and right-censored tracks. Motion distribution is median pixel motion for each accepted pair, not velocity.",
+    "tracks_at_least_seconds": {
+      "5": {
+        "nominal_count": 0,
+        "nominal_percentage_all_ids": 0.0,
+        "decoder_count": 0,
+        "decoder_percentage_all_ids": 0.0
+      },
+      "10": {
+        "nominal_count": 0,
+        "nominal_percentage_all_ids": 0.0,
+        "decoder_count": 0,
+        "decoder_percentage_all_ids": 0.0
+      },
+      "20": {
+        "nominal_count": 0,
+        "nominal_percentage_all_ids": 0.0,
+        "decoder_count": 0,
+        "decoder_percentage_all_ids": 0.0
+      }
+    },
+    "twenty_second_windows_50_percent_overlap": [],
+    "window_definition": "Full 20-second windows starting at 0,10,20,... seconds on nominal timeline; continuous observed tracks must cover both endpoints; incomplete tail excluded. No physiological signal evaluation.",
+    "pixel_fraction_in_tracks_observed_at_least_20_nominal_seconds": {
+      "definition": "Retrospective fraction of each frame's pixels belonging to IDs whose complete observed nominal span is >=20s; not proof of true tissue correspondence.",
+      "distribution_over_frames": {
+        "count": 5,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "per_frame": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "research_ready_for_stage4": "not_established_by_geometric_metrics",
+    "readiness_rule": "Assess all-ID lifetimes, full-window coverage, churn and visual correspondence together. No arbitrary ID-count or retention cutoff certifies physiological readiness. Stable background IDs and accepted-only IoU cannot establish useful tissue correspondence; high churn or drift warrants refinement before Stage 4.",
+    "duration_observable_seconds": 0.1350924075972998,
+    "unobservable_persistence_thresholds_seconds": [
+      5,
+      10,
+      20
+    ]
+  },
+  "refresh_count_excluding_initial": 0,
+  "refresh_reasons": {},
+  "tracking_valid_pixel_fraction_excluding_initial": {
+    "count": 4,
+    "mean": 0.9960978190104166,
+    "minimum": 0.9957942708333334,
+    "p05": 0.9958347981770834,
+    "p25": 0.9959969075520834,
+    "median": 0.99607421875,
+    "p75": 0.9961751302083334,
+    "p95": 0.9963938802083333,
+    "p99": 0.9964376302083333,
+    "maximum": 0.9964485677083333
+  },
+  "validity_definition": "0/1 native int32 maps; 1 only for accepted predecessor-equal, valid-flow pixels; propagation additionally rejects appearance/area/anchor changes; initial observations have no temporal validity",
+  "software": {
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "threads": 4
+  },
+  "ground_truth_opened": false,
+  "video_sha256": "cbe1743bed513aa31c5177f73101dbee223beafa08255e406a44634d95a08a14"
+}

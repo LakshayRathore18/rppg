@@ -1,0 +1,40 @@
+{
+  "recordings": 4,
+  "structurally_valid": 3,
+  "eligible": 0,
+  "selected_pilot": null,
+  "fingerprint_comparisons": 22,
+  "matching_pairs": 0,
+  "disk_free_bytes": 20765171712,
+  "integrity": {
+    "prior_and_dataset_stat_snapshot_count": 1856,
+    "sizes_and_mtimes_unchanged": true,
+    "sealed_output_hashes_checked": 367,
+    "sealed_outputs_unchanged": true,
+    "sealed_archive_mismatches": [],
+    "raw_digest_verification": {
+      "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_01_placeholder\\vid.avi": true,
+      "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_01_placeholder\\ground_truth.txt": true,
+      "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_02_placeholder\\vid.avi": true,
+      "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_02_placeholder\\ground_truth.txt": true,
+      "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_03_placeholder\\vid.avi": true,
+      "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_03_placeholder\\ground_truth.txt": true,
+      "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_04_placeholder\\vid.avi": true,
+      "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_04_placeholder\\ground_truth.txt": true,
+      "C:\\CODING\\rppg_btp\\vid.avi": true,
+      "C:\\CODING\\rppg_btp\\ground_truth.txt": true,
+      "C:\\CODING\\rppg_btp\\datasets\\recording_02\\vid.avi": true,
+      "C:\\CODING\\rppg_btp\\datasets\\recording_02\\ground_truth.txt": true
+    },
+    "held_out_access": "Stage 12B archived fingerprints only"
+  },
+  "checks_passed": [
+    "Synthetic reference shape, numeric validity, duplicate and backward timestamps",
+    "Synthetic equal, distinct and missing fingerprints",
+    "Synthetic provider-key/session ordering, whitespace trimming and exclusion",
+    "Live manifest fields, eligibility consistency, pair coverage and order invariance",
+    "Live unchanged size/mtime snapshot, frozen output SHA-256 and raw input SHA-256; held-outs receipt-only"
+  ],
+  "recommended_next_step": "Supply provider identity and permission records and clock documentation for review before Stage 14.1B.",
+  "intake_elapsed_seconds": 32.8197291999968
+}

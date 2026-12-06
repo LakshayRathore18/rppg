@@ -1,0 +1,524 @@
+{
+  "schema_version": "stage14.1a-intake-v1",
+  "authorized_to_process": false,
+  "dataset": {
+    "provider": "Universit\u00e9 Bourgogne Franche-Comt\u00e9",
+    "claimed_dataset": "UBFC-rPPG Dataset 2",
+    "locally_verified_dataset_identity": false,
+    "official_source_url": "https://sites.google.com/view/ybenezeth/ubfcrppg",
+    "provider_public_use": "Provider shares Dataset 2 videos for research and requests citation.",
+    "provider_contact": "yannick.benezeth@u-bourgogne.fr",
+    "terms_or_permission_receipt": null,
+    "consent_and_authorized_use": null,
+    "actual_download_provenance": null,
+    "root": "C:\\CODING\\rppg_btp\\datasets\\UBFC_new",
+    "local_documentation": "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\README.md",
+    "provider_acquisition": {
+      "camera": "Logitech C920 HD Pro",
+      "nominal_fps": 30,
+      "dimensions": [
+        640,
+        480
+      ],
+      "oximeter": "CMS50E",
+      "condition": "Time-sensitive mathematics game"
+    },
+    "missing_acquisition_documentation": [
+      "local subject/session mapping",
+      "acquisition date",
+      "native frame clock provenance",
+      "reference clock origin",
+      "trigger/calibration",
+      "drift",
+      "offset",
+      "sensor/filter latency",
+      "dropped-frame audit"
+    ]
+  },
+  "stage13_7_contract_sha256": {
+    "independent_development_protocol.md": "639a17414aadab4c5f899a5d2e7c508c9bf8d992c6d300e6f508d8e1e1867b21",
+    "new_recording_manifest_template.json": "839c4c9009f301d8b210e5d8a3ccd68bad01d100e02f554865eedca64996b245",
+    "frozen_comparators.json": "ff7b78b41554a7d298b1f9e7154714fca462e8a0dd24f3f5e2366e4a0a77bc71",
+    "stage13_7_verification_report.md": "8b2c89c9f224a363ec31b309b46f314bdf0ff6bb61f2aa62a35424855a573b00"
+  },
+  "processing_freeze": {
+    "adapter": null,
+    "approved_clock_policy": null,
+    "prediction_allowlist": null
+  },
+  "recordings": [
+    {
+      "recording_id": "subject_01_placeholder",
+      "subject_folder": "subject_01_placeholder",
+      "folder_is_placeholder": true,
+      "provider_subject_key": null,
+      "provider_session_key": null,
+      "provider_condition": null,
+      "identity_status": "unresolved",
+      "provenance_status": "local files; actual download source undocumented",
+      "fingerprint_source": "Stage 14.1A read-only SHA-256",
+      "unexpected_entries": [],
+      "blockers": [
+        "Provider subject/session mapping and separation from development and held-out subjects are unverified",
+        "Download source receipt, consent or permission basis, and authorized uses for the local pairs are undocumented",
+        "Native frame acquisition timestamps and Stage 5 clock compatibility are unverified",
+        "Clock policy, compatible adapter freeze, reviewer-approved roster and prediction allowlist are pending"
+      ],
+      "video": {
+        "backend": "MSMF",
+        "width": 640,
+        "height": 480,
+        "frame_count": 2020,
+        "fps": 29.590537,
+        "nominal_duration_seconds": 68.2650673085115,
+        "nominal_last_frame_seconds": 68.231272720735,
+        "metadata_basis": "MSMF container/header reported",
+        "readable": true,
+        "decoded_prefix_frames": 8,
+        "requested_prefix_frames": 8,
+        "prefix_decoder_position_seconds": [
+          0.0,
+          0.0337946,
+          0.0675892,
+          0.1013838,
+          0.1351784,
+          0.1689729,
+          0.20276750000000002,
+          0.2365621
+        ],
+        "full_decode_verified": false,
+        "acquisition_frame_timestamps": null
+      },
+      "reference": {
+        "valid": true,
+        "expected_row_order": [
+          "PPG waveform",
+          "reported HR",
+          "timestamps"
+        ],
+        "row_count": 3,
+        "row_lengths": [
+          2020,
+          2020,
+          2020
+        ],
+        "timestamp_sample_count": 2020,
+        "nonnumeric_counts": [
+          0,
+          0,
+          0
+        ],
+        "nonfinite_counts": [
+          0,
+          0,
+          0
+        ],
+        "timestamp_units": "seconds under the expected Dataset 2 format; local source unverified",
+        "timestamp_origin": null,
+        "clock_domain": null,
+        "first_seconds": 0.0,
+        "last_seconds": 68.269,
+        "duration_seconds": 68.269,
+        "strictly_increasing": true,
+        "nondecreasing": true,
+        "duplicate_count": 0,
+        "backward_step_count": 0,
+        "interval_seconds": {
+          "minimum": 0.010000000000001563,
+          "maximum": 0.8780000000000001,
+          "mean": 0.033813273897969294,
+          "median": 0.03300000000000125,
+          "population_std": 0.020287295183051064
+        }
+      },
+      "video_path": "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_01_placeholder\\vid.avi",
+      "video_bytes": 1861762504,
+      "video_sha256": "05d38c4fd732d503004e703d1281fc5823f111e0a774fe4972c23ba023bf509f",
+      "reference_path": "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_01_placeholder\\ground_truth.txt",
+      "reference_bytes": 96966,
+      "reference_sha256": "09629b2401876eff81c2f1e2e9e93aff3d14ef52ea4565e42d3b61f92a97fe58",
+      "duplicate_matches": [],
+      "structural_pass": true,
+      "count_matches": true,
+      "duration_delta_seconds": 0.03772727926499897,
+      "extraction_minutes_estimate": 54.894122156715646,
+      "extraction_bytes_estimate": 91002125,
+      "alignment": {
+        "status": "unassessed_clock_relationship",
+        "documented_mapping": null,
+        "trigger": null,
+        "calibration": null,
+        "offset_seconds": null,
+        "drift": null,
+        "latency_seconds": null,
+        "strict_reference_available": false,
+        "conditional_nominal_zero_supported": false
+      },
+      "eligible": false
+    },
+    {
+      "recording_id": "subject_02_placeholder",
+      "subject_folder": "subject_02_placeholder",
+      "folder_is_placeholder": true,
+      "provider_subject_key": null,
+      "provider_session_key": null,
+      "provider_condition": null,
+      "identity_status": "unresolved",
+      "provenance_status": "local files; actual download source undocumented",
+      "fingerprint_source": "Stage 14.1A read-only SHA-256",
+      "unexpected_entries": [],
+      "blockers": [
+        "Provider subject/session mapping and separation from development and held-out subjects are unverified",
+        "Download source receipt, consent or permission basis, and authorized uses for the local pairs are undocumented",
+        "Native frame acquisition timestamps and Stage 5 clock compatibility are unverified",
+        "Clock policy, compatible adapter freeze, reviewer-approved roster and prediction allowlist are pending"
+      ],
+      "video": {
+        "backend": "MSMF",
+        "width": 640,
+        "height": 480,
+        "frame_count": 2046,
+        "fps": 29.932847,
+        "nominal_duration_seconds": 68.35300364178524,
+        "nominal_last_frame_seconds": 68.3195955266133,
+        "metadata_basis": "MSMF container/header reported",
+        "readable": true,
+        "decoded_prefix_frames": 8,
+        "requested_prefix_frames": 8,
+        "prefix_decoder_position_seconds": [
+          0.0,
+          0.033408099999999996,
+          0.06681619999999999,
+          0.1002243,
+          0.1336325,
+          0.1670406,
+          0.2004487,
+          0.2338568
+        ],
+        "full_decode_verified": false,
+        "acquisition_frame_timestamps": null
+      },
+      "reference": {
+        "valid": true,
+        "expected_row_order": [
+          "PPG waveform",
+          "reported HR",
+          "timestamps"
+        ],
+        "row_count": 3,
+        "row_lengths": [
+          2046,
+          2046,
+          2046
+        ],
+        "timestamp_sample_count": 2046,
+        "nonnumeric_counts": [
+          0,
+          0,
+          0
+        ],
+        "nonfinite_counts": [
+          0,
+          0,
+          0
+        ],
+        "timestamp_units": "seconds under the expected Dataset 2 format; local source unverified",
+        "timestamp_origin": null,
+        "clock_domain": null,
+        "first_seconds": 0.0,
+        "last_seconds": 68.232,
+        "duration_seconds": 68.232,
+        "strictly_increasing": true,
+        "nondecreasing": true,
+        "duplicate_count": 0,
+        "backward_step_count": 0,
+        "interval_seconds": {
+          "minimum": 0.01099999999999568,
+          "maximum": 0.09400000000000475,
+          "mean": 0.03336528117359413,
+          "median": 0.03300000000000125,
+          "population_std": 0.00595427298082922
+        }
+      },
+      "video_path": "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_02_placeholder\\vid.avi",
+      "video_bytes": 1885724936,
+      "video_sha256": "4a16d40549305bf497e6401e1dd8e783e4570a41183590d35d1ab1108a690405",
+      "reference_path": "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_02_placeholder\\ground_truth.txt",
+      "reference_bytes": 98214,
+      "reference_sha256": "647e6243c19f0114a5745833b165b021a6cc66fdea2dd336afded79c0a1a1d67",
+      "duplicate_matches": [],
+      "structural_pass": true,
+      "count_matches": true,
+      "duration_delta_seconds": -0.08759552661329906,
+      "extraction_minutes_estimate": 55.60068016467337,
+      "extraction_bytes_estimate": 92173440,
+      "alignment": {
+        "status": "unassessed_clock_relationship",
+        "documented_mapping": null,
+        "trigger": null,
+        "calibration": null,
+        "offset_seconds": null,
+        "drift": null,
+        "latency_seconds": null,
+        "strict_reference_available": false,
+        "conditional_nominal_zero_supported": false
+      },
+      "eligible": false
+    },
+    {
+      "recording_id": "subject_03_placeholder",
+      "subject_folder": "subject_03_placeholder",
+      "folder_is_placeholder": true,
+      "provider_subject_key": null,
+      "provider_session_key": null,
+      "provider_condition": null,
+      "identity_status": "unresolved",
+      "provenance_status": "local files; actual download source undocumented",
+      "fingerprint_source": "Stage 14.1A read-only SHA-256",
+      "unexpected_entries": [],
+      "blockers": [
+        "Provider subject/session mapping and separation from development and held-out subjects are unverified",
+        "Download source receipt, consent or permission basis, and authorized uses for the local pairs are undocumented",
+        "Native frame acquisition timestamps and Stage 5 clock compatibility are unverified",
+        "Clock policy, compatible adapter freeze, reviewer-approved roster and prediction allowlist are pending",
+        "Video prefix or reference structural validation did not pass", "subject_03_placeholder has 1 duplicate reference timestamp(s)"
+      ],
+      "video": {
+        "backend": "MSMF",
+        "width": 640,
+        "height": 480,
+        "frame_count": 2034,
+        "fps": 29.747793,
+        "nominal_duration_seconds": 68.37482027658321,
+        "nominal_last_frame_seconds": 68.34120433741084,
+        "metadata_basis": "MSMF container/header reported",
+        "readable": true,
+        "decoded_prefix_frames": 8,
+        "requested_prefix_frames": 8,
+        "prefix_decoder_position_seconds": [
+          0.0,
+          0.033615900000000004,
+          0.0672319,
+          0.1008478,
+          0.1344638,
+          0.1680797,
+          0.2016956,
+          0.2353116
+        ],
+        "full_decode_verified": false,
+        "acquisition_frame_timestamps": null
+      },
+      "reference": {
+        "valid": false,
+        "expected_row_order": [
+          "PPG waveform",
+          "reported HR",
+          "timestamps"
+        ],
+        "row_count": 3,
+        "row_lengths": [
+          2034,
+          2034,
+          2034
+        ],
+        "timestamp_sample_count": 2034,
+        "nonnumeric_counts": [
+          0,
+          0,
+          0
+        ],
+        "nonfinite_counts": [
+          0,
+          0,
+          0
+        ],
+        "timestamp_units": "seconds under the expected Dataset 2 format; local source unverified",
+        "timestamp_origin": null,
+        "clock_domain": null,
+        "first_seconds": 0.0,
+        "last_seconds": 68.366,
+        "duration_seconds": 68.366,
+        "strictly_increasing": false,
+        "nondecreasing": true,
+        "duplicate_count": 1,
+        "backward_step_count": 0,
+        "interval_seconds": {
+          "minimum": 0.0,
+          "maximum": 0.4239999999999995,
+          "mean": 0.033628135759960646,
+          "median": 0.03300000000000125,
+          "population_std": 0.011484219387950585
+        }
+      },
+      "video_path": "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_03_placeholder\\vid.avi",
+      "video_bytes": 1874665352,
+      "video_sha256": "d7ae0de691acbcc846fdf50d1953fa387e890e54523181c4953c166d7e66c0bd",
+      "reference_path": "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_03_placeholder\\ground_truth.txt",
+      "reference_bytes": 97638,
+      "reference_sha256": "431941c186a679c836a8f665f87886835f6fdc8d2273d82f93ca48054a718b3b",
+      "duplicate_matches": [],
+      "structural_pass": false,
+      "count_matches": true,
+      "duration_delta_seconds": 0.02479566258915611,
+      "extraction_minutes_estimate": 55.274576468692885,
+      "extraction_bytes_estimate": 91632833,
+      "alignment": {
+        "status": "unassessed_clock_relationship",
+        "documented_mapping": null,
+        "trigger": null,
+        "calibration": null,
+        "offset_seconds": null,
+        "drift": null,
+        "latency_seconds": null,
+        "strict_reference_available": false,
+        "conditional_nominal_zero_supported": false
+      },
+      "eligible": false
+    },
+    {
+      "recording_id": "subject_04_placeholder",
+      "subject_folder": "subject_04_placeholder",
+      "folder_is_placeholder": true,
+      "provider_subject_key": null,
+      "provider_session_key": null,
+      "provider_condition": null,
+      "identity_status": "unresolved",
+      "provenance_status": "local files; actual download source undocumented",
+      "fingerprint_source": "Stage 14.1A read-only SHA-256",
+      "unexpected_entries": [],
+      "blockers": [
+        "Provider subject/session mapping and separation from development and held-out subjects are unverified",
+        "Download source receipt, consent or permission basis, and authorized uses for the local pairs are undocumented",
+        "Native frame acquisition timestamps and Stage 5 clock compatibility are unverified",
+        "Clock policy, compatible adapter freeze, reviewer-approved roster and prediction allowlist are pending"
+      ],
+      "video": {
+        "backend": "MSMF",
+        "width": 640,
+        "height": 480,
+        "frame_count": 2016,
+        "fps": 29.505479,
+        "nominal_duration_seconds": 68.32629288953417,
+        "nominal_last_frame_seconds": 68.2924008791723,
+        "metadata_basis": "MSMF container/header reported",
+        "readable": true,
+        "decoded_prefix_frames": 8,
+        "requested_prefix_frames": 8,
+        "prefix_decoder_position_seconds": [
+          0.0,
+          0.033892000000000005,
+          0.06778400000000001,
+          0.101676,
+          0.13556800000000002,
+          0.1694601,
+          0.2033521,
+          0.2372441
+        ],
+        "full_decode_verified": false,
+        "acquisition_frame_timestamps": null
+      },
+      "reference": {
+        "valid": true,
+        "expected_row_order": [
+          "PPG waveform",
+          "reported HR",
+          "timestamps"
+        ],
+        "row_count": 3,
+        "row_lengths": [
+          2016,
+          2016,
+          2016
+        ],
+        "timestamp_sample_count": 2016,
+        "nonnumeric_counts": [
+          0,
+          0,
+          0
+        ],
+        "nonfinite_counts": [
+          0,
+          0,
+          0
+        ],
+        "timestamp_units": "seconds under the expected Dataset 2 format; local source unverified",
+        "timestamp_origin": null,
+        "clock_domain": null,
+        "first_seconds": 0.0,
+        "last_seconds": 68.329,
+        "duration_seconds": 68.329,
+        "strictly_increasing": true,
+        "nondecreasing": true,
+        "duplicate_count": 0,
+        "backward_step_count": 0,
+        "interval_seconds": {
+          "minimum": 0.010000000000005116,
+          "maximum": 0.3399999999999963,
+          "mean": 0.033910173697270465,
+          "median": 0.03300000000000125,
+          "population_std": 0.010370571587751438
+        }
+      },
+      "video_path": "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_04_placeholder\\vid.avi",
+      "video_bytes": 1858075976,
+      "video_sha256": "e0bb72963d930bea18f320b8d1dc47c23afcc1ef0b2ed0183f09e2516250c221",
+      "reference_path": "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_04_placeholder\\ground_truth.txt",
+      "reference_bytes": 96774,
+      "reference_sha256": "d00020d2c0ef73435c7849d4f99b1a4d02ecc4d22f7f8512bce9a2f24305219d",
+      "duplicate_matches": [],
+      "structural_pass": true,
+      "count_matches": true,
+      "duration_delta_seconds": 0.036599120827688125,
+      "extraction_minutes_estimate": 54.78542092472215,
+      "extraction_bytes_estimate": 90821923,
+      "alignment": {
+        "status": "unassessed_clock_relationship",
+        "documented_mapping": null,
+        "trigger": null,
+        "calibration": null,
+        "offset_seconds": null,
+        "drift": null,
+        "latency_seconds": null,
+        "strict_reference_available": false,
+        "conditional_nominal_zero_supported": false
+      },
+      "eligible": false
+    }
+  ],
+  "archived_fingerprints": [
+    {
+      "recording_id": "recording_02",
+      "video_sha256": "b04a84496f1110300161bbf548febb91f067115f7a9e5b1b635713ce93abaf9d",
+      "reference_sha256": "91ea09fbd6c87857190af7eb2ebb8e853469eb79f95de98b3b158c4ee891d2aa",
+      "fingerprint_source": "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage12\\12b_20261203\\dataset_inventory.csv"
+    },
+    {
+      "recording_id": "recording_03",
+      "video_sha256": "6a8e4cb62f21f60b0495f1b720523987294fa3eebc8389140617eda13b4d9a01",
+      "reference_sha256": "f213d66633478cb0c92866db83602e03802be11e8d4f371b757d928f6b92295b",
+      "fingerprint_source": "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage12\\12b_20261203\\dataset_inventory.csv"
+    },
+    {
+      "recording_id": "recording_04",
+      "video_sha256": "87088ea097dbf78773090bf38afea731b8a00d4a3177e6fd2a697d0c3152fb3d",
+      "reference_sha256": "0d67ec9d519ef158a75d5e68461ce5ea1777189b6093acc4b2811d82a487ae4a",
+      "fingerprint_source": "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage12\\12b_20261203\\dataset_inventory.csv"
+    },
+    {
+      "recording_id": "original_recording",
+      "fingerprint_source": "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage1\\metadata_summary.json",
+      "video_sha256": "cbe1743bed513aa31c5177f73101dbee223beafa08255e406a44634d95a08a14",
+      "reference_sha256": "6ec2611db62dbfc3d8f5941e82a60c16cc4e88b46fb517ca27870bc64c917d70"
+    }
+  ],
+  "workload_baseline": {
+    "source": "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage12\\12b_20261203\\stage12b_pilot_summary.json",
+    "pixel_frames": 629760000,
+    "frames": 2050,
+    "width": 640,
+    "height": 480,
+    "seconds": 3342.562883800012,
+    "bytes": 92353642,
+    "scaling": "Extraction runtime and artifact bytes scale linearly with frame count \u00d7 native pixel area; Stage 12B hardware and settings assumed."
+  }
+}

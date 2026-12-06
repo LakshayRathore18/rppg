@@ -1,0 +1,90 @@
+{
+  "results": {
+    "frames": 12,
+    "wall_seconds": 26.82998920000682,
+    "phases": {
+      "decode_transform_hash_seconds": 1.1794373000011547,
+      "tracking_rgb_seconds": 20.413909000024432,
+      "detector_seconds": 3.185555200019735
+    },
+    "detector": {
+      "interpreter": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe",
+      "python": "3.13.13",
+      "opencv": "5.1.0",
+      "numpy": "2.5.5",
+      "cv2_module": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+      "xml": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml",
+      "xml_sha256": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+      "classifier": "cv2.CascadeClassifier",
+      "threads": 1
+    },
+    "label_connectivity_verified": true,
+    "detection_status": {
+      "valid": 12
+    },
+    "tracking_regions": 1789,
+    "inherited": 1544,
+    "births": 99,
+    "retirements": 95
+  },
+  "plans": {
+    "primary": {
+      "windows": [],
+      "excluded": [
+        {
+          "index": 0,
+          "start_seconds": 0.0,
+          "end_seconds": 20.0,
+          "reason": "incomplete_timeline"
+        }
+      ],
+      "clocks": {
+        "decoder": {
+          "first_seconds": 0.0,
+          "last_seconds": 0.3728121,
+          "measured_fps": 29.505480106466504,
+          "max_period_error_fraction": 2.6448158993996884e-06,
+          "max_absolute_drift_seconds": 4.81906394511622e-08
+        },
+        "nominal": {
+          "first_seconds": 0.0,
+          "last_seconds": 0.3728121139805932,
+          "measured_fps": 29.505479,
+          "max_period_error_fraction": 6.661338147750939e-16,
+          "max_absolute_drift_seconds": 0.0
+        }
+      }
+    },
+    "secondary": {
+      "windows": [],
+      "excluded": [],
+      "clocks": {
+        "decoder": {
+          "first_seconds": 0.0,
+          "last_seconds": 0.3728121,
+          "measured_fps": 29.505480106466504,
+          "max_period_error_fraction": 2.6448158993996884e-06,
+          "max_absolute_drift_seconds": 4.81906394511622e-08
+        },
+        "nominal": {
+          "first_seconds": 0.0,
+          "last_seconds": 0.3728121139805932,
+          "measured_fps": 29.505479,
+          "max_period_error_fraction": 6.661338147750939e-16,
+          "max_absolute_drift_seconds": 0.0
+        }
+      }
+    }
+  },
+  "observations": 1789,
+  "files": {
+    "prefix/clean_0000.png": "583724ec1c1a7a0ddb7f3d2583b31dddb299fe6a7a7460382fdf5a848346ebe1",
+    "prefix/frame_provenance.csv": "c02bab2a7041513c9edbeb86c30d3ebf812fab4a22fb2136e76317c46ee9fba8",
+    "prefix/label_maps/chunk_000000_000011.npz": "519c8f128cbe8c7daffcbddc6c9b516dc45d6991c2b1b1492b15d9a5c69fdbd8",
+    "prefix/label_maps/manifest.json": "d7806081f9ebd7bde95fcbf114ff1f9b2670af94ab629d7bd500528d0ee7f731",
+    "prefix/pixels_0000.png": "e0cfc1f35153c748d0340fec6b1e8f8e7a36f1a47ead1efcc772c7d7fdb3095d",
+    "prefix/rgb.csv.gz": "8a670ea21f21d140201e9ec0a9fdf17a0e8bf53afe99b987e1dd2ce193ddbb72",
+    "prefix/roi_rgb.json": "0d4b8518b8da026b49f7e114474b6ecc90ea49d087ad97821b1c4c5dbe849144",
+    "prefix/tracking_diagnostics.csv": "cb875588a104eab73ac8e8e733c6118bde6ddab4b867e215b8d065a28ff9c961"
+  }
+}

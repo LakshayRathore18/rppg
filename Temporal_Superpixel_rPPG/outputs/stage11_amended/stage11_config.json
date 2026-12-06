@@ -1,0 +1,283 @@
+{
+  "protocol": "Stage 11 Markdown and user-approved detector compatibility amendment",
+  "retrospective": true,
+  "detector": {
+    "interpreter": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe",
+    "python": "3.13.13",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "cv2_module": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+    "xml": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml",
+    "xml_sha256": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+    "classifier": "cv2.CascadeClassifier",
+    "threads": 1,
+    "scaleFactor": 1.1,
+    "minNeighbors": 5,
+    "minSize": [
+      60,
+      60
+    ]
+  },
+  "detector_amendment": "CUDA OpenCV 5.1.0 disables xobjdetect, objdetect and cudaobjdetect. Haar worker uses existing .venv. MSMF and analysis use unchanged .venv-cuda.",
+  "decoder": {
+    "backend": "MSMF",
+    "dtype": "uint8",
+    "order": "BGR",
+    "transfer": "raw with per-frame SHA-256",
+    "width": 640,
+    "height": 480,
+    "count": 1368,
+    "fps": 29.609362
+  },
+  "roi": {
+    "relative_percent_xy": [
+      [
+        20,
+        80
+      ],
+      [
+        15,
+        85
+      ]
+    ],
+    "lower": "floor",
+    "upper": "ceil",
+    "clip": true,
+    "policy": "accept one face only",
+    "mean": "float64 RGB from native decoded pixels"
+  },
+  "missing": "No tracking, fill, interpolation, bridging or shortened windows",
+  "preview_frame_indices": [
+    0,
+    296,
+    592,
+    683,
+    888,
+    1367
+  ],
+  "stage5": {
+    "fps": 29.609362,
+    "seconds": 1.6,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "order": 3,
+    "intensity_floor": 1e-08,
+    "projection_floor": 1e-10,
+    "window_samples": 48,
+    "window_elapsed_seconds": 1.5873357892682727,
+    "pos_stride": 1,
+    "chrom_stride": 24,
+    "chrom_padlen": 21,
+    "std_ddof": 0
+  },
+  "stage8_normalization": "Float64 least-squares linear detrend, then divide by residual population standard deviation",
+  "normalization_floor": 1e-10,
+  "stage9": {
+    "version": "stage9-dominant-native-bin-v1",
+    "spectral_config": {
+      "fps": 29.609362,
+      "window_seconds": 20.0,
+      "stride_seconds": 10.0,
+      "low_hz": 0.7,
+      "high_hz": 3.5,
+      "peak_radius_hz": 0.1,
+      "peer_radius_hz": 0.1,
+      "harmonic_power_fraction": 0.2,
+      "lag_fraction": 0.1,
+      "std_floor": 1e-12,
+      "band_power_floor": 1e-24,
+      "band_fraction_floor": 1e-08,
+      "ratio_fraction_floor": 1e-12
+    },
+    "estimator": "linear detrend; periodic Hann; one-sided periodogram PSD density; NFFT=N",
+    "peak_policy": "unique in-band maximum, interior local peak; reject edge, ties and low power",
+    "dominant_power_tie_rtol": 1e-12,
+    "dominant_power_tie_atol": 0,
+    "harmonic_policy": "Stage 6 ambiguity rule; report the observed peak and flag confidence",
+    "snr_proxy": "Stage 6 local_ratio_db from neighborhood versus remaining band power",
+    "bpm": "60 times the original peak bin in Hz; no interpolation",
+    "inputs": "Only frozen Stage 8 primary window values; timeline checked for integrity",
+    "comparison": "POS and CHROM independently; paired populations for planned common windows",
+    "windows": [
+      {
+        "index": 0,
+        "start": 0.0,
+        "end": 20.0,
+        "first_frame": 0,
+        "stop_frame": 593
+      },
+      {
+        "index": 1,
+        "start": 10.0,
+        "end": 30.0,
+        "first_frame": 297,
+        "stop_frame": 889
+      },
+      {
+        "index": 2,
+        "start": 20.0,
+        "end": 40.0,
+        "first_frame": 593,
+        "stop_frame": 1185
+      }
+    ],
+    "common_window_indices": [
+      1,
+      2
+    ]
+  },
+  "windows": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 20.0,
+      "first_frame": 0,
+      "stop_frame": 593
+    },
+    {
+      "index": 1,
+      "start": 10.0,
+      "end": 30.0,
+      "first_frame": 297,
+      "stop_frame": 889
+    },
+    {
+      "index": 2,
+      "start": 20.0,
+      "end": 40.0,
+      "first_frame": 593,
+      "stop_frame": 1185
+    }
+  ],
+  "dropped_windows": [
+    {
+      "index": 3,
+      "start_seconds": 30.0,
+      "end_seconds": 50.0,
+      "reason": "incomplete_timeline"
+    },
+    {
+      "index": 4,
+      "start_seconds": 40.0,
+      "end_seconds": 60.0,
+      "reason": "incomplete_timeline"
+    }
+  ],
+  "clock_checks": {
+    "decoder": {
+      "first_seconds": 0.0,
+      "last_seconds": 46.1678303,
+      "measured_fps": 29.60936199767655,
+      "max_period_error_fraction": 2.904698575889597e-06,
+      "max_absolute_drift_seconds": 4.996415725599945e-08
+    },
+    "nominal": {
+      "first_seconds": 0.0,
+      "last_seconds": 46.167830296377204,
+      "measured_fps": 29.609362,
+      "max_period_error_fraction": 1.1590728377086634e-13,
+      "max_absolute_drift_seconds": 0.0
+    }
+  },
+  "common_window_indices": [
+    1,
+    2
+  ],
+  "planned_comparisons": {
+    "roi_vs_superpixel_pos": [
+      "face_roi_pos",
+      "superpixel_pos"
+    ],
+    "roi_vs_superpixel_chrom": [
+      "face_roi_chrom",
+      "superpixel_chrom"
+    ],
+    "roi_pos_vs_chrom": [
+      "face_roi_pos",
+      "face_roi_chrom"
+    ],
+    "superpixel_pos_vs_chrom": [
+      "superpixel_pos",
+      "superpixel_chrom"
+    ],
+    "all_four": [
+      "face_roi_pos",
+      "face_roi_chrom",
+      "superpixel_pos",
+      "superpixel_chrom"
+    ]
+  },
+  "expected_trailing_frames": 183,
+  "reference_guard": "Python audit hook blocks original reference and all Stage 10 paths",
+  "environment": {
+    "interpreter": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe",
+    "python": "3.13.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "input_sha256": {
+    "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+    "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe": "f41eab92fc06cb8c57e0a4563f747daeacf10f2393e53c2a8da1fb4552a7eb05",
+    "C:\\CODING\\rppg_btp\\stages\\stage_11_baseline_comparison_prompt.md": "fa78dac435ff58a21e194f71052aa9c1583f8d24edf02d2ab6bd6adb62fa7649",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage1\\frame_01.png": "50415273b1abe0b0a37f04ab7b56e81d15dc9cbd32b96f96cb5aa6b9913234a2",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage1\\frame_02.png": "31e70404b9dbbb4085c4661d3ab07f09e3614ac2cba040aa025242dd0e77f7ff",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage1\\frame_03.png": "13bc2afc1a8a42556f9a76079ff653e78049a3dc4f05d648f4ad6dc97b93ec74",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage1\\frame_04.png": "fcb34fd9b5787d6e0d6533fd0e834272306ef4197e5f7691070a0914cef3a028",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage1\\frame_05.png": "7e91802e6f3719bfdaa597dc9ada5ec3e4c05ccb5d1f007f106fb32bafc516c3",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage1\\metadata_summary.json": "842db9771e8f8c845423793759b52a31e0d70c09864a837d481c6637fcc77317",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\label_maps\\chunk_000000_000049.npz": "a9028ab87b609dd1d1c031d115e2a805d6a0b4fbf8a5d6792ae506e70a96dea0",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\label_maps\\chunk_000250_000299.npz": "df2193a511165f2a0277230cfb9819d2563b210c025ecabb62690265cb088efe",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\label_maps\\chunk_000650_000699.npz": "ddd0e5338a9d8841610207640d8b5cb6df56dac6fd8b503f069f28a63d2b5720",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\label_maps\\chunk_000850_000899.npz": "2cbc363351ae70864a499850937f4bcac138752f4ddef6ca4097b3bccaa4441f",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\label_maps\\chunk_001350_001367.npz": "aec5ad2b44f42fa352c7dc6306d7e24c83b1517fe265364dfbcbb5412f73d6f5",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\label_maps\\manifest.json": "2ccb705c34ae4bb7946b32e55d3bffdde343b1114df95bd2397eaa47d89de78f",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\region_tracking_metadata.csv": "c9b22a071987130de3f91baa9557c1080211ea01dc9475f381f0454e36a550d4",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\stage3_summary.json": "5a7705bf75de70542ea1b19dd13d9b81c4b03e22afd3dd352066e7a2802cb319",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\track_lifetimes.csv": "cf9fb03b7b98a340763dec2d7e89d4f711266e23347b87f56e3296d703b41163",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3_2\\validation_20261203\\motion_baseline\\region_tracking_metadata.csv": "358732752cbf194ca149b623cf0066e4fcda64cd980b38eb6c9fce6047d3bc5b",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3_2\\validation_20261203\\motion_repair\\region_tracking_metadata.csv": "d32d3733e3e6c81c0aeaae3ff0eef27ecd5e20f51fbaab064d05627da1fb6a04",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3_2\\validation_20261203\\prefix_baseline\\region_tracking_metadata.csv": "7cede4d0d54bd7bd00976399d8d17b1beeb010791f12bebd6b7a8d70b416c046",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3_2\\validation_20261203\\prefix_repair\\region_tracking_metadata.csv": "b4440a692693c7bde7d585352d8f02bf28758555e4bcc6f48ead0fb1014720ce",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3_2\\validation_20261203\\stage3_2_summary.json": "43e35b8d63d9464d45d152fa6c97245e11592b3e4a221820eafd02692b684b10",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\rgb_observations.csv.gz": "3765ae4e9db5b98f6a8dbbdc813f8e89004e9350fea091592d341a58ef3c8aa0",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\stage4_summary.json": "b3ee4f1badf5a666c14abf96cc4189a610e0c719d644d519d29d76e895ea0a19",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage5\\candidate_signals.csv.gz": "049b15283d070445a6902190754a3acba062d77ac0673a1b95cb95310b57e7aa",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage5\\stage5_summary.json": "ac1627db5dc4ba5e63513c3687a75224b1414ba14288916972097ad4c8856380",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage6\\stage6_summary.json": "36cd0abc4294d97e0d83627216f6dc0dc01e42cc137c30a30af046cdbf175ccc",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage6\\window_eligibility.csv": "ad2fead29d87ccf4333648611f419858bc26b720f119e88af34a587541e39829",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage6\\window_summary.csv": "7a907b10f54e0cc3942ff9d4f7a5fc8f92191d200399ae4ab841a90089fbaf28",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage7\\frequency_groups.csv": "3bbedd8a4945c9673d3c4ae46fb8269361d2ac04510de95d83a0b23101908299",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage7\\selected_regions.csv": "b65512a1777722b2fc6fa0a5c8a7d9a700768dd4c2daaa33defb8812fafc7b9c",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage7\\stage7_config.json": "47df4451cac67b77ccc7a5e12c06a38aa39afd3e3b47cf89140966f1e434b643",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage7\\stage7_summary.json": "ff161871e39ab04a9ccf1afe4f82e2554ccb3e325bb6be33ce3d44a2751767f1",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage7\\window_selection_summary.csv": "c4aa1c6a7e06a3ad89972c4123d11c5c4c6244820255f95cd5f2fed8af33fd49",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage8\\fused_timeline.csv": "e8700704ba416bab6270472bed15ad36768ac8012e2995524cb058ac9226eb13",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage8\\fused_window_signals.csv.gz": "a2cf1cf9e7a661ba963a7ea463b14064cf7852e06f91bf1e30497447a77ea30e",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage8\\fusion_window_summary.csv": "0ec99e19d8081a764a383199f0576432902b6f7ce47b4c75f42e1df865b73e4d",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage8\\stage8_config.json": "58862c9b9d1445ab873513a895464ba7e6255b5c2a51a99b01372dda1b87ce60",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage8\\stage8_summary.json": "d885a663e59571551eed827ffb0814a054c3ea7de94ebdb283f081224b74ffe5",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage8\\window_spectral_metrics.csv": "e12140330a84cb736580ff4abee34367b970ad905bd8af34ed563a1172e559a5",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage9\\heart_rate_paired_comparison.csv": "fdbc037f0dc8a5ab141546f8f2700bc3c76955aefd23fc79b5504c9fbfeb9376",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage9\\heart_rate_summary.json": "4417f0445e8a73b407b9781fb3e7ba1fad9d96b19d30d34c7964efa5f16cc819",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage9\\heart_rate_windows.csv": "9448c915b6ee53f17aed078dda1089f2b47ae3df097c963408fec6512ac85c1a",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage9\\stage9_config.json": "d7063d2cd0660e00a237410f30e71845b7707814f511ab56aeb5747c76a47bc7",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\README.md": "98a1ae027dcc65ec4ee220df20409cc112b8aaedc2282e654e0abda52b331030",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\src\\candidate_signals.py": "27abad09befe01477df64e31253c61d61a4c0f78557b2479e2a11ceff5c04d95",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\src\\evaluation.py": "eefac793f640bfc7ac843643af43826ecc61ae1322c6f063567c9b58d38a39d2",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\src\\face_roi_baseline.py": "1dfa2c88c51eb3b38efea690a876b9303ce1240c9cea5565c42177c23c62df6e",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\src\\heart_rate.py": "60ed356060d61be42f58e1f845d28009dc24cdf0a887f027bc9b64b31747b929",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\src\\pulsatility.py": "8498052c62f9a76f21d8760d1e96a5c9ddd776e23128828162ef760664f7dd1d",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\src\\signal_fusion.py": "b7c94e23689923563d5c6eaeb5b3ca34b0dd96f8cb95869c26c0a20c6782b2b0",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\src\\stage11_comparison.py": "be608233225e370a8f02ee991c00e0458f83a10827a5af83abd95502e749b586",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\src\\video_loader.py": "c98517520bbb3a8c6524d3d70cc1bffa02b8f8a6d62d8cb7956ff1c3b8381c38",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\stage11.py": "cb7963be9e2871a303b429855ed1acfcd52de3c98df99281365b6fc212a818d7",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\tests\\test_face_roi_baseline.py": "37eb31b481ce248bab2569089cb0e107653eff22544c242dd2308aeb757d51c8",
+    "C:\\CODING\\rppg_btp\\vid.avi": "cbe1743bed513aa31c5177f73101dbee223beafa08255e406a44634d95a08a14",
+    "C:\\Users\\Lakshay\\AppData\\Local\\Temp\\rppg_stage11_amended_regressions.txt": "b35a698827ea559a345a8df94fd734ece8171ff44db50a152bab41f1a1be1938",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage11_amended_smoke\\smoke_summary.json": "b4e442a1368f08c13f35bf21807ada1a3e81ec9f3427ddb8cdc38622b5f02ff5"
+  }
+}

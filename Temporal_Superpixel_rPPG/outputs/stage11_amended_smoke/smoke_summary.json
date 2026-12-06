@@ -1,0 +1,78 @@
+{
+  "stage1_lossless_frame_checks": [
+    0
+  ],
+  "stage4_original_region_mean_checks": [
+    [
+      0,
+      0,
+      753
+    ],
+    [
+      0,
+      74,
+      2574
+    ],
+    [
+      0,
+      148,
+      1360
+    ]
+  ],
+  "detector": {
+    "interpreter": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe",
+    "python": "3.13.13",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "cv2_module": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+    "xml": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml",
+    "xml_sha256": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+    "classifier": "cv2.CascadeClassifier",
+    "threads": 1
+  },
+  "worker_command": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe -B C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\src\\face_roi_baseline.py C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml 480 640",
+  "actual_decoded_frames": 24,
+  "expected_source_frames": 1368,
+  "verified_read_termination": false,
+  "dimensions": [
+    640,
+    480
+  ],
+  "decoder_backend": "MSMF",
+  "fps": 29.609362,
+  "decoder_span_s": 0.7767813,
+  "nominal_span_s": 0.7767813436844738,
+  "statuses": {
+    "valid": 24
+  },
+  "detection_counts": {
+    "1": 24
+  },
+  "valid_roi_frames": 24,
+  "detector_frame_denominator": 24,
+  "first_failure": null,
+  "roi_area_pixels": {
+    "min": 10752,
+    "median": 10856.5,
+    "max": 11172
+  },
+  "invalid_frame_runs_half_open": [],
+  "runtime_seconds": {
+    "msmf_decode": 1.2424783000315074,
+    "raw_pipe_and_detection": 3.6346239999693353,
+    "measurement_and_checks": 0.251920099981362
+  },
+  "exact_worker_payload_verified": 24,
+  "command": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe -B stage11.py smoke --output outputs/stage11_amended_smoke",
+  "environment": {
+    "interpreter": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe",
+    "python": "3.13.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "wall_seconds": 10.788253799983067
+}

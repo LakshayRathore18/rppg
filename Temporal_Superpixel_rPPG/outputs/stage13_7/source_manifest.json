@@ -1,0 +1,41 @@
+{
+  "review_date": "2026-12-05",
+  "upstream_ibis": {
+    "repository": "https://github.com/xapha/IBIS_Temporal",
+    "ref": "refs/heads/master",
+    "commit": "bc661af4a0b5edd8a6d60599f3e7cdcbd05ad5d6",
+    "ref_verification": "git ls-remote",
+    "tree_api": "https://api.github.com/repos/xapha/IBIS_Temporal/git/trees/bc661af4a0b5edd8a6d60599f3e7cdcbd05ad5d6?recursive=1",
+    "tree_file_count": 12,
+    "tree_has_license_file": false,
+    "license_api": "https://api.github.com/repos/xapha/IBIS_Temporal/license",
+    "license_api_status": 404,
+    "permission_status": "not_established",
+    "source_review": "Pinned public files inspected in memory. No checkout, local source artifact, or build.",
+    "reviewed_git_blobs": {
+      "README.md": "63d3d07004555c9e1da9a557a1ce2a35f766c54e",
+      "CMakeLists.txt": "17035ca8a5999402917d5a1dc7215b3a1f132b71",
+      "ibis.cpp": "7134a31259a6f65a45c7b41619063fae69842dc6",
+      "ibis.h": "83cf150aa980d90861caea00de9bb02556bf2a77",
+      "main.cpp": "453b34ee9003cc6bff1aa1fac664e85b6f1f3eed",
+      "signal_processing.cpp": "eef35ecddc40e2b3994a59fa108f1a783bf06fa7",
+      "utils.cpp": "750c31f936889d9291c3c30cbd5210fddde450f3"
+    }
+  },
+  "primary_sources": {
+    "cvprw_2018": "https://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w27/Bobbia_Real-Time_Temporal_Superpixels_CVPR_2018_paper.pdf#page=1",
+    "icpr_2016_author_site": "https://sites.google.com/view/ybenezeth/icpr2016",
+    "pure_official": "https://www.tu-ilmenau.de/neurob/data-sets-code/pulse-rate-detection-dataset-pure",
+    "ubfc_official": "https://sites.google.com/view/ybenezeth/ubfcrppg"
+  },
+  "historical": {
+    "prediction_freeze": "../stage13_6_verified/prediction_freeze.json",
+    "report": "../stage13_6_verified/stage13_6_verification_report.md",
+    "config": "../stage13_6_verified/frozen_config.json",
+    "conditional_csv": "../stage13_6_verified/reference_informed/conditional_rates.csv",
+    "matched_csv": "../stage13_6_verified/reference_informed/matched_rates.csv",
+    "source_files": ["../../stage13_6.py", "../../src/stage13_6_prediction.py", "../../src/tracklet_spectra.py"],
+    "verified_sha256": "historical_hash_verification.json"
+  },
+  "new_data": {"status": "awaiting_new_development_data", "acquired": false, "external_messages_sent": false}
+}

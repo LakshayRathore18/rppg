@@ -1,0 +1,852 @@
+{
+  "stage": 4,
+  "status": "smoke_prefix",
+  "interpreter": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe",
+  "software": {
+    "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5"
+  },
+  "command": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\stage4.py --max-frames 30 --output outputs/stage4/smoke30",
+  "input_video": "C:\\CODING\\rppg_btp\\vid.avi",
+  "source_stage3": "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3",
+  "output_directory": "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30",
+  "frames": 30,
+  "observations": 4472,
+  "distinct_ids": 361,
+  "observation_status_counts": {
+    "initial": 149,
+    "inherited": 4111,
+    "birth": 212
+  },
+  "unavailable_confidence_observations": 361,
+  "decoder_backend": "MSMF",
+  "shape": [
+    480,
+    640
+  ],
+  "fps_metadata": 29.609362,
+  "first_decoder_seconds": 0.0,
+  "last_decoder_seconds": 0.97942,
+  "parameters": {
+    "spatial_mean": "all original decoded pixels per region; BGR channels [2,1,0] -> RGB; float64 sums",
+    "max_frames": 30,
+    "tracking_rerun": false,
+    "transformations": [],
+    "chunk_hash_verification": true,
+    "map_pixel_hash_verification": true
+  },
+  "pixel_validity_masks": {
+    "available": false,
+    "reason": "Selected Stage 3 chunks contain maps, frame indices and timestamps only; no persisted per-pixel flow/visibility masks. Region-level valid_flow_coverage is preserved as metadata and is not a mask. Full-region means are retained."
+  },
+  "schema": {
+    "format": "temporal-superpixel-rgb-v1",
+    "storage": "UTF-8 CSV.gz; header order fixed; round-trip float64 decimals; blank nullable values -> None",
+    "columns": {
+      "frame_index": {
+        "type": "int64",
+        "unit": "dimensionless",
+        "nullable": false
+      },
+      "decoder_timestamp_seconds": {
+        "type": "float64",
+        "unit": "s",
+        "nullable": false
+      },
+      "nominal_timestamp_seconds": {
+        "type": "float64",
+        "unit": "s",
+        "nullable": false
+      },
+      "local_id": {
+        "type": "int64",
+        "unit": "dimensionless",
+        "nullable": false
+      },
+      "persistent_id": {
+        "type": "int64",
+        "unit": "dimensionless",
+        "nullable": false
+      },
+      "birth_frame": {
+        "type": "int64",
+        "unit": "dimensionless",
+        "nullable": false
+      },
+      "birth_timestamp_seconds": {
+        "type": "float64",
+        "unit": "s",
+        "nullable": false
+      },
+      "consecutive_age_frames": {
+        "type": "int64",
+        "unit": "frames",
+        "nullable": false
+      },
+      "area_pixels": {
+        "type": "int64",
+        "unit": "pixels^2",
+        "nullable": false
+      },
+      "centroid_x_pixels": {
+        "type": "float64",
+        "unit": "pixels",
+        "nullable": false
+      },
+      "centroid_y_pixels": {
+        "type": "float64",
+        "unit": "pixels",
+        "nullable": false
+      },
+      "bbox_x_min_pixels": {
+        "type": "int64",
+        "unit": "pixels",
+        "nullable": false
+      },
+      "bbox_y_min_pixels": {
+        "type": "int64",
+        "unit": "pixels",
+        "nullable": false
+      },
+      "bbox_x_max_exclusive_pixels": {
+        "type": "int64",
+        "unit": "pixels",
+        "nullable": false
+      },
+      "bbox_y_max_exclusive_pixels": {
+        "type": "int64",
+        "unit": "pixels",
+        "nullable": false
+      },
+      "predecessor_id": {
+        "type": "int64",
+        "unit": "dimensionless",
+        "nullable": true
+      },
+      "match_status": {
+        "type": "string",
+        "unit": "dimensionless",
+        "nullable": false
+      },
+      "spatial_valid": {
+        "type": "bool",
+        "unit": "dimensionless",
+        "nullable": false
+      },
+      "temporal_match_valid": {
+        "type": "bool",
+        "unit": "dimensionless",
+        "nullable": false
+      },
+      "iou": {
+        "type": "float64",
+        "unit": "dimensionless",
+        "nullable": true
+      },
+      "current_support": {
+        "type": "float64",
+        "unit": "dimensionless",
+        "nullable": true
+      },
+      "previous_support": {
+        "type": "float64",
+        "unit": "dimensionless",
+        "nullable": true
+      },
+      "motion_median_pixels": {
+        "type": "float64",
+        "unit": "pixels",
+        "nullable": true
+      },
+      "fb_error_mean_pixels": {
+        "type": "float64",
+        "unit": "pixels",
+        "nullable": true
+      },
+      "fb_error_median_pixels": {
+        "type": "float64",
+        "unit": "pixels",
+        "nullable": true
+      },
+      "valid_flow_coverage": {
+        "type": "float64",
+        "unit": "dimensionless",
+        "nullable": true
+      },
+      "tracking_confidence": {
+        "type": "float64",
+        "unit": "dimensionless",
+        "nullable": true
+      },
+      "mean_r": {
+        "type": "float64",
+        "unit": "decoded intensity [0,255]",
+        "nullable": false
+      },
+      "mean_g": {
+        "type": "float64",
+        "unit": "decoded intensity [0,255]",
+        "nullable": false
+      },
+      "mean_b": {
+        "type": "float64",
+        "unit": "decoded intensity [0,255]",
+        "nullable": false
+      },
+      "decoder_backend": {
+        "type": "string",
+        "unit": "dimensionless",
+        "nullable": false
+      },
+      "observation_valid": {
+        "type": "bool",
+        "unit": "dimensionless",
+        "nullable": false
+      },
+      "correspondence_score_available": {
+        "type": "bool",
+        "unit": "dimensionless",
+        "nullable": false
+      }
+    },
+    "loader": "from src.rgb_extraction import iter_rgb_observations; for row in iter_rgb_observations('outputs/stage4/rgb_observations.csv.gz'): ...",
+    "semantics": "observation_valid means spatial arithmetic succeeded; temporal_match_valid means Stage 3 accepted a geometric match, not correct tissue; tracking_confidence is IoU*current_support*valid_flow_coverage, not calibrated reliability. IDs never joined; missing samples never inserted."
+  },
+  "availability": {
+    "duration_rule": "Inclusive comparison: last_timestamp - first_timestamp >= D (tolerance 1e-6 s); consecutive indices, no gaps. One observation has span 0 s. No extra 1/FPS is added.",
+    "window_rule": "A track covers both real-time endpoints: first <= start and last >= start+20, tolerance 1e-6 s; full windows only. Confidence distributions exclude unavailable birth/initial scores. Coverage is retrospective full-region pixel area, not valid tissue area.",
+    "by_minimum_span_seconds": {
+      "1.6": {
+        "decoder_count": 0,
+        "nominal_count": 0,
+        "fraction_all_ids": 0.0,
+        "pixel_coverage_over_all_frames": {
+          "count": 30,
+          "mean": 0.0,
+          "minimum": 0.0,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "accepted_observation_confidence": {
+          "count": 0,
+          "mean": null,
+          "minimum": null,
+          "p05": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null
+        },
+        "per_track_mean_confidence": {
+          "count": 0,
+          "mean": null,
+          "minimum": null,
+          "p05": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null
+        },
+        "per_track_p05_confidence": {
+          "count": 0,
+          "mean": null,
+          "minimum": null,
+          "p05": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null
+        },
+        "long_tracks_with_area_step_gt_25_percent": 0,
+        "long_tracks_with_rgb_step_gt_10_levels": 0
+      },
+      "5": {
+        "decoder_count": 0,
+        "nominal_count": 0,
+        "fraction_all_ids": 0.0,
+        "pixel_coverage_over_all_frames": {
+          "count": 30,
+          "mean": 0.0,
+          "minimum": 0.0,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "accepted_observation_confidence": {
+          "count": 0,
+          "mean": null,
+          "minimum": null,
+          "p05": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null
+        },
+        "per_track_mean_confidence": {
+          "count": 0,
+          "mean": null,
+          "minimum": null,
+          "p05": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null
+        },
+        "per_track_p05_confidence": {
+          "count": 0,
+          "mean": null,
+          "minimum": null,
+          "p05": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null
+        },
+        "long_tracks_with_area_step_gt_25_percent": 0,
+        "long_tracks_with_rgb_step_gt_10_levels": 0
+      },
+      "10": {
+        "decoder_count": 0,
+        "nominal_count": 0,
+        "fraction_all_ids": 0.0,
+        "pixel_coverage_over_all_frames": {
+          "count": 30,
+          "mean": 0.0,
+          "minimum": 0.0,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "accepted_observation_confidence": {
+          "count": 0,
+          "mean": null,
+          "minimum": null,
+          "p05": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null
+        },
+        "per_track_mean_confidence": {
+          "count": 0,
+          "mean": null,
+          "minimum": null,
+          "p05": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null
+        },
+        "per_track_p05_confidence": {
+          "count": 0,
+          "mean": null,
+          "minimum": null,
+          "p05": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null
+        },
+        "long_tracks_with_area_step_gt_25_percent": 0,
+        "long_tracks_with_rgb_step_gt_10_levels": 0
+      },
+      "20": {
+        "decoder_count": 0,
+        "nominal_count": 0,
+        "fraction_all_ids": 0.0,
+        "pixel_coverage_over_all_frames": {
+          "count": 30,
+          "mean": 0.0,
+          "minimum": 0.0,
+          "p05": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "accepted_observation_confidence": {
+          "count": 0,
+          "mean": null,
+          "minimum": null,
+          "p05": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null
+        },
+        "per_track_mean_confidence": {
+          "count": 0,
+          "mean": null,
+          "minimum": null,
+          "p05": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null
+        },
+        "per_track_p05_confidence": {
+          "count": 0,
+          "mean": null,
+          "minimum": null,
+          "p05": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "p95": null,
+          "p99": null,
+          "maximum": null
+        },
+        "long_tracks_with_area_step_gt_25_percent": 0,
+        "long_tracks_with_rgb_step_gt_10_levels": 0
+      }
+    },
+    "twenty_second_windows": [],
+    "lifetime_frames": {
+      "count": 361,
+      "mean": 12.387811634349031,
+      "minimum": 1.0,
+      "p05": 1.0,
+      "p25": 1.0,
+      "median": 5.0,
+      "p75": 30.0,
+      "p95": 30.0,
+      "p99": 30.0,
+      "maximum": 30.0
+    },
+    "lifetime_decoder_span_seconds": {
+      "count": 361,
+      "mean": 0.3846017412742383,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.1350924,
+      "p75": 0.97942,
+      "p95": 0.97942,
+      "p99": 0.97942,
+      "maximum": 0.97942
+    },
+    "abrupt_change_rule": "Descriptive flags only: |area[t]-area[t-1]|/area[t-1] > 0.25; max absolute R/G/B step > 10 decoded levels. Not signal-quality gates or proof of identity switches.",
+    "abrupt_changes": {
+      "area_step_flag_count": 237,
+      "rgb_step_flag_count": 106,
+      "consecutive_transition_count": 4111
+    }
+  },
+  "sample_selection": {
+    "rule": "Within full Stage 3 decoder-span strata [0,1.6),[1.6,5),[5,20),[20,inf), select low/median/high mean accepted confidence (round quantile index; ID tie-break); add smallest one-observation ID and six fixed frame-0 image probes. Diagnostic only; no region eligibility/ROI scoring.",
+    "tracks": {
+      "159": "short, low mean accepted confidence",
+      "84": "short, median mean accepted confidence",
+      "262": "short, high mean accepted confidence",
+      "139": "1.6_to_5s, low mean accepted confidence",
+      "29": "1.6_to_5s, median mean accepted confidence",
+      "91": "1.6_to_5s, high mean accepted confidence",
+      "113": "5_to_20s, low mean accepted confidence",
+      "298": "5_to_20s, median mean accepted confidence",
+      "83": "5_to_20s, high mean accepted confidence",
+      "76": "long, low mean accepted confidence",
+      "54": "long, median mean accepted confidence",
+      "15": "long, high mean accepted confidence",
+      "12": "smallest one-observation ID; confidence unavailable",
+      "38": "frame-0 fixed image probe (0.45W,0.25H); diagnostic only",
+      "40": "frame-0 fixed image probe (0.55W,0.25H); diagnostic only",
+      "37": "frame-0 fixed image probe (0.65W,0.25H); diagnostic only",
+      "52": "frame-0 fixed image probe (0.45W,0.45H); diagnostic only",
+      "68": "frame-0 fixed image probe (0.55W,0.45H); diagnostic only",
+      "65": "frame-0 fixed image probe (0.65W,0.45H); diagnostic only"
+    }
+  },
+  "validation": {
+    "all_frames_and_regions_accounted_for": true,
+    "stage3_counts_reconciled": false,
+    "reloaded_observations": 4472,
+    "rgb_and_timestamp_reload_exact": true,
+    "independent_original_pixel_checks": [
+      {
+        "frame_index": 0,
+        "persistent_id": 0,
+        "area_pixels": 753,
+        "direct_rgb": [
+          84.13545816733068,
+          52.89508632138114,
+          51.60026560424967
+        ],
+        "exact_match": true
+      },
+      {
+        "frame_index": 0,
+        "persistent_id": 74,
+        "area_pixels": 2574,
+        "direct_rgb": [
+          92.53030303030303,
+          178.3993783993784,
+          170.63947163947165
+        ],
+        "exact_match": true
+      },
+      {
+        "frame_index": 0,
+        "persistent_id": 148,
+        "area_pixels": 1360,
+        "direct_rgb": [
+          188.29632352941175,
+          202.7235294117647,
+          222.79044117647058
+        ],
+        "exact_match": true
+      },
+      {
+        "frame_index": 14,
+        "persistent_id": 0,
+        "area_pixels": 662,
+        "direct_rgb": [
+          81.63897280966768,
+          52.116314199395774,
+          50.205438066465256
+        ],
+        "exact_match": true
+      },
+      {
+        "frame_index": 14,
+        "persistent_id": 91,
+        "area_pixels": 1886,
+        "direct_rgb": [
+          76.42735949098622,
+          155.51166489925768,
+          151.17921527041358
+        ],
+        "exact_match": true
+      },
+      {
+        "frame_index": 14,
+        "persistent_id": 275,
+        "area_pixels": 2042,
+        "direct_rgb": [
+          55.8511263467189,
+          65.04603330068561,
+          78.5048971596474
+        ],
+        "exact_match": true
+      },
+      {
+        "frame_index": 29,
+        "persistent_id": 0,
+        "area_pixels": 781,
+        "direct_rgb": [
+          84.69782330345711,
+          53.18950064020486,
+          51.90012804097311
+        ],
+        "exact_match": true
+      },
+      {
+        "frame_index": 29,
+        "persistent_id": 102,
+        "area_pixels": 2235,
+        "direct_rgb": [
+          72.44832214765101,
+          160.8,
+          155.74451901565996
+        ],
+        "exact_match": true
+      },
+      {
+        "frame_index": 29,
+        "persistent_id": 360,
+        "area_pixels": 2626,
+        "direct_rgb": [
+          54.386900228484386,
+          62.92612338156893,
+          75.6070068545316
+        ],
+        "exact_match": true
+      }
+    ]
+  },
+  "integrity": {
+    "input_sha256_before": {
+      "C:\\CODING\\rppg_btp\\vid.avi": "cbe1743bed513aa31c5177f73101dbee223beafa08255e406a44634d95a08a14",
+      "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\stage3_summary.json": "5a7705bf75de70542ea1b19dd13d9b81c4b03e22afd3dd352066e7a2802cb319",
+      "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\label_maps\\manifest.json": "2ccb705c34ae4bb7946b32e55d3bffdde343b1114df95bd2397eaa47d89de78f",
+      "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\region_tracking_metadata.csv": "c9b22a071987130de3f91baa9557c1080211ea01dc9475f381f0454e36a550d4",
+      "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\track_lifetimes.csv": "cf9fb03b7b98a340763dec2d7e89d4f711266e23347b87f56e3296d703b41163",
+      "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage1\\metadata_summary.json": "842db9771e8f8c845423793759b52a31e0d70c09864a837d481c6637fcc77317"
+    },
+    "input_sha256_after": {
+      "C:\\CODING\\rppg_btp\\vid.avi": "cbe1743bed513aa31c5177f73101dbee223beafa08255e406a44634d95a08a14",
+      "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\stage3_summary.json": "5a7705bf75de70542ea1b19dd13d9b81c4b03e22afd3dd352066e7a2802cb319",
+      "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\label_maps\\manifest.json": "2ccb705c34ae4bb7946b32e55d3bffdde343b1114df95bd2397eaa47d89de78f",
+      "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\region_tracking_metadata.csv": "c9b22a071987130de3f91baa9557c1080211ea01dc9475f381f0454e36a550d4",
+      "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage3\\track_lifetimes.csv": "cf9fb03b7b98a340763dec2d7e89d4f711266e23347b87f56e3296d703b41163",
+      "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage1\\metadata_summary.json": "842db9771e8f8c845423793759b52a31e0d70c09864a837d481c6637fcc77317"
+    },
+    "selected_inputs_unchanged": true,
+    "all_prior_output_stats_unchanged": true,
+    "prior_artifacts_stat_checked": 464,
+    "map_chunk_sha256": {
+      "chunk_000000_000049.npz": "a9028ab87b609dd1d1c031d115e2a805d6a0b4fbf8a5d6792ae506e70a96dea0",
+      "chunk_000050_000099.npz": "47fecc155628bd16762b9c710c6723a9c892b6e18d9928be328e6449035ce09c",
+      "chunk_000100_000149.npz": "e4c2fb24d17280e399419dc83656a954a2a627e3547f841e75ec5eb7c7dda6ad",
+      "chunk_000150_000199.npz": "36a1d8e06633a10fe74c24a4db18365005da2932e803b9733704c17284bc4b4d",
+      "chunk_000200_000249.npz": "2637afc78b75596a2a63d12ca458f621202091de31dc30c5a928e7190aba32e8",
+      "chunk_000250_000299.npz": "df2193a511165f2a0277230cfb9819d2563b210c025ecabb62690265cb088efe",
+      "chunk_000300_000349.npz": "efaa90e8f1ed97b50109d21c09c894763f17e0b569847203bba67bc67ff7ece5",
+      "chunk_000350_000399.npz": "283aef7b7bd3e0cdf95721b086d2c04ebc0008db594b5e294e565ad19a83330e",
+      "chunk_000400_000449.npz": "de6b43717afb6644a3d835bb9bfce4105486a7cf1f4e1fd873c3664edadf7557",
+      "chunk_000450_000499.npz": "6940bcbe120b1accb87333237677f2fcf85396370fa6ac014029d4cd531d764e",
+      "chunk_000500_000549.npz": "b721c29b3766e4d7a31a815c1d19bc0912dc1e8abb42cc710b50f2afcd2c75d1",
+      "chunk_000550_000599.npz": "978b531cab8c6447db5d9611ee09b0f6de3b14a1f7a30898bae2eefc5c085d0f",
+      "chunk_000600_000649.npz": "06879e1e1f2b639c6ad53d0d56ee4b4418a780277853962f7d2924410112af26",
+      "chunk_000650_000699.npz": "ddd0e5338a9d8841610207640d8b5cb6df56dac6fd8b503f069f28a63d2b5720",
+      "chunk_000700_000749.npz": "becd1311af43813a3d9d1cca9fcb84f897979e7c3e28e26eefecbc9886001e02",
+      "chunk_000750_000799.npz": "5283bfca98d4f93c0870fca8010ee64c48bd5d3d47934de7a8879587aa07021e",
+      "chunk_000800_000849.npz": "7cbfa4600be5a202dc43bc398164cfc96d8ce9fa44caf3ac38eaa03f6944fd89",
+      "chunk_000850_000899.npz": "2cbc363351ae70864a499850937f4bcac138752f4ddef6ca4097b3bccaa4441f",
+      "chunk_000900_000949.npz": "2897b30ab2bdb375ad4861cacd5fa1d6975cb7c1bfe691d46e922cd9dd9f77af",
+      "chunk_000950_000999.npz": "458020ed7a27296a72812cb8667dfd037d80ef415c593aaa8bf26a29e438ceb6",
+      "chunk_001000_001049.npz": "d26b1d4750a2fd5f23ef9ef6019eb00683df3995429a03ed4927e2a635ce2282",
+      "chunk_001050_001099.npz": "8e4d163d01469df42c4ff1ee38968824abd71f29dfcea81a47ea7326f241a395",
+      "chunk_001100_001149.npz": "d5b367bc382d512a10d245fe98eaf356acdcfe6933b7792f7ebf61cf4c3f8e03",
+      "chunk_001150_001199.npz": "b8976c8dd82fd9535c91f8f033e509e16ffcff1ab9d8acee621d68b531395897",
+      "chunk_001200_001249.npz": "e212c4b65de137b911d4fcece774469060ba3f17dd20c65a9b95dbe0773f31d5",
+      "chunk_001250_001299.npz": "a89d66fbdc4e74d3b09d08e264e0efe924a147f8513f0187a7d5b0c49517dd9d",
+      "chunk_001300_001349.npz": "e9284f0054aa0d3f69096f7f73e8da004e6f8ca530004a0bbc5ee7da7f2576cd",
+      "chunk_001350_001367.npz": "aec5ad2b44f42fa352c7dc6306d7e24c83b1517fe265364dfbcbb5412f73d6f5"
+    },
+    "ground_truth_file_opened": false
+  },
+  "timing": {
+    "phase_seconds": {
+      "provenance_and_setup": 3.6049108000006527,
+      "decode": 1.7778045000013663,
+      "map_read_hash_verify": 0.2520764000073541,
+      "metadata_read": 0.45590240000456106,
+      "alignment_and_rgb_reductions": 1.4078048999799648,
+      "table_write_and_aggregation": 0.41284830002405215,
+      "overlays_and_pixel_spot_checks": 2.7958326999651035,
+      "track_diagnostics_and_plots": 19.59131299999717,
+      "storage_reload_verification": 0.6504309000010835,
+      "final_integrity_checks": 2.5976296000008006
+    },
+    "extraction_wall_seconds": 7.1377101999969454,
+    "extraction_fps": 4.203028584715143,
+    "wall_seconds_before_final_manifest_report": 33.582906900002854,
+    "note": "Wall includes provenance hashes, full single-pass decoding/extraction, diagnostic PNGs/plots, one table reload audit, and final input hashes. Map reads include chunk decompression and hash checks. No tracking or signal processing."
+  },
+  "plots": [
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00159_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00084_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00262_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00139_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00029_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00091_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00113_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00298_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00083_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00076_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00054_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00015_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00012_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00038_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00040_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00037_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00052_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00068_raw_rgb.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\plots\\track_00065_raw_rgb.png"
+  ],
+  "overlays": [
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00065_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00068_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00037_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00038_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00040_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00139_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00076_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00012_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00015_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00113_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00083_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00084_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00052_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00054_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00091_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00029_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\long20s_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\sample_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\original_frame_0000.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00040_frame_0001.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00065_frame_0001.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00159_frame_0002.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00040_frame_0003.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00065_frame_0003.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00159_frame_0003.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00084_frame_0009.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00262_frame_0012.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00068_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00037_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00038_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00139_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00076_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00015_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00113_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00083_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00052_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00054_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00091_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00029_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\long20s_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\sample_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\original_frame_0014.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00298_frame_0018.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00084_frame_0018.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00262_frame_0019.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00298_frame_0023.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00262_frame_0027.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00068_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00037_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00038_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00298_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00139_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00076_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00015_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00113_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00083_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00052_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00054_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00091_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\track_00029_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\long20s_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\sample_frame_0029.png",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage4\\smoke30\\overlays\\original_frame_0029.png"
+  ],
+  "suitability": {
+    "structural_extraction_passed": true,
+    "physiological_usefulness_established": false,
+    "visual_review": "Pending explicit inspection of saved plots and overlays; see verification report addendum.",
+    "stage5_started": false
+  },
+  "output_sha256": {
+    "overlays\\long20s_frame_0000.png": "2ec7321316b350037a7ea20712cda6e5feaefb88797ecdcc02224cbb4973b578",
+    "overlays\\long20s_frame_0014.png": "9c15d60c9010ef4f418b918d1f22d9657673e0d363b1cdd8aaf5b49e21ace9b5",
+    "overlays\\long20s_frame_0029.png": "000495649e3cc8e5b47f56d25de9aafc7564977cd0321aec62afd9b158d0d3af",
+    "overlays\\original_frame_0000.png": "50415273b1abe0b0a37f04ab7b56e81d15dc9cbd32b96f96cb5aa6b9913234a2",
+    "overlays\\original_frame_0014.png": "79650c37e240947f28417a2a8aaf8f4b927a65caf2b9b8bbea479ca449549fac",
+    "overlays\\original_frame_0029.png": "f3a023d7d6ef8a0367a4646d34525262da1f05812fe13a0542992e795490aa91",
+    "overlays\\sample_frame_0000.png": "8729bb3f9dc0f844fc34f7ad76f14acb577fb0abe281dda6d67b4ceac5cec1a5",
+    "overlays\\sample_frame_0014.png": "cd2012f10b2fe9d83cbcbbdec32f45c8d38b0a76cb974191cbb37f28fd132a43",
+    "overlays\\sample_frame_0029.png": "8944d086e55d015d2f1de076790da73ee8fb9cbfd730d6e9d57768d1fc7f5d96",
+    "overlays\\track_00012_frame_0000.png": "0336820ceb663040bfc40e5e9b47705da0237a726d0d9e0cbc43677d9c7b1dac",
+    "overlays\\track_00015_frame_0000.png": "69cf821a41bf9e535e680018e57b4cf12463c8a447990770444ea066855c5c49",
+    "overlays\\track_00015_frame_0014.png": "f6c6c1e4408b972c1817b37dccbc1b89a4c12fc105f1de84609973846c1e0fd7",
+    "overlays\\track_00015_frame_0029.png": "3df698113c68ee3c6910562e13a30bc2ba4d9c6a47606d692c23b6ffecaa1666",
+    "overlays\\track_00029_frame_0000.png": "41191ef4d83ff8fc3c79115c7d9a11fbf11d64c5a072af3909f2c5e128c20e11",
+    "overlays\\track_00029_frame_0014.png": "5e35054656786d2496f499dc5b4ae03587bf15ebfeed2871c2cf92cfebbc8c1b",
+    "overlays\\track_00029_frame_0029.png": "ab43d899405975f586c5d6818b46fcfc24948ed779c75bfa7391203da7d8eae4",
+    "overlays\\track_00037_frame_0000.png": "76f49516cc12d72b6133f2661ebc36ba2da4d5a395ad182c3402bee44fc8f8a1",
+    "overlays\\track_00037_frame_0014.png": "dccaf6ac23f93c8414d1bf427f07deacc81934725e85b764ca895d489b7261f3",
+    "overlays\\track_00037_frame_0029.png": "c318a32b99ce2eb50926f2fd28831d44eb8e748f6539f880fec294e6422ac5a2",
+    "overlays\\track_00038_frame_0000.png": "a15f2f514b1d1f44e17cff1a5859557542bce4a25732e1c521769054b6d87c11",
+    "overlays\\track_00038_frame_0014.png": "f2a949ab296a29c4d931d96ea4327e8245a904c2fa39abe0bc6d5457beb80ce6",
+    "overlays\\track_00038_frame_0029.png": "d275e122a7a52d971095cb9c11480464015dcbaf9936d295bdefbac9ddd08e93",
+    "overlays\\track_00040_frame_0000.png": "61b9d171fa5ae0d9f2d297a9593e556dad5083b8fdf6e78db37b79638f4bbfba",
+    "overlays\\track_00040_frame_0001.png": "10e40d89593a617ffbc071d8c758391cb7d84cbda3aa9f07ade95929cd384d40",
+    "overlays\\track_00040_frame_0003.png": "45da6157082246ff2314fe269d191d61206be9d2bd8a5566a85b381df98f701d",
+    "overlays\\track_00052_frame_0000.png": "bb101a8e89509648c55d8f0651130ca297e85d720066f4741df5b4d54a9e5327",
+    "overlays\\track_00052_frame_0014.png": "a3225d27a9c6f780610e25374b7e1476ce8ac42e87fb0df3b6402021c40c0e48",
+    "overlays\\track_00052_frame_0029.png": "33305a1e8b609a173cbafb5a9dcc00f837c1078c4feab9b93daee2f325b7e834",
+    "overlays\\track_00054_frame_0000.png": "693d7bcd5ae57e0e0731bbb94b24ac3cb7412a3ba8ddba9301ac3bfd697479d8",
+    "overlays\\track_00054_frame_0014.png": "68a7b54cf445fe0d977ba565698d7b330f279f94ff1566dfd5c7e048954b8378",
+    "overlays\\track_00054_frame_0029.png": "2554b68a9b669f09737e83273e640a66100852e93c1bc63884825d008819ecae",
+    "overlays\\track_00065_frame_0000.png": "89d832ec39aaa73886eb9e8e3ef5f52ef6390635914486c67917177d0d390f06",
+    "overlays\\track_00065_frame_0001.png": "d06fba0de21aa9b7a6e68cd719d54b76cbc4b3639936f8b9f94a06d0a3a5af3a",
+    "overlays\\track_00065_frame_0003.png": "22126015db6bf3dc3c645a5d5512bbbd152408848b7e102b2f2b8d51f3beeed8",
+    "overlays\\track_00068_frame_0000.png": "5e40c4e97c7f3d6986f21efbecda1f632c7938f16f5766f873d0eff137eb7a45",
+    "overlays\\track_00068_frame_0014.png": "1978c86a0aba8a14f294475763bff02abd983019e3de7c79788ac694da4bde5b",
+    "overlays\\track_00068_frame_0029.png": "0b40a6e60ba08d24598080c842f9c4680d04924a42d3ec5fe157e3a1506f63ea",
+    "overlays\\track_00076_frame_0000.png": "1e4e362221f4c8ad663f8284316f21fae46eae5ccb3b20c0bc4162d0892688e6",
+    "overlays\\track_00076_frame_0014.png": "46f8c25db13d2bddbd321582f15e9c9781ddf0def726d79aab12b9a27b5e6146",
+    "overlays\\track_00076_frame_0029.png": "5d9b69575730899468e45dc1bcafd25cc122584f1fdf8431e8bb653375138394",
+    "overlays\\track_00083_frame_0000.png": "40fb944b6348df5874e79d6b36cac0a7b59d3c69357047b80e4de21ca325d982",
+    "overlays\\track_00083_frame_0014.png": "b4ad86ffc09cb937d278298076d604f0f3ca6f5aaf0069a2efef244ff0b61e5a",
+    "overlays\\track_00083_frame_0029.png": "26160b933077fb7284cf07f3760035b2462db6691ec997cfa8d4f1d47a771cc7",
+    "overlays\\track_00084_frame_0000.png": "498ff3af50e14f834a15ce90c3d2c581c2341b788905f48d12ef87601c0f1502",
+    "overlays\\track_00084_frame_0009.png": "7f3da5a1578cc35b0154a7bcd9baf233592a649043d1ed7cfc3c287950bf3a47",
+    "overlays\\track_00084_frame_0018.png": "f86d7281530a0e2eba060161a0b677fdae6b88e9ce35fe244adb5e3e84db2e29",
+    "overlays\\track_00091_frame_0000.png": "16f035f9c3dfc9388fafe32f18a3fc21931ff7f28990b08e8de74d3136115b8c",
+    "overlays\\track_00091_frame_0014.png": "13f058a479779c40501e045ff9afbe64dafed3172ddc80185b92c3edd3227d6f",
+    "overlays\\track_00091_frame_0029.png": "f8f1447886b46b06db7b36bc0b3718264830d1decf2aae82aaef93c00b0bef47",
+    "overlays\\track_00113_frame_0000.png": "a6cf193bb367456dde9e6cbf68fd9c49f2f929e88bf67b0d616226b0364c8447",
+    "overlays\\track_00113_frame_0014.png": "15f35d9ee0019dbf59633209f1a3d1ae0cb7c0c22bbb9b7ece03354977326764",
+    "overlays\\track_00113_frame_0029.png": "0dfbdf502afe72068ea16351f597986fb892f44eea3a9a8a3f87c398cf5f7a8d",
+    "overlays\\track_00139_frame_0000.png": "6a6db19def01461d0282266a10c6779a9d7f15a9aba43e78a9824ff753b47055",
+    "overlays\\track_00139_frame_0014.png": "645f2e1aa20370b9ffbaa337cfce0805ede5d8d739e9a3698028c61f20cefcec",
+    "overlays\\track_00139_frame_0029.png": "3454081f3d4db6cb2eaad8dcb7924b4cf48507f009183a735641a74d93a49390",
+    "overlays\\track_00159_frame_0002.png": "579b5ca9b6bfda123e391d86b53134c95adcd43d3807a70e1f6a09be1f024ea2",
+    "overlays\\track_00159_frame_0003.png": "6696d51a624397b6e03d3ec3385d4412a547e68cd81fd572c8ff2be0c8cd2c1b",
+    "overlays\\track_00262_frame_0012.png": "819b05cebbccafe0f45538bb2df84b5bc9e64cdf8eedd5a7700d74d9de573573",
+    "overlays\\track_00262_frame_0019.png": "cc2bc8c6a2e267f423ee58757e60752915b7c511dc378b75fd73e7953a5554b5",
+    "overlays\\track_00262_frame_0027.png": "f4b77148437f9a634d69e743abc93b28a2f9d4c5ae0919cf60bf53b086287f6e",
+    "overlays\\track_00298_frame_0018.png": "331492be150ebcd1f81de410fc91cc9b84d2304872f85ccb518a71fdd8e73c8d",
+    "overlays\\track_00298_frame_0023.png": "00576d2378961c24a9c10c4f1d8db80f237880ad33018f1f285130b9d1dd15e5",
+    "overlays\\track_00298_frame_0029.png": "508de6608008ca2bc1c54394c8da482355e683fcc90c048c6020ef2a4415129e",
+    "plots\\track_00012_raw_rgb.png": "7d681db226267c7dba6ac005b16340aaf45d346f6af67b697cff09826aa7c528",
+    "plots\\track_00015_raw_rgb.png": "b013b65201f921e7b40365a0945bfea8f4a9bae4dcdd10bcee0ac9d8348c78e1",
+    "plots\\track_00029_raw_rgb.png": "4006d153d902f39f5fa3b6d2462cf76087b939cd474196b8df16b905f2dcac7f",
+    "plots\\track_00037_raw_rgb.png": "d8658663a245b91337775196869953f65beb56d069c50395be8fa439535a8a5b",
+    "plots\\track_00038_raw_rgb.png": "ad3fa58ffb1385722657c7604fbc93f44354c17b026911fccecb8067fb78572b",
+    "plots\\track_00040_raw_rgb.png": "b4f0d6c29ba37f022842ac13868fb8fc1b2228f0d942df637b4ff19c8d20b684",
+    "plots\\track_00052_raw_rgb.png": "d7610e856b5bd8a705548f389ae701da60ae80b31d9e0620b516220eca971d33",
+    "plots\\track_00054_raw_rgb.png": "2678c955d7f57c17516e8618792f74d5d7fdfdaf06520291347b8ede312f11cd",
+    "plots\\track_00065_raw_rgb.png": "6a40fef7dc82cfc88283242adbada5f8791908b80fba69f13dee11c58c423bdd",
+    "plots\\track_00068_raw_rgb.png": "cf8f9810ba4cf6ce056de9f13cc3066522b96db24f855ea0897c35733ca69da5",
+    "plots\\track_00076_raw_rgb.png": "c065a8c7a5d1f1c56fbccaa6df2cd720571599aca6aa3f0d6f3aac1a2f872875",
+    "plots\\track_00083_raw_rgb.png": "55ef199314a759c644695536bb7cb682ce2e25d9e00106308f0578c23af2bef6",
+    "plots\\track_00084_raw_rgb.png": "bcf25beced62606554c97ca7deee8da725baa22f591a459992a47cc9fe2ced49",
+    "plots\\track_00091_raw_rgb.png": "fcb020f9a938d97572dcde26b18c9cbcdd4ff5dc2cc89b3bcf31a52905a9c6ab",
+    "plots\\track_00113_raw_rgb.png": "d1236de9b8aef5d71b6a3428b5d3cebd27d661687c1aa7083c3cbf15795e77e1",
+    "plots\\track_00139_raw_rgb.png": "d05a7cbd2fb2af2f5d255bbe4fb6bf9cd84801962e148cacfb62b252fda87059",
+    "plots\\track_00159_raw_rgb.png": "2e5ab7c2bc88f991093cb54b56fbea76154e417673d08652cc85b169993dd022",
+    "plots\\track_00262_raw_rgb.png": "40953104d9d0f8f21a9fb4a32a95d6255d4fb32e6dfeb561a8a8583bf16a7fb4",
+    "plots\\track_00298_raw_rgb.png": "8216395e7a078d8093ea414973745b53fb4dc56416f79176ae87506fff542732",
+    "rgb_observations.csv.gz": "34900095002a7b1fe3656797b4c5d0c30476a20834756203b3c308e702207558",
+    "track_rgb_summary.csv": "228cf024c5fb2bdc4d917a1ab84c7583e314c1f9be1d7bfc4e05beb71bf74101"
+  }
+}

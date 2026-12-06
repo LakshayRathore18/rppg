@@ -1,0 +1,84 @@
+{
+  "stage": "13.6",
+  "spectral": {
+    "fps": 29.609362,
+    "window_seconds": 20.0,
+    "stride_seconds": 10.0,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "peak_radius_hz": 0.1,
+    "peer_radius_hz": 0.1,
+    "harmonic_power_fraction": 0.2,
+    "lag_fraction": 0.1,
+    "std_floor": 1e-12,
+    "band_power_floor": 1e-24,
+    "band_fraction_floor": 1e-08,
+    "ratio_fraction_floor": 1e-12
+  },
+  "candidate": {
+    "fps": 29.609362,
+    "seconds": 1.6,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "order": 3,
+    "intensity_floor": 1e-08,
+    "projection_floor": 1e-10
+  },
+  "f1": {
+    "order": 2,
+    "padlen": 15,
+    "padtype": "odd",
+    "minimum_run_samples": 45,
+    "cutoffs_hz": [
+      0.7,
+      3.5
+    ],
+    "edge_diagnostic_samples": 30
+  },
+  "anchor_offsets": {
+    "20": [
+      0
+    ],
+    "4": [
+      0,
+      4,
+      8,
+      12,
+      16
+    ],
+    "8": [
+      0,
+      4,
+      8,
+      12
+    ]
+  },
+  "minimum_observed_fraction": 0.8,
+  "minimum_distinct_ids": 2,
+  "minimum_coverage": 0.6,
+  "edge_trim_samples": 15,
+  "edge_diagnostic_samples": 30,
+  "common_grid_hz": [
+    0.7,
+    0.01,
+    3.5
+  ],
+  "membership": "All contiguous region-ID runs overlapping the anchor are audited. Eligibility requires every half-open decoder-clock frame with valid whole-mask RGB. Full-window eligibility uses the same rule over the exact historical window.",
+  "extraction": "Stage 5 POS unit stride and CHROM half-window stride phased at native run start, with F1 on finite runs only. Exclude 15 samples per edge, record the 30-sample edge diagnostic and use the longest jointly valid span with earliest tie. Both methods require at least ceil(0.8 * nominal decoder-frame count). No cross-gap filtering.",
+  "spectrum": "Historical linear detrend, periodic Hann, unpadded periodogram, historical absolute and relative power floors, normalize native in-band density to mass. Common grid uses nonnegative linear interpolation between native in-band centers only, renormalized to unit mass.",
+  "branches": "T0 archived exact V1, H3 archived exact Stage 13.4 replay, T20 full-window RGB with shared waveform support, T-long/T-all/T-new at 4 and 8 s.",
+  "weighting": "Equal or 1 + concentration. Concentration is native in-band mass within 0.10 Hz of the resolved interior peak, else 0. Deduplicate by ID. At least two PSD-supported IDs per contributing time interval. Split overlap per covered decoder interval among valid anchors, then normalize temporal and ID weights.",
+  "peaks": "Stage 9 dominant interior peak, tie rtol 1e-12, no harmonic correction. On the common grid exclude peaks within half the median source bin spacing of the band edge. Record up to three interior peaks separated by 0.10 Hz, runner-up and harmonic ambiguity.",
+  "retrospective": "All exact target maps with available saved crop geometry. Existing nominal-zero integration with historical duplicate handling and 0.25 s gap threshold. Final targets use archived 20 s bounds and values. Local proximity uses actual support bounds. Recordings 03/04 are inventory-only. Secondary grid is sensitivity only.",
+  "omitted": "Raw Stage 5 sensitivity omitted to keep the rate comparison on the frozen F1 pipeline.",
+  "synthetic": [
+    "fragmented known pulse with background",
+    "phase and polarity changes",
+    "correlated periodic nuisance with and without pulse",
+    "constant, noise and illumination",
+    "band edge",
+    "changing rate",
+    "gap and CHROM endpoint",
+    "duplicates, overlap arithmetic, ordering and coverage"
+  ]
+}

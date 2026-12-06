@@ -1,0 +1,6 @@
+window_index,method,population,center_seconds,uniform_status,uniform_candidate_bpm,quality_candidate_bpm,uniform_peak_concentration,quality_peak_concentration,uniform_confidence_flag
+0,pos,native,10.0,valid_estimate,98.86431156829681,98.86431156829681,0.3939438061705281,0.3975606127518158,exploratory_unvalidated
+2,pos,native,30.0,valid_estimate,111.03510750000001,111.03510750000001,0.2988352490864499,0.30010558304292295,exploratory_unvalidated
+2,pos,paired,30.0,valid_estimate,111.03510750000001,111.03510750000001,0.2988352490864499,0.30010558304292295,exploratory_unvalidated
+2,chrom,native,30.0,valid_estimate,75.02372128378379,75.02372128378379,0.35041146467082157,0.3542465583216093,exploratory_unvalidated
+2,chrom,paired,30.0,valid_estimate,75.02372128378379,75.02372128378379,0.35041146467082157,0.3542465583216093,exploratory_unvalidated

@@ -1,0 +1,10 @@
+clip,group,planned,r2_supported,median_survived_fraction,median_iou,median_seeded
+recording_02_10_30,any_crop_overlap_at_sampled_frames,2,2,1.0,0.9184796232522483,47.0
+recording_02_10_30,no_crop_overlap_at_sampled_frames,102,101,1.0,0.9067856657542757,52.0
+recording_02_10_30,crop_overlap_unavailable,0,0,,,
+recording_02_30_50,any_crop_overlap_at_sampled_frames,2,2,1.0,0.9137643262490264,39.0
+recording_02_30_50,no_crop_overlap_at_sampled_frames,104,103,1.0,0.9134543599056311,52.0
+recording_02_30_50,crop_overlap_unavailable,0,0,,,
+original_recording_20_40,any_crop_overlap_at_sampled_frames,4,4,1.0,0.9057788067418193,53.0
+original_recording_20_40,no_crop_overlap_at_sampled_frames,77,77,1.0,0.9080735411670664,54.0
+original_recording_20_40,crop_overlap_unavailable,0,0,,,

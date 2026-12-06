@@ -1,0 +1,236 @@
+{
+  "grids": {
+    "primary": {
+      "windows": [
+        {
+          "index": 0,
+          "start": 0.0,
+          "end": 20.0,
+          "first_frame": 0,
+          "stop_frame": 599
+        },
+        {
+          "index": 1,
+          "start": 10.0,
+          "end": 30.0,
+          "first_frame": 300,
+          "stop_frame": 898
+        },
+        {
+          "index": 2,
+          "start": 20.0,
+          "end": 40.0,
+          "first_frame": 599,
+          "stop_frame": 1197
+        },
+        {
+          "index": 3,
+          "start": 30.0,
+          "end": 50.0,
+          "first_frame": 898,
+          "stop_frame": 1496
+        },
+        {
+          "index": 4,
+          "start": 40.0,
+          "end": 60.0,
+          "first_frame": 1197,
+          "stop_frame": 1796
+        }
+      ],
+      "exclusions": [
+        {
+          "index": 5,
+          "start_seconds": 50.0,
+          "end_seconds": 70.0,
+          "reason": "incomplete_timeline"
+        },
+        {
+          "index": 6,
+          "start_seconds": 60.0,
+          "end_seconds": 80.0,
+          "reason": "incomplete_timeline"
+        }
+      ],
+      "clocks": {
+        "decoder": {
+          "first_seconds": 0.0,
+          "last_seconds": 68.4828721,
+          "measured_fps": 29.91988999830514,
+          "max_period_error_fraction": 2.4764752020178804e-06,
+          "max_absolute_drift_seconds": 4.998821889756755e-08
+        },
+        "nominal": {
+          "first_seconds": 0.0,
+          "last_seconds": 68.48287209612067,
+          "measured_fps": 29.919890000000002,
+          "max_period_error_fraction": 2.773337115513641e-13,
+          "max_absolute_drift_seconds": 0.0
+        }
+      }
+    },
+    "secondary": {
+      "windows": [
+        {
+          "index": 0,
+          "start": 1.0,
+          "end": 21.0,
+          "first_frame": 30,
+          "stop_frame": 629
+        },
+        {
+          "index": 1,
+          "start": 11.0,
+          "end": 31.0,
+          "first_frame": 330,
+          "stop_frame": 928
+        },
+        {
+          "index": 2,
+          "start": 21.0,
+          "end": 41.0,
+          "first_frame": 629,
+          "stop_frame": 1227
+        },
+        {
+          "index": 3,
+          "start": 31.0,
+          "end": 51.0,
+          "first_frame": 928,
+          "stop_frame": 1526
+        },
+        {
+          "index": 4,
+          "start": 41.0,
+          "end": 61.0,
+          "first_frame": 1227,
+          "stop_frame": 1826
+        }
+      ],
+      "exclusions": [
+        {
+          "index": 5,
+          "start_seconds": 51.0,
+          "end_seconds": 71.0,
+          "reason": "incomplete_timeline"
+        },
+        {
+          "index": 6,
+          "start_seconds": 61.0,
+          "end_seconds": 81.0,
+          "reason": "incomplete_timeline"
+        }
+      ],
+      "clocks": {
+        "decoder": {
+          "first_seconds": 0.0,
+          "last_seconds": 68.4828721,
+          "measured_fps": 29.91988999830514,
+          "max_period_error_fraction": 2.4764752020178804e-06,
+          "max_absolute_drift_seconds": 4.998821889756755e-08
+        },
+        "nominal": {
+          "first_seconds": 0.0,
+          "last_seconds": 68.48287209612067,
+          "measured_fps": 29.919890000000002,
+          "max_period_error_fraction": 2.773337115513641e-13,
+          "max_absolute_drift_seconds": 0.0
+        }
+      }
+    }
+  },
+  "lifecycle": {
+    "region_observations": 302642,
+    "persistent_ids": 7470,
+    "births": 7325,
+    "retirements": 7322,
+    "inherited": 295172,
+    "detector_status": {
+      "valid": 2050
+    },
+    "interframe_retention": 0.9757848838170295,
+    "ids_with_internal_gaps": 0,
+    "single_frame_ids": 3429,
+    "track_lifetime_frames": {
+      "count": 7470,
+      "minimum": 1.0,
+      "p05": 1.0,
+      "median": 2.0,
+      "p95": 62.0,
+      "maximum": 2050.0,
+      "mean": 40.514323962516734
+    },
+    "track_lifetime_seconds": {
+      "count": 7470,
+      "minimum": 0.03342258277019067,
+      "p05": 0.03342258277019067,
+      "median": 0.06684516554038133,
+      "p95": 2.0722001317518215,
+      "maximum": 68.51629467889087,
+      "mean": 1.3540933460155344
+    },
+    "inherited_confidence": {
+      "count": 295172,
+      "minimum": 0.17782841462160023,
+      "p05": 0.5378225819349659,
+      "median": 0.8561007518596737,
+      "p95": 0.9412659748441462,
+      "maximum": 1.0,
+      "mean": 0.8189203370535977
+    },
+    "region_area_pixels": {
+      "count": 302642,
+      "minimum": 499.0,
+      "p05": 960.0,
+      "median": 2100.0,
+      "p95": 3022.0,
+      "maximum": 5425.0,
+      "mean": 2080.874432497803
+    },
+    "current_support": {
+      "count": 295172,
+      "minimum": 0.5,
+      "p05": 0.7951801686539628,
+      "median": 0.9508566275924256,
+      "p95": 0.9843631263069773,
+      "maximum": 1.0,
+      "mean": 0.9311387761112595
+    }
+  },
+  "timings": {
+    "stage5_superpixel_and_rgb_cache_audit_seconds": 22.85314679995645,
+    "tracking_diagnostics_export_seconds": 0.32667740003671497,
+    "stage5_face_roi_seconds": 0.06409459997667,
+    "candidate_cache_export_seconds": 5.993198600015603,
+    "stage6_timing_and_features_seconds": 17.37849880004069,
+    "stage7_region_selection_seconds": 2.4067011999431998,
+    "stage8_signal_fusion_seconds": 0.8972069999435917,
+    "stage9_superpixel_estimation_seconds": 0.0508088999777101,
+    "stage6_to_9_export_seconds": 2.7006304999813437,
+    "stage8_9_face_roi_normalization_estimation_seconds": 0.05300099996384233
+  },
+  "total_prediction_seconds": 53.0131763999816,
+  "candidate_support": {
+    "samples": 48,
+    "pos_stride": 1,
+    "chrom_stride": 24
+  },
+  "superpixel_candidate_status": {
+    "pos/valid": 268974,
+    "chrom/zero_hann_weight": 930,
+    "chrom/valid": 262998,
+    "chrom/tail_without_complete_window": 5046,
+    "pos/run_too_short": 33668,
+    "chrom/run_too_short": 33668
+  },
+  "face_candidate_status": {
+    "pos": {
+      "valid": 2050
+    },
+    "chrom": {
+      "zero_hann_weight": 2,
+      "valid": 2038,
+      "tail_without_complete_window": 10
+    }
+  }
+}

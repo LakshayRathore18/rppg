@@ -1,0 +1,274 @@
+{
+  "tests": {
+    "command": "..\\.venv-cuda\\Scripts\\python.exe -m unittest discover -s tests -v",
+    "passed": true,
+    "tests_run": 63,
+    "new_stage4_test_methods": 9,
+    "existing_regression_test_methods": 54,
+    "reported_seconds": 8.695,
+    "scope": "Synthetic fixtures, including known BGR means, sparse/large IDs, areas/absent IDs, immutable source arrays, validity vs confidence, all-column storage equality, timestamp spans/windows, end-to-end extraction, early/extra video/maps/metadata, and existing regressions. Reference-parser regressions use temporary synthetic files only; the dataset ground_truth.txt was never opened."
+  },
+  "smoke": {
+    "command": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\stage4.py --max-frames 30 --output outputs/stage4/smoke30",
+    "frames": 30,
+    "observations": 4472,
+    "distinct_ids": 361,
+    "validation": {
+      "all_frames_and_regions_accounted_for": true,
+      "stage3_counts_reconciled": false,
+      "reloaded_observations": 4472,
+      "rgb_and_timestamp_reload_exact": true,
+      "independent_original_pixel_checks": [
+        {
+          "frame_index": 0,
+          "persistent_id": 0,
+          "area_pixels": 753,
+          "direct_rgb": [
+            84.13545816733068,
+            52.89508632138114,
+            51.60026560424967
+          ],
+          "exact_match": true
+        },
+        {
+          "frame_index": 0,
+          "persistent_id": 74,
+          "area_pixels": 2574,
+          "direct_rgb": [
+            92.53030303030303,
+            178.3993783993784,
+            170.63947163947165
+          ],
+          "exact_match": true
+        },
+        {
+          "frame_index": 0,
+          "persistent_id": 148,
+          "area_pixels": 1360,
+          "direct_rgb": [
+            188.29632352941175,
+            202.7235294117647,
+            222.79044117647058
+          ],
+          "exact_match": true
+        },
+        {
+          "frame_index": 14,
+          "persistent_id": 0,
+          "area_pixels": 662,
+          "direct_rgb": [
+            81.63897280966768,
+            52.116314199395774,
+            50.205438066465256
+          ],
+          "exact_match": true
+        },
+        {
+          "frame_index": 14,
+          "persistent_id": 91,
+          "area_pixels": 1886,
+          "direct_rgb": [
+            76.42735949098622,
+            155.51166489925768,
+            151.17921527041358
+          ],
+          "exact_match": true
+        },
+        {
+          "frame_index": 14,
+          "persistent_id": 275,
+          "area_pixels": 2042,
+          "direct_rgb": [
+            55.8511263467189,
+            65.04603330068561,
+            78.5048971596474
+          ],
+          "exact_match": true
+        },
+        {
+          "frame_index": 29,
+          "persistent_id": 0,
+          "area_pixels": 781,
+          "direct_rgb": [
+            84.69782330345711,
+            53.18950064020486,
+            51.90012804097311
+          ],
+          "exact_match": true
+        },
+        {
+          "frame_index": 29,
+          "persistent_id": 102,
+          "area_pixels": 2235,
+          "direct_rgb": [
+            72.44832214765101,
+            160.8,
+            155.74451901565996
+          ],
+          "exact_match": true
+        },
+        {
+          "frame_index": 29,
+          "persistent_id": 360,
+          "area_pixels": 2626,
+          "direct_rgb": [
+            54.386900228484386,
+            62.92612338156893,
+            75.6070068545316
+          ],
+          "exact_match": true
+        }
+      ]
+    },
+    "timing": {
+      "phase_seconds": {
+        "provenance_and_setup": 3.6049108000006527,
+        "decode": 1.7778045000013663,
+        "map_read_hash_verify": 0.2520764000073541,
+        "metadata_read": 0.45590240000456106,
+        "alignment_and_rgb_reductions": 1.4078048999799648,
+        "table_write_and_aggregation": 0.41284830002405215,
+        "overlays_and_pixel_spot_checks": 2.7958326999651035,
+        "track_diagnostics_and_plots": 19.59131299999717,
+        "storage_reload_verification": 0.6504309000010835,
+        "final_integrity_checks": 2.5976296000008006
+      },
+      "extraction_wall_seconds": 7.1377101999969454,
+      "extraction_fps": 4.203028584715143,
+      "wall_seconds_before_final_manifest_report": 33.582906900002854,
+      "note": "Wall includes provenance hashes, full single-pass decoding/extraction, diagnostic PNGs/plots, one table reload audit, and final input hashes. Map reads include chunk decompression and hash checks. No tracking or signal processing."
+    }
+  },
+  "visual_review": {
+    "review_date": "2026-12-01",
+    "method": "Qualitative inspection of saved original-frame context, >=20 s overview masks at frames 0/683/1367, selected individual masks, and fixed-sample raw plots. No automated anatomical classification or ROI-selection output.",
+    "reviewed_images": [
+      "overlays/long20s_frame_0000.png",
+      "overlays/long20s_frame_0683.png",
+      "overlays/long20s_frame_1367.png",
+      "overlays/sample_frame_0000.png",
+      "overlays/track_00068_frame_0683.png",
+      "overlays/track_00068_frame_1367.png",
+      "overlays/track_00076_frame_1367.png",
+      "overlays/track_00015_frame_0683.png",
+      "plots/track_00068_raw_rgb.png",
+      "plots/track_00076_raw_rgb.png",
+      "plots/track_00015_raw_rgb.png",
+      "plots/track_00085_raw_rgb.png",
+      "plots/track_02368_raw_rgb.png",
+      "plots/track_00012_raw_rgb.png"
+    ],
+    "findings": [
+      "Long-track overview coverage is predominantly wall/background and some clothing/hair. The 61.3887% long-track pixel coverage is not subject or skin coverage.",
+      "ID 68 is a plausible forehead patch in the three inspected overviews, but its support develops a narrow downward extension and changes area/centroid. Its raw RGB deviations accompany repeated geometric changes, especially after approximately 24 s. Lifetime does not establish fixed tissue.",
+      "ID 80 lies on the cheek/under-eye area in the original-frame context; its support includes a changing eye/face boundary. Its full-video scalar diagnostics show 107 area changes >25%, six RGB steps >10 levels and a maximum RGB step of 32.8806 levels.",
+      "ID 52 intersects hair/forehead boundaries and has 63 area changes >25%. Long-lived regions around the subject do not necessarily isolate useful skin.",
+      "Wall ID 76 has stable raw channel means despite a jumping centroid and low geometric confidence relative to the other long tracks. High-confidence background ID 15 still has isolated area/RGB spikes. Neither stable means nor high mean confidence proves tissue identity.",
+      "The two-observation ID 2368 illustrates a large raw RGB step with low inherited confidence. ID 12 has a valid one-frame mean and completely unavailable correspondence confidence, which is left blank rather than zero."
+    ],
+    "verdict": "Structural extraction passes. A few plausible subject patches exist, but enough clean, stable subject correspondence is not established for a controlled physiological POS/CHROM comparison. The data are reusable for implementation diagnostics. Recommend a targeted Stage 3.2 hole-repair/stability experiment before that comparison; do not start Stage 5.",
+    "targeted_stage3_2_need": true,
+    "future_experiment_scope": "When requested, compare targeted validity-aware hole repair and region support stability with the provisional CUDA every-frame SLIC baseline on matched segments, retaining unmatched/short IDs and measuring area/centroid/RGB continuity. This is a recommendation only; no repair or tracking was performed here.",
+    "limitations": "Visual review covers selected times and traces, not every region/frame. It is not anatomical annotation, automated ROI selection, tissue-accuracy validation or pulse-quality assessment. Header strips can obscure top-edge details in overlays; clean full-resolution original PNGs are also supplied.",
+    "track_summary_excerpts": {
+      "15": {
+        "persistent_id": "15",
+        "observations": "1368",
+        "decoder_span_seconds": "46.1678303",
+        "confidence_mean": "0.9848972940379959",
+        "confidence_p05": "0.9601893313620263",
+        "area_min_pixels": "1311",
+        "area_max_pixels": "2418",
+        "max_relative_area_step": "0.4996186117467582",
+        "area_steps_gt_25_percent": "16",
+        "max_rgb_channel_step": "16.615401157981808",
+        "rgb_steps_gt_10_levels": "28",
+        "max_centroid_step_pixels": "7.382431534408765"
+      },
+      "52": {
+        "persistent_id": "52",
+        "observations": "1368",
+        "decoder_span_seconds": "46.1678303",
+        "confidence_mean": "0.8181906515418028",
+        "confidence_p05": "0.5932288088740707",
+        "area_min_pixels": "1802",
+        "area_max_pixels": "3466",
+        "max_relative_area_step": "0.5460599334073252",
+        "area_steps_gt_25_percent": "63",
+        "max_rgb_channel_step": "16.963910184192926",
+        "rgb_steps_gt_10_levels": "2",
+        "max_centroid_step_pixels": "33.0304289598289"
+      },
+      "68": {
+        "persistent_id": "68",
+        "observations": "1368",
+        "decoder_span_seconds": "46.1678303",
+        "confidence_mean": "0.8312872118788809",
+        "confidence_p05": "0.5264697617257128",
+        "area_min_pixels": "2184",
+        "area_max_pixels": "4104",
+        "max_relative_area_step": "0.5907928388746803",
+        "area_steps_gt_25_percent": "174",
+        "max_rgb_channel_step": "8.76781291807086",
+        "rgb_steps_gt_10_levels": "0",
+        "max_centroid_step_pixels": "21.378147276733916"
+      },
+      "76": {
+        "persistent_id": "76",
+        "observations": "1368",
+        "decoder_span_seconds": "46.1678303",
+        "confidence_mean": "0.612752488974345",
+        "confidence_p05": "0.29698930904363374",
+        "area_min_pixels": "2202",
+        "area_max_pixels": "2646",
+        "max_relative_area_step": "0.16821192052980133",
+        "area_steps_gt_25_percent": "0",
+        "max_rgb_channel_step": "2.1807853056217965",
+        "rgb_steps_gt_10_levels": "0",
+        "max_centroid_step_pixels": "19.567770172049826"
+      },
+      "80": {
+        "persistent_id": "80",
+        "observations": "1368",
+        "decoder_span_seconds": "46.1678303",
+        "confidence_mean": "0.8635082730523245",
+        "confidence_p05": "0.5583726465623324",
+        "area_min_pixels": "1580",
+        "area_max_pixels": "3226",
+        "max_relative_area_step": "0.5821481118195194",
+        "area_steps_gt_25_percent": "107",
+        "max_rgb_channel_step": "32.88061413715863",
+        "rgb_steps_gt_10_levels": "6",
+        "max_centroid_step_pixels": "16.045883950143896"
+      },
+      "5352": {
+        "persistent_id": "5352",
+        "observations": "785",
+        "decoder_span_seconds": "26.4781119",
+        "confidence_mean": "0.8339357409432006",
+        "confidence_p05": "0.4694145474454092",
+        "area_min_pixels": "1246",
+        "area_max_pixels": "3391",
+        "max_relative_area_step": "0.7763226820324778",
+        "area_steps_gt_25_percent": "80",
+        "max_rgb_channel_step": "22.76207053785673",
+        "rgb_steps_gt_10_levels": "112",
+        "max_centroid_step_pixels": "26.73781085940974"
+      },
+      "5425": {
+        "persistent_id": "5425",
+        "observations": "667",
+        "decoder_span_seconds": "22.492885900000005",
+        "confidence_mean": "0.8191242776788696",
+        "confidence_p05": "0.5247945144924862",
+        "area_min_pixels": "1342",
+        "area_max_pixels": "3460",
+        "max_relative_area_step": "0.6460513796384396",
+        "area_steps_gt_25_percent": "13",
+        "max_rgb_channel_step": "25.1468019160327",
+        "rgb_steps_gt_10_levels": "41",
+        "max_centroid_step_pixels": "32.236449461051194"
+      }
+    }
+  }
+}

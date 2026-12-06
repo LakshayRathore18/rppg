@@ -1,0 +1,5 @@
+{
+  "executed_wrapper_sha256": "026842ed14818c477d954c4dbc640fae72938a7027918be77189686375d0c8ac",
+  "current_wrapper_sha256": "319c915cbd077d56644d0bef49fb025a9fe03561e826938dd375652143cac5cb",
+  "recovery": "The post-run source-receipt read was blocked by the workspace guard. The evaluation had already completed and reverified the prediction seal. Future runs fingerprint the wrapper before the guard starts."
+}

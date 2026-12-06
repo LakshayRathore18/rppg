@@ -1,0 +1,22 @@
+# Visual index
+
+The private archive contains selected participant images and derived plots. Recording identifiers and windows are interpretation context. Visual evidence supports debugging and method review.
+
+| Visual | Description |
+| --- | --- |
+| [Original frame](Temporal_Superpixel_rPPG/outputs/stage1/frame_01.png) | Representative native frame saved during initial inspection. |
+| [SLIC boundaries](Temporal_Superpixel_rPPG/outputs/stage2/first_frame_boundaries.png) | Whole-frame spatial SLIC boundaries on the first original frame. |
+| [Temporal tracking panels](Temporal_Superpixel_rPPG/outputs/research_progress_share/02_temporal_tracking.png) | Chronological panels with persistent IDs and frame provenance. |
+| [Prefix tracking overlay](Temporal_Superpixel_rPPG/outputs/stage3_2/validation_20261203/prefix_location_overlay_0000.png) | Representative bounded Stage 3.2 tracking comparison. |
+| [Local RGB trace](Temporal_Superpixel_rPPG/outputs/research_progress_share/03_local_rgb.png) | Example region support and extracted per-channel means. |
+| [Pulsatility heatmap](Temporal_Superpixel_rPPG/outputs/progress_visual_summary/04_pulsatility_heatmap.png) | Spatial display of regional pulsatility evidence. |
+| [Candidate waveforms and spectra](Temporal_Superpixel_rPPG/outputs/research_progress_share/04_pulse_waveforms_spectra.png) | POS and CHROM candidate traces and spectral peaks. |
+| [Successful selection example](Temporal_Superpixel_rPPG/outputs/research_progress_share/05_successful_region_selection.png) | One conditional original-recording development window and retained superpixels. |
+| [Face ROI versus superpixels](Temporal_Superpixel_rPPG/outputs/research_progress_share/06_roi_vs_superpixels.png) | The separate conventional crop and superpixel control on matched pixels. |
+| [Background selection failure](Temporal_Superpixel_rPPG/outputs/progress_visual_summary/06_background_selection_problem.png) | Backdrop selection motivating the Stage 13 gate and geometry analysis. |
+| [Short-tracklet spectral control](Temporal_Superpixel_rPPG/outputs/stage13_6_verified/plots/recording_02_primary_chrom_spectra.png) | Overlapping development windows comparing spectral aggregation branches. |
+| [Pilot face crop overlays](Temporal_Superpixel_rPPG/outputs/stage14_1d_reference_audit_04/plots/roi_crop_overlays.png) | Saved early and later crop evidence used in the reference-integrity audit. |
+| [Pilot waveform and spectrum](Temporal_Superpixel_rPPG/outputs/stage14_1e_04/plots/subject_04_placeholder_primary_waveforms_and_spectra.png) | Contact waveform diagnostics paired with frozen pilot rates under the conditional timing policy. |
+| [Latest matched error and coverage](Temporal_Superpixel_rPPG/outputs/stage14_1e_04/plots/recording_02_primary_matched_error_and_coverage.png) | Recording_02 matched comparisons and coverage for contact-waveform replay. |
+| [Progress contact sheet](Temporal_Superpixel_rPPG/outputs/research_progress_share/contact_sheet.png) | Overview of the approved reporting figures. [Captions and provenance](Temporal_Superpixel_rPPG/outputs/research_progress_share/SEND_ORDER.md). |
+| [Progress montage](Temporal_Superpixel_rPPG/outputs/progress_visual_summary/progress_visual_montage.png) | Consolidated earlier progress overview with segmentation, tracking, pulsatility, selection, and failure examples. |

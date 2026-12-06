@@ -1,0 +1,23 @@
+{
+  "permitted_cache": [
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage14_1b\\extraction\\rgb.csv.gz",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage14_1b\\extraction\\roi_rgb.json",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage14_1b\\extraction\\frame_provenance.csv",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage14_1b\\extraction\\label_maps"
+  ],
+  "audited_cache_reads": [
+    "frame_provenance.csv"
+  ],
+  "audited_external_workspace_reads": [
+    ".venv-cuda/Lib/site-packages/matplotlib/_mathtext.py",
+    ".venv-cuda/Lib/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSansDisplay.ttf",
+    ".venv-cuda/Lib/site-packages/matplotlib/mpl-data/fonts/ttf/LastResortHE-Regular.ttf"
+  ],
+  "renderer_allowlist_root": "C:\\CODING\\rppg_btp\\.venv-cuda\\Lib\\site-packages\\matplotlib",
+  "denied_opens": [],
+  "source_video_decodes": 0,
+  "reference_reads": 0,
+  "roi_use": "Stage 12B produce uses ROI solely in the conventional face branch",
+  "initial_receipt": "prediction_export_interruption.json",
+  "failure": null
+}

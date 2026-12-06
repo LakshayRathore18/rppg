@@ -1,0 +1,5 @@
+PASS Stage 14.1D schema, interpolation, gap, scale and join fixtures
+PASS irregular ~130 BPM with corrupted HR, duplicate averaging, inverted polarity, constant and harmonic ambiguity
+PASS left/right support, gap and backward clock rejection
+PASS exact window joins, duplicate keys, absent targets and abstentions
+PASS branch-invariant target under altered predictions, matched denominators and known metrics

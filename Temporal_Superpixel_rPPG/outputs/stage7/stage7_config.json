@@ -1,0 +1,117 @@
+{
+  "score_version": "stage7-fixed-linear-v1",
+  "selector": {
+    "min_concentration": 0.15,
+    "min_periodicity": 0.1,
+    "max_half_difference_hz": 0.25,
+    "stability_scale_hz": 0.5,
+    "spectral_weight": 0.3,
+    "periodicity_weight": 0.3,
+    "stability_weight": 0.25,
+    "geometry_weight": 0.1,
+    "tracking_weight": 0.05,
+    "harmonic_multiplier": 0.8,
+    "tolerance_hz": 0.1,
+    "min_group_ids": 2,
+    "min_disjoint_dominance": 1.2,
+    "ambiguity_jaccard_below": 0.5,
+    "ambiguity_ratio_min": 0.8
+  },
+  "comparison_epsilon_hz": 1e-12,
+  "quality_transforms": [
+    "clip(concentration)",
+    "clip(periodicity)",
+    "clip(1-half_gap/stability_scale)",
+    "clip(1-area_step_gt25_fraction)",
+    "clip(accepted_tracking_confidence_mean)"
+  ],
+  "quality_clip_range": [
+    0,
+    1
+  ],
+  "confidence": "Arithmetic mean of selected penalized Q values, a unitless heuristic",
+  "geometry": "All finite area steps, with jumps defined by Stage 6 as absolute change >25% of previous area",
+  "tracking": "Mean of available accepted inherited confidence values in the exact Stage 4 window join",
+  "group_rules": {
+    "membership": "abs(candidate_hz-center_hz) <= tolerance_hz + 1e-12",
+    "deduplication": "Exact membership; keep lowest observed center",
+    "order": "Descending sum Q, descending size, ascending center Hz, ascending ordered IDs",
+    "leader": "First group in order with at least min_group_ids distinct IDs",
+    "dominance": "Leader sum Q / first disjoint group sum Q >= minimum when denominator available",
+    "ambiguity": "Different center and Jaccard < threshold and alternative/leader sum Q >= threshold",
+    "selection_order": "Descending penalized Q then ascending persistent ID",
+    "peer_agreement": "Calculated separately per window/method/population; diagnostic only"
+  },
+  "primary_windows": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 20.0,
+      "first_frame": 0,
+      "stop_frame": 593
+    },
+    {
+      "index": 1,
+      "start": 10.0,
+      "end": 30.0,
+      "first_frame": 297,
+      "stop_frame": 889
+    },
+    {
+      "index": 2,
+      "start": 20.0,
+      "end": 40.0,
+      "first_frame": 593,
+      "stop_frame": 1185
+    }
+  ],
+  "stage6_configuration": {
+    "fps": 29.609362,
+    "window_seconds": 20.0,
+    "stride_seconds": 10.0,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "peak_radius_hz": 0.1,
+    "peer_radius_hz": 0.1,
+    "harmonic_power_fraction": 0.2,
+    "lag_fraction": 0.1,
+    "std_floor": 1e-12,
+    "band_power_floor": 1e-24,
+    "band_fraction_floor": 1e-08,
+    "ratio_fraction_floor": 1e-12
+  },
+  "source": {
+    "source": "stage4",
+    "run": "original_cpu_stage3",
+    "stream": "full_region"
+  },
+  "input_sha256": {
+    "outputs/stage4/stage4_summary.json": "b3ee4f1badf5a666c14abf96cc4189a610e0c719d644d519d29d76e895ea0a19",
+    "outputs/stage4/rgb_observations.csv.gz": "3765ae4e9db5b98f6a8dbbdc813f8e89004e9350fea091592d341a58ef3c8aa0",
+    "outputs/stage5/stage5_summary.json": "ac1627db5dc4ba5e63513c3687a75224b1414ba14288916972097ad4c8856380",
+    "outputs/stage5/candidate_signals.csv.gz": "049b15283d070445a6902190754a3acba062d77ac0673a1b95cb95310b57e7aa",
+    "outputs/stage6/window_eligibility.csv": "ad2fead29d87ccf4333648611f419858bc26b720f119e88af34a587541e39829",
+    "outputs/stage6/pulsatility_features.csv.gz": "7bf9623a3ab6cddd3cb6c5788cba25744c77af1ab781bc7a768919d2cde8d8c5",
+    "outputs/stage6/window_summary.csv": "7a907b10f54e0cc3942ff9d4f7a5fc8f92191d200399ae4ab841a90089fbaf28",
+    "outputs/stage6/stage6_summary.json": "36cd0abc4294d97e0d83627216f6dc0dc01e42cc137c30a30af046cdbf175ccc",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage3/label_maps/manifest.json": "2ccb705c34ae4bb7946b32e55d3bffdde343b1114df95bd2397eaa47d89de78f",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000250_000299.npz": "df2193a511165f2a0277230cfb9819d2563b210c025ecabb62690265cb088efe",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000550_000599.npz": "978b531cab8c6447db5d9611ee09b0f6de3b14a1f7a30898bae2eefc5c085d0f",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage3/label_maps/chunk_000850_000899.npz": "2cbc363351ae70864a499850937f4bcac138752f4ddef6ca4097b3bccaa4441f",
+    "stage7_tests.tmp.txt": "a1335238663ebeece3441b64d82720e3c8cd886dd31a5d750ceeb5b7dfead724"
+  },
+  "sensitivity_overrides": {
+    "periodicity_0.05": {
+      "min_periodicity": 0.05
+    },
+    "periodicity_0.15": {
+      "min_periodicity": 0.15
+    },
+    "half_difference_0.20": {
+      "max_half_difference_hz": 0.2
+    },
+    "half_difference_0.30": {
+      "max_half_difference_hz": 0.3
+    }
+  }
+}

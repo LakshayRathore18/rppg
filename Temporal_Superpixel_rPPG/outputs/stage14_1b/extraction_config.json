@@ -1,0 +1,143 @@
+{
+  "tracking_backend": "cpu_stage3",
+  "opencv_threads": 12,
+  "seed": 0,
+  "segmentation": {
+    "target_count": 150,
+    "compactness": 10.0,
+    "iterations": 10,
+    "min_element_size": 25
+  },
+  "flow": {
+    "pyr_scale": 0.5,
+    "levels": 3,
+    "winsize": 21,
+    "iterations": 3,
+    "poly_n": 5,
+    "poly_sigma": 1.2,
+    "flags": 0,
+    "fb_threshold_pixels": 1.5
+  },
+  "matching": {
+    "min_iou": 0.35,
+    "min_current_support": 0.5,
+    "min_previous_support": 0.5,
+    "min_valid_coverage": 0.6,
+    "ambiguity_margin": 0.05,
+    "event_min_pixels": 10,
+    "event_min_support": 0.1
+  },
+  "detector": {
+    "interpreter": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe",
+    "python": "3.13.13",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "cv2_module": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+    "xml": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml",
+    "xml_sha256": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+    "classifier": "cv2.CascadeClassifier",
+    "threads": 1,
+    "scaleFactor": 1.1,
+    "minNeighbors": 5,
+    "minSize": [
+      60,
+      60
+    ]
+  },
+  "candidates": {
+    "fps": 29.609362,
+    "seconds": 1.6,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "order": 3,
+    "intensity_floor": 1e-08,
+    "projection_floor": 1e-10,
+    "window_samples": 48,
+    "window_elapsed_seconds": 1.5873357892682727,
+    "pos_stride": 1,
+    "chrom_stride": 24,
+    "chrom_padlen": 21,
+    "std_ddof": 0
+  },
+  "selection": {
+    "min_concentration": 0.15,
+    "min_periodicity": 0.1,
+    "max_half_difference_hz": 0.25,
+    "stability_scale_hz": 0.5,
+    "spectral_weight": 0.3,
+    "periodicity_weight": 0.3,
+    "stability_weight": 0.25,
+    "geometry_weight": 0.1,
+    "tracking_weight": 0.05,
+    "harmonic_multiplier": 0.8,
+    "tolerance_hz": 0.1,
+    "min_group_ids": 2,
+    "min_disjoint_dominance": 1.2,
+    "ambiguity_jaccard_below": 0.5,
+    "ambiguity_ratio_min": 0.8
+  },
+  "fusion": {
+    "correlation_min": 0.2,
+    "scale_floor": 1e-10,
+    "weight_tolerance": 1e-12,
+    "correlation_slack": 1e-12,
+    "minimum_regions": 2
+  },
+  "spectral": {
+    "fps": 29.609362,
+    "window_seconds": 20.0,
+    "stride_seconds": 10.0,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "peak_radius_hz": 0.1,
+    "peer_radius_hz": 0.1,
+    "harmonic_power_fraction": 0.2,
+    "lag_fraction": 0.1,
+    "std_floor": 1e-12,
+    "band_power_floor": 1e-24,
+    "band_fraction_floor": 1e-08,
+    "ratio_fraction_floor": 1e-12
+  },
+  "max_reference_gap": 0.25,
+  "decoder": "MSMF",
+  "source_hashes": {
+    "stages/stage_12_robustness_validation_prompt.md": "82c04b4924b43ddde09fe087e00940e922edfb67605062befdb891a164108279",
+    "Temporal_Superpixel_rPPG/src/robustness.py": "b973dabac005c813a8e2ee9f9d8d29cd1418dd1d6cdb887caf3dc5d830a4ff24",
+    "Temporal_Superpixel_rPPG/stage12.py": "a781a1cafc0f13efd7b3d8718fa76c7e826d55b558dbec9b1dc7fc503b5fbd3d",
+    "Temporal_Superpixel_rPPG/tests/test_robustness.py": "c52199e8addd6ea713ab2670699233e6a77b5591af02712819043165b5752190"
+  },
+  "environment": {
+    "interpreter": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe",
+    "python": "3.13.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "logical_cpus": 12,
+    "nvidia_hardware": "NVIDIA GeForce RTX 3050 6GB Laptop GPU, 581.86, 6144 MiB",
+    "opencv": "5.1.0",
+    "opencv_module": "C:\\CODING\\rppg_btp\\.venv-cuda\\Lib\\site-packages\\cv2\\__init__.py",
+    "opencv_threads_initial": 12,
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "command": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe -B stage12b.py --recording recording_02 --approval 12B --phase extract",
+  "recording_id": "recording_02",
+  "recording_manifest_sha256": "72e25c269bb851be2fc5b2242b0b2544670a995d586d408adc0553b7798c0713",
+  "extraction_source_sha256": "0f6a304dbcc9a56f34ac69a104bdc9867a603f8bb93d57e03795ca55e36a7618",
+  "protocol_run": "12a_20261203",
+  "runtime_environment": {
+    "interpreter": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe",
+    "python": "3.13.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "logical_cpus": 12,
+    "nvidia_hardware": "NVIDIA GeForce RTX 3050 6GB Laptop GPU, 581.86, 6144 MiB",
+    "opencv": "5.1.0",
+    "opencv_module": "C:\\CODING\\rppg_btp\\.venv-cuda\\Lib\\site-packages\\cv2\\__init__.py",
+    "opencv_threads_initial": 12,
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "started": "2026-12-03T18:48:18.136402+05:30"
+}

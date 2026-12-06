@@ -1,0 +1,23 @@
+{
+  "recordings": {
+    "original_recording": {
+      "runs": 12270,
+      "windows": 3,
+      "candidate_membership_rows": 43107,
+      "eight_second_feature_rows": 2100
+    },
+    "recording_02": {
+      "runs": 7470,
+      "windows": 10,
+      "candidate_membership_rows": 60196,
+      "eight_second_feature_rows": 8950
+    }
+  },
+  "exact_spatial_frame_anchor_rows": 12417,
+  "aggregate_rows": 48,
+  "window_rows": 156,
+  "paired_rows": 104,
+  "spatial_rows": 208,
+  "wall_seconds": 60.82755349999934,
+  "peak_bytes": 241332224
+}

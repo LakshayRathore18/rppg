@@ -1,0 +1,12 @@
+{
+  "authorized_native_video": "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_04_placeholder\\vid.avi",
+  "python_reads": [
+    "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_04_placeholder\\vid.avi"
+  ],
+  "denied": [],
+  "haar_worker_launches": [
+    "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe -B C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\src\\face_roi_baseline.py C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml 480 640",
+    "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe -B C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\src\\face_roi_baseline.py C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml 480 640"
+  ],
+  "note": "CPython audit hooks cover Python file opens; MSMF receives only the verified pilot video."
+}

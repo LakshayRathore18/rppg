@@ -1,0 +1,41 @@
+{
+  "recordings": [
+    "original_recording",
+    "recording_02"
+  ],
+  "scope": "frozen native window grids",
+  "verified_input_count": 655,
+  "verified_historical_hash_count": 61,
+  "no_video_decode": true,
+  "no_video_byte_reads": true,
+  "no_tracking_rerun": true,
+  "held_out_accessed": false,
+  "unchanged_input_fingerprints": true,
+  "runtime_seconds": {
+    "original_recording": 79.26023710000004,
+    "recording_02": 138.3311004000002,
+    "plots": 64.46996959999979,
+    "regression_tests": 51.01132869999992
+  },
+  "elapsed_seconds": 342.3904222999997,
+  "process_peak_working_set_bytes": 479117312,
+  "table_rows": {
+    "global_rgb_observations": 3418,
+    "selection_gate_analysis": 468,
+    "frequency_groups": 92,
+    "selection_windows": 26,
+    "candidate_diagnostics": 2375,
+    "illumination_diagnostics": 2375,
+    "motion_diagnostics": 2375,
+    "rgb_consistency_diagnostics": 2459,
+    "spatial_diagnostics": 84,
+    "selected_region_pairs": 354,
+    "fusion_diagnostics": 26,
+    "frozen_window_comparison": 52,
+    "oracle_candidate_analysis": 312,
+    "candidate_oracle_errors": 2375,
+    "fusion_oracle_comparison": 11,
+    "failure_mechanisms": 12
+  },
+  "tests_passed": 143
+}

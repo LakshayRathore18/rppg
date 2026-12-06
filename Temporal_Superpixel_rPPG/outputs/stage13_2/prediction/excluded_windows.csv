@@ -1,0 +1,7 @@
+recording,grid,index,start_seconds,end_seconds,reason
+original_recording,primary,3,30.0,50.0,incomplete_timeline
+original_recording,primary,4,40.0,60.0,incomplete_timeline
+recording_02,primary,5,50.0,70.0,incomplete_timeline
+recording_02,primary,6,60.0,80.0,incomplete_timeline
+recording_02,secondary,5,51.0,71.0,incomplete_timeline
+recording_02,secondary,6,61.0,81.0,incomplete_timeline

@@ -1,0 +1,10 @@
+clip,frame_index,crop_status,box
+recording_02_10_30,300,valid,"[271,184,374,303]"
+recording_02_10_30,598,valid,"[269,187,369,303]"
+recording_02_10_30,897,valid,"[262,184,361,301]"
+recording_02_30_50,898,valid,"[263,183,362,300]"
+recording_02_30_50,1196,valid,"[259,185,358,302]"
+recording_02_30_50,1495,valid,"[252,182,355,301]"
+original_recording_20_40,593,valid,"[305, 207, 399, 317]"
+original_recording_20_40,888,valid,"[305, 207, 402, 320]"
+original_recording_20_40,1184,valid,"[306, 210, 401, 321]"

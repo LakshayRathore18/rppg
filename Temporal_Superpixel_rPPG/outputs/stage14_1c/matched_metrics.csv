@@ -1,0 +1,97 @@
+grid,method,left_branch,left_weight,left_duration,right_branch,right_weight,right_duration,planned,paired,left_matched_mae,right_matched_mae,mean_left_minus_right_absolute_error,within_5_gain,within_5_loss,within_5_left_only,within_5_right_only,left_only,right_only,neither
+primary,pos,T-new,equal,8,T-long,equal,8,5,5,57.039510899999996,45.759510899999995,11.28,0,0,0,0,0,0,0
+primary,pos,T-new,equal,8,T-all,equal,8,5,5,57.039510899999996,47.1995109,9.839999999999998,0,0,0,0,0,0,0
+primary,pos,T-long,equal,8,T20,equal,20,5,5,45.759510899999995,25.839510899999997,19.92,0,1,0,0,0,0,0
+primary,pos,T-new,bounded,8,T-long,bounded,8,5,5,54.2795109,60.6395109,-6.360000000000001,0,0,0,0,0,0,0
+primary,pos,T-new,bounded,8,T-all,bounded,8,5,5,54.2795109,47.1995109,7.079999999999998,0,0,0,0,0,0,0
+primary,pos,T-long,bounded,8,T20,equal,20,5,5,60.6395109,25.839510899999997,34.800000000000004,0,1,0,0,0,0,0
+primary,pos,T-long,bounded,8,T-long,equal,8,5,5,60.6395109,45.759510899999995,14.88,0,0,0,0,0,0,0
+primary,pos,T-all,bounded,8,T-all,equal,8,5,5,47.1995109,47.1995109,0.0,0,0,0,0,0,0,0
+primary,pos,T-new,bounded,8,T-new,equal,8,5,5,54.2795109,57.039510899999996,-2.7599999999999993,0,0,0,0,0,0,0
+primary,pos,T20,equal,20,V1,historical,20,5,0,,,,0,0,1,0,5,0,0
+primary,pos,T20,equal,20,Face ROI,historical,20,5,4,26.400842374999996,86.1744481677708,-59.7736057927708,1,0,0,0,1,0,0
+primary,pos,T-long,equal,8,V1,historical,20,5,0,,,,0,0,0,0,5,0,0
+primary,pos,T-long,equal,8,Face ROI,historical,20,5,4,52.050842374999995,86.1744481677708,-34.1236057927708,0,0,0,0,1,0,0
+primary,pos,T-long,bounded,8,V1,historical,20,5,0,,,,0,0,0,0,5,0,0
+primary,pos,T-long,bounded,8,Face ROI,historical,20,5,4,70.650842375,86.1744481677708,-15.523605792770804,0,0,0,0,1,0,0
+primary,pos,T-all,equal,8,V1,historical,20,5,0,,,,0,0,0,0,5,0,0
+primary,pos,T-all,equal,8,Face ROI,historical,20,5,4,53.850842375,86.1744481677708,-32.323605792770806,0,0,0,0,1,0,0
+primary,pos,T-all,bounded,8,V1,historical,20,5,0,,,,0,0,0,0,5,0,0
+primary,pos,T-all,bounded,8,Face ROI,historical,20,5,4,53.850842375,86.1744481677708,-32.323605792770806,0,0,0,0,1,0,0
+primary,pos,T-new,equal,8,V1,historical,20,5,0,,,,0,0,0,0,5,0,0
+primary,pos,T-new,equal,8,Face ROI,historical,20,5,4,66.150842375,86.1744481677708,-20.0236057927708,0,0,0,0,1,0,0
+primary,pos,T-new,bounded,8,V1,historical,20,5,0,,,,0,0,0,0,5,0,0
+primary,pos,T-new,bounded,8,Face ROI,historical,20,5,4,66.00084237499999,86.1744481677708,-20.173605792770804,0,0,0,0,1,0,0
+primary,pos,V1,historical,20,Face ROI,historical,20,5,0,,,,0,0,0,0,0,4,1
+primary,chrom,T-new,equal,8,T-long,equal,8,5,5,61.3595109,49.8395109,11.52,0,0,0,0,0,0,0
+primary,chrom,T-new,equal,8,T-all,equal,8,5,5,61.3595109,48.399510899999996,12.959999999999999,0,0,0,0,0,0,0
+primary,chrom,T-long,equal,8,T20,equal,20,5,5,49.8395109,42.6395109,7.199999999999998,0,0,0,0,0,0,0
+primary,chrom,T-new,bounded,8,T-long,bounded,8,5,5,61.5995109,49.7195109,11.879999999999995,0,0,0,0,0,0,0
+primary,chrom,T-new,bounded,8,T-all,bounded,8,5,5,61.5995109,48.399510899999996,13.2,0,0,0,0,0,0,0
+primary,chrom,T-long,bounded,8,T20,equal,20,5,5,49.7195109,42.6395109,7.080000000000003,0,0,0,0,0,0,0
+primary,chrom,T-long,bounded,8,T-long,equal,8,5,5,49.7195109,49.8395109,-0.11999999999999603,0,0,0,0,0,0,0
+primary,chrom,T-all,bounded,8,T-all,equal,8,5,5,48.399510899999996,48.399510899999996,0.0,0,0,0,0,0,0,0
+primary,chrom,T-new,bounded,8,T-new,equal,8,5,5,61.5995109,61.3595109,0.24000000000000057,0,0,0,0,0,0,0
+primary,chrom,T20,equal,20,V1,historical,20,5,1,57.875836192499996,57.8908802263983,-0.015044033898305997,0,0,0,0,4,0,0
+primary,chrom,T20,equal,20,Face ROI,historical,20,5,3,58.468068249999995,107.49258445338982,-49.02451620338983,0,0,0,0,2,0,0
+primary,chrom,T-long,equal,8,V1,historical,20,5,1,66.8758361925,57.8908802263983,8.984955966101701,0,0,0,0,4,0,0
+primary,chrom,T-long,equal,8,Face ROI,historical,20,5,3,67.86806825,107.49258445338982,-39.624516203389824,0,0,0,0,2,0,0
+primary,chrom,T-long,bounded,8,V1,historical,20,5,1,66.8758361925,57.8908802263983,8.984955966101701,0,0,0,0,4,0,0
+primary,chrom,T-long,bounded,8,Face ROI,historical,20,5,3,67.86806825,107.49258445338982,-39.624516203389824,0,0,0,0,2,0,0
+primary,chrom,T-all,equal,8,V1,historical,20,5,1,66.8758361925,57.8908802263983,8.984955966101701,0,0,0,0,4,0,0
+primary,chrom,T-all,equal,8,Face ROI,historical,20,5,3,67.86806825,107.49258445338982,-39.624516203389824,0,0,0,0,2,0,0
+primary,chrom,T-all,bounded,8,V1,historical,20,5,1,66.8758361925,57.8908802263983,8.984955966101701,0,0,0,0,4,0,0
+primary,chrom,T-all,bounded,8,Face ROI,historical,20,5,3,67.86806825,107.49258445338982,-39.624516203389824,0,0,0,0,2,0,0
+primary,chrom,T-new,equal,8,V1,historical,20,5,1,126.8758361925,57.8908802263983,68.9849559661017,0,0,0,0,4,0,0
+primary,chrom,T-new,equal,8,Face ROI,historical,20,5,3,86.86806825,107.49258445338982,-20.624516203389827,0,0,0,0,2,0,0
+primary,chrom,T-new,bounded,8,V1,historical,20,5,1,126.8758361925,57.8908802263983,68.9849559661017,0,0,0,0,4,0,0
+primary,chrom,T-new,bounded,8,Face ROI,historical,20,5,3,87.26806825,107.49258445338982,-20.22451620338983,0,0,0,0,2,0,0
+primary,chrom,V1,historical,20,Face ROI,historical,20,5,1,57.8908802263983,108.90035239588983,-51.009472169491524,0,0,0,0,0,2,2
+secondary,pos,T-new,equal,8,T-long,equal,8,5,5,48.2294581,42.2294581,6.0,0,0,0,0,0,0,0
+secondary,pos,T-new,equal,8,T-all,equal,8,5,5,48.2294581,45.2294581,3.0,0,0,0,0,0,0,0
+secondary,pos,T-long,equal,8,T20,equal,20,5,5,42.2294581,36.6976722,5.531785900000004,0,1,0,0,0,0,0
+secondary,pos,T-new,bounded,8,T-long,bounded,8,5,5,63.1094581,42.2294581,20.880000000000003,0,0,0,0,0,0,0
+secondary,pos,T-new,bounded,8,T-all,bounded,8,5,5,63.1094581,45.2294581,17.880000000000003,0,0,0,0,0,0,0
+secondary,pos,T-long,bounded,8,T20,equal,20,5,5,42.2294581,36.6976722,5.531785900000004,0,1,0,0,0,0,0
+secondary,pos,T-long,bounded,8,T-long,equal,8,5,5,42.2294581,42.2294581,0.0,0,0,0,0,0,0,0
+secondary,pos,T-all,bounded,8,T-all,equal,8,5,5,45.2294581,45.2294581,0.0,0,0,0,0,0,0,0
+secondary,pos,T-new,bounded,8,T-new,equal,8,5,5,63.1094581,48.2294581,14.88,0,0,0,0,0,0,0
+secondary,pos,T20,equal,20,V1,historical,20,5,0,,,,0,0,1,0,5,0,0
+secondary,pos,T20,equal,20,Face ROI,historical,20,5,3,45.284129602499995,82.30790289063559,-37.023773288135594,1,0,0,0,2,0,0
+secondary,pos,T-long,equal,8,V1,historical,20,5,0,,,,0,0,0,0,5,0,0
+secondary,pos,T-long,equal,8,Face ROI,historical,20,5,3,48.503772769166666,82.30790289063559,-33.80413012146893,0,0,0,0,2,0,0
+secondary,pos,T-long,bounded,8,V1,historical,20,5,0,,,,0,0,0,0,5,0,0
+secondary,pos,T-long,bounded,8,Face ROI,historical,20,5,3,48.503772769166666,82.30790289063559,-33.80413012146893,0,0,0,0,2,0,0
+secondary,pos,T-all,equal,8,V1,historical,20,5,0,,,,0,0,0,0,5,0,0
+secondary,pos,T-all,equal,8,Face ROI,historical,20,5,3,53.503772769166666,82.30790289063559,-28.80413012146893,0,0,0,0,2,0,0
+secondary,pos,T-all,bounded,8,V1,historical,20,5,0,,,,0,0,0,0,5,0,0
+secondary,pos,T-all,bounded,8,Face ROI,historical,20,5,3,53.503772769166666,82.30790289063559,-28.80413012146893,0,0,0,0,2,0,0
+secondary,pos,T-new,equal,8,V1,historical,20,5,0,,,,0,0,0,0,5,0,0
+secondary,pos,T-new,equal,8,Face ROI,historical,20,5,3,53.503772769166666,82.30790289063559,-28.80413012146893,0,0,0,0,2,0,0
+secondary,pos,T-new,bounded,8,V1,historical,20,5,0,,,,0,0,0,0,5,0,0
+secondary,pos,T-new,bounded,8,Face ROI,historical,20,5,3,78.30377276916667,82.30790289063559,-4.004130121468928,0,0,0,0,2,0,0
+secondary,pos,V1,historical,20,Face ROI,historical,20,5,0,,,,0,0,0,0,0,3,2
+secondary,chrom,T-new,equal,8,T-long,equal,8,5,5,51.229458099999995,45.2294581,5.999999999999998,0,0,0,0,0,0,0
+secondary,chrom,T-new,equal,8,T-all,equal,8,5,5,51.229458099999995,46.069458100000006,5.159999999999995,0,0,0,0,0,0,0
+secondary,chrom,T-long,equal,8,T20,equal,20,5,5,45.2294581,49.6694581,-4.44,0,0,0,0,0,0,0
+secondary,chrom,T-new,bounded,8,T-long,bounded,8,5,5,51.229458099999995,46.6694581,4.559999999999998,0,0,0,0,0,0,0
+secondary,chrom,T-new,bounded,8,T-all,bounded,8,5,5,51.229458099999995,46.069458100000006,5.159999999999995,0,0,0,0,0,0,0
+secondary,chrom,T-long,bounded,8,T20,equal,20,5,5,46.6694581,49.6694581,-3.0,0,0,0,0,0,0,0
+secondary,chrom,T-long,bounded,8,T-long,equal,8,5,5,46.6694581,45.2294581,1.4400000000000006,0,0,0,0,0,0,0
+secondary,chrom,T-all,bounded,8,T-all,equal,8,5,5,46.069458100000006,46.069458100000006,0.0,0,0,0,0,0,0,0
+secondary,chrom,T-new,bounded,8,T-new,equal,8,5,5,51.229458099999995,51.229458099999995,0.0,0,0,0,0,0,0,0
+secondary,chrom,T20,equal,20,V1,historical,20,5,2,67.89166372125,58.905314789046614,8.986348932203384,0,0,0,0,3,0,0
+secondary,chrom,T20,equal,20,Face ROI,historical,20,5,3,56.903772769166665,81.30771716182203,-24.403944392655365,0,0,0,0,2,0,0
+secondary,chrom,T-long,equal,8,V1,historical,20,5,2,67.89166372125,58.905314789046614,8.986348932203384,0,0,0,0,3,0,0
+secondary,chrom,T-long,equal,8,Face ROI,historical,20,5,3,50.903772769166665,81.30771716182203,-30.403944392655365,0,0,0,0,2,0,0
+secondary,chrom,T-long,bounded,8,V1,historical,20,5,2,71.49166372125,58.905314789046614,12.586348932203386,0,0,0,0,3,0,0
+secondary,chrom,T-long,bounded,8,Face ROI,historical,20,5,3,50.903772769166665,81.30771716182203,-30.403944392655365,0,0,0,0,2,0,0
+secondary,chrom,T-all,equal,8,V1,historical,20,5,2,67.59166372125,58.905314789046614,8.686348932203387,0,0,0,0,3,0,0
+secondary,chrom,T-all,equal,8,Face ROI,historical,20,5,3,50.903772769166665,81.30771716182203,-30.403944392655365,0,0,0,0,2,0,0
+secondary,chrom,T-all,bounded,8,V1,historical,20,5,2,67.59166372125,58.905314789046614,8.686348932203387,0,0,0,0,3,0,0
+secondary,chrom,T-all,bounded,8,Face ROI,historical,20,5,3,50.903772769166665,81.30771716182203,-30.403944392655365,0,0,0,0,2,0,0
+secondary,chrom,T-new,equal,8,V1,historical,20,5,2,86.79166372124999,58.905314789046614,27.886348932203383,0,0,0,0,3,0,0
+secondary,chrom,T-new,equal,8,Face ROI,historical,20,5,3,50.903772769166665,81.30771716182203,-30.40394439265537,0,0,0,0,2,0,0
+secondary,chrom,T-new,bounded,8,V1,historical,20,5,2,86.79166372124999,58.905314789046614,27.886348932203383,0,0,0,0,3,0,0
+secondary,chrom,T-new,bounded,8,Face ROI,historical,20,5,3,50.903772769166665,81.30771716182203,-30.40394439265537,0,0,0,0,2,0,0
+secondary,chrom,V1,historical,20,Face ROI,historical,20,5,1,54.87887247881356,126.89224495338982,-72.01337247457626,0,0,0,0,1,2,1

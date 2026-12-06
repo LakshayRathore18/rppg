@@ -1,0 +1,86 @@
+{
+  "stage": "12B",
+  "authorization": "inventory, freeze, implementation, tests and bounded smoke",
+  "grid_anchors": {
+    "primary": 0.0,
+    "secondary": 1.0
+  },
+  "window_seconds": 20,
+  "stride_seconds": 10,
+  "right_endpoint_required": true,
+  "window_membership": "Exact decoder and nominal agreement, half-open",
+  "secondary_rationale": "Fixed 1 second chosen before Stage 12 predictions to avoid the initial CHROM zero endpoint",
+  "conditions": {
+    "clean": {},
+    "translation": {
+      "dx_pixels": 12,
+      "dx_hz": 0.35,
+      "dy_pixels": 8,
+      "dy_hz": 0.23
+    },
+    "illumination": {
+      "amplitude": 0.15,
+      "hz": 0.3
+    },
+    "periodic_lighting": {
+      "amplitude": 0.05,
+      "hz": 1.2
+    },
+    "occlusion": {
+      "x": [
+        0.38,
+        0.62
+      ],
+      "y": [
+        0.32,
+        0.57
+      ],
+      "seconds": [
+        7,
+        12
+      ],
+      "gray": 128
+    }
+  },
+  "transform_clock": "MSMF decoder elapsed seconds from first decoded frame",
+  "rounding": "Illumination clip then numpy.rint ties to even. Rectangle uses ceil at both normalized bounds.",
+  "translation_border": "OpenCV INTER_LINEAR with BORDER_REFLECT_101",
+  "smoke": {
+    "conditions": [
+      "clean",
+      "translation"
+    ],
+    "input": "development",
+    "frames_each": 30,
+    "permitted_hr_windows": 0,
+    "backend": "cpu_stage3"
+  },
+  "first_stress": {
+    "conditions": [
+      "clean",
+      "translation"
+    ],
+    "frames_each": 650,
+    "context": "Both conditions use identical decoded prefix and extraction context",
+    "intended_secondary_window": [
+      1,
+      21
+    ],
+    "tracking_fresh": true
+  },
+  "comparison": "Native coverage then exact valid-prediction and valid-reference intersections",
+  "aggregation": "Per recording first. Unweighted recording and subject means within each condition/grid/pipeline.",
+  "sample_coverage": "Valid samples / expected samples, separately from resolved windows / planned windows",
+  "reference": "Stage 10 exact time-weighted reported HR. Hash access only before prediction freeze.",
+  "reference_alignment": "Documented shared zero or development-only Assumption A. No shift fitting.",
+  "non_independence": "Overlapping windows and synthetic variants stay in the original recording cluster",
+  "approvals": {
+    "12B": "One documented independent local pilot with explicit approval",
+    "12C": "One 650-frame clean/translation pair with explicit approval"
+  },
+  "recording": "recording_02",
+  "assumptions": {
+    "primary_reference": "Unavailable without verified acquisition synchronization",
+    "conditional_sensitivity": "If both clocks start at zero and files are compatible, reuse the original Stage 10 exact time-weighted rule under an unverified nominal zero origin. No shift fitting."
+  }
+}

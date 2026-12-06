@@ -1,0 +1,9 @@
+{
+  "dataset_reads": [
+    "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_04_placeholder\\ground_truth.txt",
+    "C:\\CODING\\rppg_btp\\datasets\\UBFC_new\\subject_04_placeholder\\vid.avi"
+  ],
+  "denied": [],
+  "video_access": "SHA-256 only, no decode",
+  "other_recordings_opened": 0
+}

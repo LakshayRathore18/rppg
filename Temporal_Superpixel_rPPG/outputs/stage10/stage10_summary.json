@@ -1,0 +1,375 @@
+{
+  "stage": 10,
+  "command": "..\\.venv-cuda\\Scripts\\python.exe stage10.py --ground-truth ..\\ground_truth.txt --test-results C:\\Users\\Lakshay\\AppData\\Local\\Temp\\rppg_stage10_regression_and_smoke.txt",
+  "source": {
+    "source": "stage4",
+    "run": "original_cpu_stage3",
+    "stream": "full_region"
+  },
+  "source_counts": {
+    "observations": 204781,
+    "ids": 12270,
+    "frames": 1368,
+    "candidate_coverage": {
+      "pos": 150644,
+      "chrom": 146940,
+      "joint": 146940
+    }
+  },
+  "fps": 29.609362,
+  "policies": {
+    "version": "stage10-conditional-reported-hr-v1",
+    "assumption": "A_shared_zero_origin_unverified",
+    "assumption_detail": "Reference seconds and video seconds share a nominal zero origin. Physical synchronization and same-subject provenance are unverified.",
+    "reference_provenance": {
+      "path": "C:/CODING/rppg_btp/ground_truth.txt",
+      "stage1_path": "C:/CODING/rppg_btp/ground_truth.txt",
+      "same_path": true,
+      "sha256_matches_stage1": true,
+      "same_subject_and_recording": "assumed_from_supplied_pair_unverified"
+    },
+    "reference_timestamp_units": "seconds",
+    "max_interpolation_support_gap_seconds": 0.25,
+    "primary": "Average duplicate HR at exactly equal timestamps; linear boundary limits and trapezoidal integral",
+    "a1": "Arithmetic mean of finite original HR in timestamp half-open membership, retaining duplicate values",
+    "a2": "Arithmetic mean of finite original HR at exact video frame indices when counts agree; correspondence unverified",
+    "metrics": "Per-method native coverage and matched paired coverage; signed error = prediction minus reference",
+    "missingness": "Preserve earlier abstentions and leave error fields blank when prediction or reference is unavailable",
+    "waveforms": "Display original PPG and frozen fused samples on their own timestamp grids; independent z scores only",
+    "disabled": [
+      "lag/polarity fitting",
+      "reference PPG spectral comparison",
+      "uniform-weight errors",
+      "inferential statistics"
+    ],
+    "windows": [
+      {
+        "index": 0,
+        "start": 0.0,
+        "end": 20.0,
+        "first_frame": 0,
+        "stop_frame": 593
+      },
+      {
+        "index": 1,
+        "start": 10.0,
+        "end": 30.0,
+        "first_frame": 297,
+        "stop_frame": 889
+      },
+      {
+        "index": 2,
+        "start": 20.0,
+        "end": 40.0,
+        "first_frame": 593,
+        "stop_frame": 1185
+      }
+    ],
+    "common_window_indices": [
+      1,
+      2
+    ],
+    "input_sha256": {
+      "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/stage8_config.json": "58862c9b9d1445ab873513a895464ba7e6255b5c2a51a99b01372dda1b87ce60",
+      "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/fusion_window_summary.csv": "0ec99e19d8081a764a383199f0576432902b6f7ce47b4c75f42e1df865b73e4d",
+      "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/fused_window_signals.csv.gz": "a2cf1cf9e7a661ba963a7ea463b14064cf7852e06f91bf1e30497447a77ea30e",
+      "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/fused_timeline.csv": "e8700704ba416bab6270472bed15ad36768ac8012e2995524cb058ac9226eb13",
+      "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/window_spectral_metrics.csv": "e12140330a84cb736580ff4abee34367b970ad905bd8af34ed563a1172e559a5",
+      "outputs/stage8/stage8_summary.json": "d885a663e59571551eed827ffb0814a054c3ea7de94ebdb283f081224b74ffe5",
+      "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage9/stage9_config.json": "d7063d2cd0660e00a237410f30e71845b7707814f511ab56aeb5747c76a47bc7",
+      "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage9/heart_rate_windows.csv": "9448c915b6ee53f17aed078dda1089f2b47ae3df097c963408fec6512ac85c1a",
+      "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage9/heart_rate_paired_comparison.csv": "fdbc037f0dc8a5ab141546f8f2700bc3c76955aefd23fc79b5504c9fbfeb9376",
+      "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage9/heart_rate_summary.json": "4417f0445e8a73b407b9781fb3e7ba1fad9d96b19d30d34c7964efa5f16cc819",
+      "C:/CODING/rppg_btp/ground_truth.txt": "6ec2611db62dbfc3d8f5941e82a60c16cc4e88b46fb517ca27870bc64c917d70",
+      "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage1/metadata_summary.json": "842db9771e8f8c845423793759b52a31e0d70c09864a837d481c6637fcc77317",
+      "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage1/stage1_verification_report.md": "ef17c170a2e24f60a5de47da7749cfd2c90f6c9591f34e5956298ecad963c114"
+    }
+  },
+  "config_sha256": "7da9dfc8517c8b94444125998b2cd4cfafd6f18213fcd4ecac77ac973c88dd55",
+  "tests": {
+    "regression_count": 117,
+    "regression_seconds": 15.165,
+    "smoke_seconds": 0.003
+  },
+  "runtime_seconds": {
+    "handoff_and_input_identity": 1.137505599996075,
+    "reference_parsing_and_window_integration": 0.07208529999479651,
+    "evaluation": 0.000679899996612221,
+    "export": 0.010547900019446388,
+    "plotting": 2.907311299990397,
+    "validation": 0.13865580002311617,
+    "overall_before_reports": 4.266806800005725
+  },
+  "input_sha256": {
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/stage8_config.json": "58862c9b9d1445ab873513a895464ba7e6255b5c2a51a99b01372dda1b87ce60",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/fusion_window_summary.csv": "0ec99e19d8081a764a383199f0576432902b6f7ce47b4c75f42e1df865b73e4d",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/fused_window_signals.csv.gz": "a2cf1cf9e7a661ba963a7ea463b14064cf7852e06f91bf1e30497447a77ea30e",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/fused_timeline.csv": "e8700704ba416bab6270472bed15ad36768ac8012e2995524cb058ac9226eb13",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/window_spectral_metrics.csv": "e12140330a84cb736580ff4abee34367b970ad905bd8af34ed563a1172e559a5",
+    "outputs/stage8/stage8_summary.json": "d885a663e59571551eed827ffb0814a054c3ea7de94ebdb283f081224b74ffe5",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage9/stage9_config.json": "d7063d2cd0660e00a237410f30e71845b7707814f511ab56aeb5747c76a47bc7",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage9/heart_rate_windows.csv": "9448c915b6ee53f17aed078dda1089f2b47ae3df097c963408fec6512ac85c1a",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage9/heart_rate_paired_comparison.csv": "fdbc037f0dc8a5ab141546f8f2700bc3c76955aefd23fc79b5504c9fbfeb9376",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage9/heart_rate_summary.json": "4417f0445e8a73b407b9781fb3e7ba1fad9d96b19d30d34c7964efa5f16cc819",
+    "C:/CODING/rppg_btp/ground_truth.txt": "6ec2611db62dbfc3d8f5941e82a60c16cc4e88b46fb517ca27870bc64c917d70",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage1/metadata_summary.json": "842db9771e8f8c845423793759b52a31e0d70c09864a837d481c6637fcc77317",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage1/stage1_verification_report.md": "ef17c170a2e24f60a5de47da7749cfd2c90f6c9591f34e5956298ecad963c114"
+  },
+  "window_rows": 12,
+  "estimation_statuses": {
+    "valid_estimate": 5,
+    "algorithmically_unavailable": 3,
+    "selection_rejected": 4
+  },
+  "native_and_paired_coverage": {
+    "pos/native": {
+      "planned_windows": 3,
+      "prediction_available": 2,
+      "reference_available": 3,
+      "algorithmically_unavailable": 0,
+      "selection_rejected": 1,
+      "fusion_rejected": 0,
+      "unresolved_spectrum": 0,
+      "evaluable_windows": 2,
+      "inference_status": "insufficient_data_single_recording"
+    },
+    "pos/paired": {
+      "planned_windows": 3,
+      "prediction_available": 1,
+      "reference_available": 3,
+      "algorithmically_unavailable": 1,
+      "selection_rejected": 1,
+      "fusion_rejected": 0,
+      "unresolved_spectrum": 0,
+      "evaluable_windows": 1,
+      "inference_status": "insufficient_data_single_recording"
+    },
+    "chrom/native": {
+      "planned_windows": 3,
+      "prediction_available": 1,
+      "reference_available": 3,
+      "algorithmically_unavailable": 1,
+      "selection_rejected": 1,
+      "fusion_rejected": 0,
+      "unresolved_spectrum": 0,
+      "evaluable_windows": 1,
+      "inference_status": "insufficient_data_single_recording"
+    },
+    "chrom/paired": {
+      "planned_windows": 3,
+      "prediction_available": 1,
+      "reference_available": 3,
+      "algorithmically_unavailable": 1,
+      "selection_rejected": 1,
+      "fusion_rejected": 0,
+      "unresolved_spectrum": 0,
+      "evaluable_windows": 1,
+      "inference_status": "insufficient_data_single_recording"
+    }
+  },
+  "common_planned_windows": 2,
+  "common_evaluable_windows": 1,
+  "metrics": [
+    {
+      "method": "pos",
+      "population": "native",
+      "scope": "all_planned",
+      "planned_windows": 3,
+      "prediction_available": 2,
+      "reference_available": 3,
+      "algorithmically_unavailable": 0,
+      "selection_rejected": 1,
+      "fusion_rejected": 0,
+      "unresolved_spectrum": 0,
+      "evaluable_windows": 2,
+      "mae_bpm": 7.495836340851589,
+      "rmse_bpm": 9.605685856308568,
+      "signed_bias_bpm": -7.495836340851589,
+      "inference_status": "insufficient_data_single_recording"
+    },
+    {
+      "method": "pos",
+      "population": "native",
+      "scope": "common_planned",
+      "planned_windows": 2,
+      "prediction_available": 1,
+      "reference_available": 2,
+      "algorithmically_unavailable": 0,
+      "selection_rejected": 1,
+      "fusion_rejected": 0,
+      "unresolved_spectrum": 0,
+      "evaluable_windows": 1,
+      "mae_bpm": 1.4890369999999962,
+      "rmse_bpm": 1.4890369999999962,
+      "signed_bias_bpm": -1.4890369999999962,
+      "inference_status": "insufficient_data_single_recording"
+    },
+    {
+      "method": "pos",
+      "population": "paired",
+      "scope": "matched_common",
+      "planned_windows": 2,
+      "prediction_available": 1,
+      "reference_available": 2,
+      "algorithmically_unavailable": 0,
+      "selection_rejected": 1,
+      "fusion_rejected": 0,
+      "unresolved_spectrum": 0,
+      "evaluable_windows": 1,
+      "mae_bpm": 1.4890369999999962,
+      "rmse_bpm": 1.4890369999999962,
+      "signed_bias_bpm": -1.4890369999999962,
+      "inference_status": "insufficient_data_single_recording"
+    },
+    {
+      "method": "chrom",
+      "population": "native",
+      "scope": "all_planned",
+      "planned_windows": 3,
+      "prediction_available": 1,
+      "reference_available": 3,
+      "algorithmically_unavailable": 1,
+      "selection_rejected": 1,
+      "fusion_rejected": 0,
+      "unresolved_spectrum": 0,
+      "evaluable_windows": 1,
+      "mae_bpm": 37.50042321621622,
+      "rmse_bpm": 37.50042321621622,
+      "signed_bias_bpm": -37.50042321621622,
+      "inference_status": "insufficient_data_single_recording"
+    },
+    {
+      "method": "chrom",
+      "population": "native",
+      "scope": "common_planned",
+      "planned_windows": 2,
+      "prediction_available": 1,
+      "reference_available": 2,
+      "algorithmically_unavailable": 0,
+      "selection_rejected": 1,
+      "fusion_rejected": 0,
+      "unresolved_spectrum": 0,
+      "evaluable_windows": 1,
+      "mae_bpm": 37.50042321621622,
+      "rmse_bpm": 37.50042321621622,
+      "signed_bias_bpm": -37.50042321621622,
+      "inference_status": "insufficient_data_single_recording"
+    },
+    {
+      "method": "chrom",
+      "population": "paired",
+      "scope": "matched_common",
+      "planned_windows": 2,
+      "prediction_available": 1,
+      "reference_available": 2,
+      "algorithmically_unavailable": 0,
+      "selection_rejected": 1,
+      "fusion_rejected": 0,
+      "unresolved_spectrum": 0,
+      "evaluable_windows": 1,
+      "mae_bpm": 37.50042321621622,
+      "rmse_bpm": 37.50042321621622,
+      "signed_bias_bpm": -37.50042321621622,
+      "inference_status": "insufficient_data_single_recording"
+    }
+  ],
+  "paired_comparison": [
+    {
+      "window_index": 1,
+      "start_seconds": 10.0,
+      "end_seconds": 30.0,
+      "population": "paired",
+      "reference_primary_bpm": 111.01415525,
+      "reference_status": "available",
+      "reference_reason": "",
+      "matched_evaluable": false,
+      "alignment_assumption": "A_shared_zero_origin_unverified",
+      "pos_predicted_bpm": null,
+      "pos_estimate_status": "selection_rejected",
+      "pos_estimate_reason": "no_group_with_minimum_distinct_ids",
+      "pos_signed_error_bpm": null,
+      "pos_absolute_error_bpm": null,
+      "chrom_predicted_bpm": null,
+      "chrom_estimate_status": "selection_rejected",
+      "chrom_estimate_reason": "insufficient_disjoint_dominance|ambiguous_competing_groups",
+      "chrom_signed_error_bpm": null,
+      "chrom_absolute_error_bpm": null,
+      "pos_minus_chrom_absolute_error_bpm": null
+    },
+    {
+      "window_index": 2,
+      "start_seconds": 20.0,
+      "end_seconds": 40.0,
+      "population": "paired",
+      "reference_primary_bpm": 112.5241445,
+      "reference_status": "available",
+      "reference_reason": "",
+      "matched_evaluable": true,
+      "alignment_assumption": "A_shared_zero_origin_unverified",
+      "pos_predicted_bpm": 111.03510750000001,
+      "pos_estimate_status": "valid_estimate",
+      "pos_estimate_reason": null,
+      "pos_signed_error_bpm": -1.4890369999999962,
+      "pos_absolute_error_bpm": 1.4890369999999962,
+      "chrom_predicted_bpm": 75.02372128378379,
+      "chrom_estimate_status": "valid_estimate",
+      "chrom_estimate_reason": null,
+      "chrom_signed_error_bpm": -37.50042321621622,
+      "chrom_absolute_error_bpm": 37.50042321621622,
+      "pos_minus_chrom_absolute_error_bpm": -36.01138621621622
+    }
+  ],
+  "dropped_windows": [
+    {
+      "index": 3,
+      "start_seconds": 30.0,
+      "end_seconds": 50.0,
+      "reason": "incomplete_timeline"
+    },
+    {
+      "index": 4,
+      "start_seconds": 40.0,
+      "end_seconds": 60.0,
+      "reason": "incomplete_timeline"
+    }
+  ],
+  "trailing_video": {
+    "first_frame": 1185,
+    "last_frame": 1367,
+    "frames": 183
+  },
+  "limitations": [
+    "One recording and one common evaluable window",
+    "Physical synchronization unverified",
+    "Same-subject provenance assumed",
+    "Possible CHROM background and tracking drift",
+    "Exploratory HR errors have no general accuracy or physiological validity claim"
+  ],
+  "output_sha256": {
+    "alignment_sensitivity.csv": "0b4e0a2b452ea184ca2c60e53057f7bfa5b6c11b2dfcd63e434beda0de407604",
+    "evaluation_metrics.csv": "2c9a1c4a19884cf6207f1c16e3cd7f4eba378aeab3bb1099da0f2476a6a60214",
+    "evaluation_windows.csv": "c066d8355263adf0722ccf0834d42ff01d3269cc04827da02d530ba57e62818e",
+    "paired_comparison.csv": "1553d9e4cb30c87d2fd447e2588fb28f62750fd079ca5fe9a7f0ced86feb7f70",
+    "plots/absolute_error.png": "8298f2356f48ab670cd475b8abc94ad0988c75abf09988df8f3de3dd7ce367f4",
+    "plots/coverage.png": "5dd1f53a452af7295874648134d6269425ec74a66bfdc43666afda0c34d027a7",
+    "plots/hr_comparison.png": "b01505f09660e0e744249eea42bdf97ec747f721e64275022ab8c48858b1be4e",
+    "plots/waveform_diagnostic.png": "09374b6ea05271d426f1dd86ae29ff73e351d5aea384cc155b5be060e5ad5f3a",
+    "reference_timing_diagnostics.json": "5161e4029d1c64c8a83e07608a1aa10ef3fcb17e0923fcf5a4b20cc859b87d12",
+    "reference_windows.csv": "4b92768ace659562300a191b939dc518a70d39e5b11be72cbc8bdf674258c179",
+    "stage10_config.json": "7da9dfc8517c8b94444125998b2cd4cfafd6f18213fcd4ecac77ac973c88dd55",
+    "stage10_verification_report.md": "fe7b8bea319551e063f8ce39fb52ef3c671be945c6a79d3fb751407878f66c42",
+    "test_results.txt": "f4a5bcd00c2ee649e5e0084772c8f84fa5a1e98320a27bff151074d1f635a14d"
+  },
+  "independent_audit": {
+    "reference_window_rows": 9,
+    "evaluation_rows": 12,
+    "metrics_rows": 6,
+    "paired_rows": 2,
+    "math": "Independent piecewise-linear antiderivative and raw sample mean",
+    "verified_hashes": [
+      "Stage 8",
+      "Stage 9",
+      "Stage 10"
+    ]
+  }
+}

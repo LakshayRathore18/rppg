@@ -1,0 +1,37 @@
+{
+  "stage": "13.7",
+  "status": "complete_for_review_with_blocked_execution",
+  "sections": {
+    "A_stage_13_6_audit": "complete",
+    "B_ibis_static_feasibility": "complete",
+    "B_ibis_build_and_smoke": "blocked_upstream_permission_and_unverified_toolchain",
+    "C_development_clip": "not_started_B_gate_unmet",
+    "D_independent_protocol": "complete",
+    "D_independent_validation": "awaiting_new_development_data"
+  },
+  "ibis_commit": "bc661af4a0b5edd8a6d60599f3e7cdcbd05ad5d6",
+  "license_endpoint_http_status": 404,
+  "audit": {
+    "historical_windows": 13,
+    "rates": 156,
+    "aggregate_cells": 48,
+    "matched_rows": 104,
+    "candidate_membership_rows": 103303,
+    "eight_second_tracklet_feature_rows": 11050,
+    "spatial_anchor_rows": 208,
+    "spatial_frame_anchor_checks": 12417,
+    "unique_verified_files": 513,
+    "before_after_identical": true
+  },
+  "recording_02_pos_eight_second_t_new": {
+    "primary": {"equal_mae_bpm": 40.11443535, "equal_within_5": 0, "bounded_mae_bpm": 13.77935655, "bounded_within_5": 3, "planned": 5},
+    "secondary": {"equal_mae_bpm": 21.671886292857142, "equal_within_5": 2, "bounded_mae_bpm": 6.13787539285714, "bounded_within_5": 4, "planned": 5}
+  },
+  "strict_error_available": false,
+  "held_out_inventory_only": ["recording_03", "recording_04"],
+  "new_prediction_runs": 0,
+  "ibis_build_attempts": 0,
+  "ibis_smoke_runs": 0,
+  "video_decodes": 0,
+  "runtime": "audit_runtime.json"
+}

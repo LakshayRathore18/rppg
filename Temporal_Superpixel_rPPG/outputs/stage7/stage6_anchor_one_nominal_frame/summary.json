@@ -1,0 +1,44 @@
+{
+  "anchor_seconds": 0.03377310189932495,
+  "first_decoder_sample_seconds": 0.0337731,
+  "first_nominal_sample_seconds": 0.03377310189932495,
+  "windows": [
+    {
+      "index": 1,
+      "start_seconds": 10.033773101899325,
+      "end_seconds": 30.033773101899325,
+      "pos": 79,
+      "chrom": 79,
+      "paired": 79
+    },
+    {
+      "index": 2,
+      "start_seconds": 20.033773101899325,
+      "end_seconds": 40.03377310189933,
+      "pos": 81,
+      "chrom": 81,
+      "paired": 81
+    }
+  ],
+  "dropped_windows": [
+    {
+      "index": 0,
+      "start_seconds": 0.03377310189932495,
+      "end_seconds": 20.033773101899325,
+      "reason": "clock_window_membership_disagreement"
+    },
+    {
+      "index": 3,
+      "start_seconds": 30.033773101899325,
+      "end_seconds": 50.03377310189933,
+      "reason": "incomplete_timeline"
+    },
+    {
+      "index": 4,
+      "start_seconds": 40.03377310189933,
+      "end_seconds": 60.03377310189933,
+      "reason": "incomplete_timeline"
+    }
+  ],
+  "first_window_common_restored": false
+}

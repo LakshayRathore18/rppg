@@ -1,0 +1,12 @@
+test_changed_labels_and_noise_floor (test_stable_pixel_support.StableSupportTests.test_changed_labels_and_noise_floor) ... ok
+test_constant_and_illumination_only (test_stable_pixel_support.StableSupportTests.test_constant_and_illumination_only) ... ok
+test_estimated_translation_on_textured_patch (test_stable_pixel_support.StableSupportTests.test_estimated_translation_on_textured_patch) ... ok
+test_invalid_points_never_reenter (test_stable_pixel_support.StableSupportTests.test_invalid_points_never_reenter) ... ok
+test_known_displacement_and_bilinear_sampling (test_stable_pixel_support.StableSupportTests.test_known_displacement_and_bilinear_sampling) ... ok
+test_moving_boundary_with_no_pulse (test_stable_pixel_support.StableSupportTests.test_moving_boundary_with_no_pulse) ... ok
+test_weak_pulse_in_translating_textured_material (test_stable_pixel_support.StableSupportTests.test_weak_pulse_in_translating_textured_material) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.326s
+
+OK

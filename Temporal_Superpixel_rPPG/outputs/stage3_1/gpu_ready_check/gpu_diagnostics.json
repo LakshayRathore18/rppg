@@ -1,0 +1,730 @@
+{
+  "status": "gpu_ready",
+  "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe",
+  "opencv": "5.1.0",
+  "numpy": "2.5.5",
+  "opencv_path": "C:\\CODING\\rppg_btp\\.venv-cuda\\Lib\\site-packages\\cv2\\__init__.py",
+  "build_information": "\nGeneral configuration for OpenCV 5.1.0 =====================================\n  Version control:               unknown\n\n  Extra modules:\n    Location (extra):            C:/CODING/rppg_btp/.cuda-build/opencv_contrib/modules\n    Version control (extra):     unknown\n\n  Platform:\n    Timestamp:                   2026-11-30T16:36:41Z\n    Host:                        Windows 10.0.26300 AMD64\n    CMake:                       3.31.10\n    CMake generator:             Ninja\n    CMake build tool:            C:/CODING/rppg_btp/.venv-cuda/Scripts/ninja.exe\n    MSVC:                        1939\n    Configuration:               Release\n    Algorithm Hint:              ALGO_HINT_ACCURATE\n\n  CPU/HW features:\n    Baseline:                    SSE SSE2 SSE3\n      requested:                 SSE3\n    Dispatched code generation:  SSE4_1 SSE4_2 AVX FP16 AVX2 AVX512_SKX AVX512_CLX\n      requested:                 SSE4_1 SSE4_2 AVX FP16 AVX2 AVX_VNNI AVX512_SKX AVX512_CLX\n      SSE4_1 (19 files):         + SSSE3 SSE4_1\n      SSE4_2 (1 files):          + SSSE3 SSE4_1 POPCNT SSE4_2\n      AVX (5 files):             + SSSE3 SSE4_1 POPCNT SSE4_2 AVX\n      FP16 (0 files):            + SSSE3 SSE4_1 POPCNT SSE4_2 AVX FP16\n      AVX2 (37 files):           + SSSE3 SSE4_1 POPCNT SSE4_2 AVX FP16 AVX2 FMA3\n      AVX512_SKX (16 files):     + SSSE3 SSE4_1 POPCNT SSE4_2 AVX FP16 AVX2 FMA3 AVX_512F AVX512_COMMON AVX512_SKX\n      AVX512_CLX (0 files):      + SSSE3 SSE4_1 POPCNT SSE4_2 AVX FP16 AVX2 FMA3 AVX_512F AVX512_COMMON AVX512_SKX AVX512_CLX\n\n  C/C++:\n    Built as dynamic libs?:      YES\n    C++ standard:                17\n    C++ Compiler:                C:/CODING/rppg_btp/.cuda-build/compiler/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/cl.exe  (ver 19.39.33523.0)\n    C++ flags (Release):         /DWIN32 /D_WINDOWS /W4 /GR  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /fp:precise /FS    /EHa /wd4127 /wd4251 /wd4324 /wd4275 /wd4512 /wd4589 /wd4819  /O2 /Ob2 /DNDEBUG \n    C++ flags (Debug):           /DWIN32 /D_WINDOWS /W4 /GR  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /fp:precise /FS    /EHa /wd4127 /wd4251 /wd4324 /wd4275 /wd4512 /wd4589 /wd4819  /Zi /Ob0 /Od /RTC1 \n    C Compiler:                  C:/CODING/rppg_btp/.cuda-build/compiler/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/cl.exe\n    C flags (Release):           /DWIN32 /D_WINDOWS /W3  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /fp:precise /FS      /O2 /Ob2 /DNDEBUG \n    C flags (Debug):             /DWIN32 /D_WINDOWS /W3  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /fp:precise /FS    /Zi /Ob0 /Od /RTC1 \n    Linker flags (Release):      /machine:x64  /INCREMENTAL:NO \n    Linker flags (Debug):        /machine:x64  /debug /INCREMENTAL \n    ccache:                      NO\n    Precompiled headers:         NO\n    Extra dependencies:          cudart_static.lib nppc.lib nppial.lib nppicc.lib nppidei.lib nppif.lib nppig.lib nppim.lib nppist.lib nppisu.lib nppitc.lib npps.lib cublas.lib cufft.lib -LIBPATH:\"C:/CODING/rppg_btp/.cuda-build/toolkit/Library/lib/x64\"\n    3rdparty dependencies:\n\n  OpenCV modules:\n    To be built:                 core cudaarithm cudafeatures2d cudafilters cudaimgproc cudaoptflow cudawarping cudev features flann geometry imgcodecs imgproc optflow python3 stereo video videoio ximgproc\n    Disabled:                    bgsegm bioinspired calib ccalib cudabgsegm cudacodec cudalegacy cudaobjdetect cudastereo datasets dnn dnn_objdetect dnn_superres dpm face fuzzy gapi hfs highgui img_hash intensity_transform java_bindings_generator js_bindings_generator line_descriptor ml objc_bindings_generator objdetect phase_unwrapping photo plot ptcloud python_tests quality rapid reg rgbd saliency shape signal stitching structured_light superres surface_matching text tracking videostab wechat_qrcode world xfeatures2d xobjdetect xphoto xstereo\n    Disabled by dependency:      -\n    Unavailable:                 alphamat cannops cvv fastcv freetype hdf java julia matlab ovis sfm ts viz\n    Applications:                apps\n    Documentation:               NO\n    Non-free algorithms:         NO\n\n  Windows RT support:            NO\n\n  GUI: \n    Win32 UI:                    YES\n    VTK support:                 NO\n    Built-in fonts:              sans\n\n  Media I/O: \n    ZLib:                        build (ver 1.3.2)\n    JPEG:                        build-libjpeg-turbo (ver 3.1.2-70)\n      SIMD Support Request:      YES\n      SIMD Support:              NO\n    WEBP:                        build (ver decoder: 0x0210, encoder: 0x0210, demux: 0x0107)\n    AVIF:                        NO\n    PNG:                         build (ver 1.6.57)\n      SIMD Support Request:      YES\n      SIMD Support:              YES (Intel SSE)\n      Metadata Support:          EXIF XMP ICC cICP\n    TIFF:                        build (ver 42 - 4.7.2)\n    JPEG 2000:                   build (ver 2.5.4)\n    OpenEXR:                     NO\n    GIF:                         YES\n    HDR:                         YES\n    SUNRASTER:                   YES\n    PXM:                         YES\n    PFM:                         YES\n\n  Video I/O:\n    FFMPEG:                      YES (prebuilt binaries)\n      avcodec:                   YES (63.1.102)\n      avformat:                  YES (63.1.102)\n      avutil:                    YES (61.1.102)\n      swscale:                   YES (10.1.102)\n      avdevice:                  NO\n    GStreamer:                   NO\n    DirectShow:                  YES\n    Media Foundation:            YES\n      DXVA:                      YES\n    Orbbec:                      YES\n\n  Parallel framework:            Concurrency\n\n  Trace:                         YES (with Intel ITT(3.25.4))\n\n  Other third-party libraries:\n    HarfBuzz:                    build (14.2.1)\n    Intel IPP:                   2026.1.0 [2026.1.0]\n           at:                   C:/CODING/rppg_btp/.cuda-build/opencv-build-msvc/3rdparty/ippicv/ippicv_win/icv\n    Intel IPP IW:                sources (2026.1.0)\n              at:                C:/CODING/rppg_btp/.cuda-build/opencv-build-msvc/3rdparty/ippicv/ippicv_win/iw\n    Lapack:                      YES (Built-In libclapack)\n    Eigen:                       NO\n    Custom HAL:                  YES (ipp (ver 0.0.1))\n    Protobuf:                    build (3.19.1)\n    Flatbuffers:                 builtin/3rdparty (25.9.23)\n\n  NVIDIA CUDA:                   YES (ver 13.0, CUFFT CUBLAS)\n    NVIDIA GPU arch:             86\n    NVIDIA PTX archs:\n\n  ONNX Runtime:                  NO\n\n  Python 3:\n    Interpreter:                 C:/CODING/rppg_btp/.venv-cuda/Scripts/python.exe (ver 3.13.13)\n    Libraries:                   C:/Users/Lakshay/miniconda3/libs/python313.lib (ver 3.13.13)\n    Limited API:                 NO\n    numpy:                       C:/CODING/rppg_btp/.venv-cuda/Lib/site-packages/numpy/_core/include (ver 2.5.5)\n    install path:                C:/CODING/rppg_btp/.venv-cuda/Lib/site-packages/cv2/python-3.13\n\n  Python (for build):            C:/CODING/rppg_btp/.venv-cuda/Scripts/python.exe\n\n  Install to:                    C:/CODING/rppg_btp/.cuda-build/opencv-install\n-----------------------------------------------------------------\n\n",
+  "gpu_query": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,name,uuid,pci.bus_id,compute_cap,driver_version,memory.total,memory.free,utilization.gpu",
+      "--format=csv"
+    ],
+    "returncode": 0,
+    "stdout": "index, name, uuid, pci.bus_id, compute_cap, driver_version, memory.total [MiB], memory.free [MiB], utilization.gpu [%]\n0, NVIDIA GeForce RTX 3050 6GB Laptop GPU, GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f, 00000000:01:00.0, 8.6, 581.86, 6144 MiB, 5859 MiB, 0 %\n",
+    "stderr": ""
+  },
+  "nvidia_smi": {
+    "command": [
+      "nvidia-smi"
+    ],
+    "returncode": 0,
+    "stdout": "Tue Dec  1 18:53:50 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 581.86                 Driver Version: 581.86         CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 3050 ...  WDDM  |   00000000:01:00.0 Off |                  N/A |\n| N/A   54C    P8              3W /   95W |     144MiB /   6144MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A            7656    C+G   ...2p2nqsd0c76g0\\app\\ChatGPT.exe      N/A      |\n|    0   N/A  N/A           10852    C+G   ...Browser\\Application\\brave.exe      N/A      |\n+-----------------------------------------------------------------------------------------+\n",
+    "stderr": ""
+  },
+  "required_gpu_query": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,name,driver_version,memory.total,memory.free,utilization.gpu",
+      "--format=csv"
+    ],
+    "returncode": 0,
+    "stdout": "index, name, driver_version, memory.total [MiB], memory.free [MiB], utilization.gpu [%]\n0, NVIDIA GeForce RTX 3050 6GB Laptop GPU, 581.86, 6144 MiB, 5859 MiB, 0 %\n",
+    "stderr": ""
+  },
+  "adapters": {
+    "command": [
+      "powershell",
+      "-NoProfile",
+      "-Command",
+      "Get-CimInstance Win32_VideoController | Select-Object Name,PNPDeviceID,DriverVersion,AdapterRAM | ConvertTo-Json"
+    ],
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "Get-CimInstance : Access denied \nAt line:1 char:1\n+ Get-CimInstance Win32_VideoController | Select-Object Name,PNPDeviceI ...\n+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n    + CategoryInfo          : PermissionDenied: (root\\cimv2:Win32_VideoController:String) [Get-CimInstance], CimExcept \n   ion\n    + FullyQualifiedErrorId : HRESULT 0x80041003,Microsoft.Management.Infrastructure.CimCmdlets.GetCimInstanceCommand\n \n"
+  },
+  "nvcc": {
+    "command": [
+      "nvcc",
+      "--version"
+    ],
+    "returncode": null,
+    "error": "[WinError 2] The system cannot find the file specified"
+  },
+  "tools_on_path": {
+    "nvcc": null,
+    "cl": null,
+    "cmake": null
+  },
+  "slic_available": true,
+  "cuda_device_count": 1,
+  "cuda_farneback_bindings": [
+    "FarnebackOpticalFlow",
+    "FarnebackOpticalFlow_create"
+  ],
+  "gpu_kernel_verified": true,
+  "flow_backend_resolved": "cuda",
+  "fallback_performed": false,
+  "target_device": {
+    "index": "0",
+    "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "uuid": "GPU-517270d7-0f7a-3f91-7fcc-1a0603d7161f",
+    "pci.bus_id": "00000000:01:00.0",
+    "compute_cap": "8.6",
+    "driver_version": "581.86",
+    "memory.total [MiB]": "6144 MiB",
+    "memory.free [MiB]": "5859 MiB",
+    "utilization.gpu [%]": "0 %"
+  },
+  "cuda_upload": "succeeded; upload alone is not a flow kernel test",
+  "opencl": {
+    "available": false,
+    "enabled": false,
+    "flow_kernel_verified": false
+  },
+  "cuda_flow_verification": {
+    "device": {
+      "cuda_index": 0,
+      "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "pci_bus_id": "00000000:01:00.0",
+      "compute_capability": [
+        8,
+        6
+      ]
+    },
+    "opencv": "5.1.0",
+    "build": "\nGeneral configuration for OpenCV 5.1.0 =====================================\n  Version control:               unknown\n\n  Extra modules:\n    Location (extra):            C:/CODING/rppg_btp/.cuda-build/opencv_contrib/modules\n    Version control (extra):     unknown\n\n  Platform:\n    Timestamp:                   2026-11-30T16:36:41Z\n    Host:                        Windows 10.0.26300 AMD64\n    CMake:                       3.31.10\n    CMake generator:             Ninja\n    CMake build tool:            C:/CODING/rppg_btp/.venv-cuda/Scripts/ninja.exe\n    MSVC:                        1939\n    Configuration:               Release\n    Algorithm Hint:              ALGO_HINT_ACCURATE\n\n  CPU/HW features:\n    Baseline:                    SSE SSE2 SSE3\n      requested:                 SSE3\n    Dispatched code generation:  SSE4_1 SSE4_2 AVX FP16 AVX2 AVX512_SKX AVX512_CLX\n      requested:                 SSE4_1 SSE4_2 AVX FP16 AVX2 AVX_VNNI AVX512_SKX AVX512_CLX\n      SSE4_1 (19 files):         + SSSE3 SSE4_1\n      SSE4_2 (1 files):          + SSSE3 SSE4_1 POPCNT SSE4_2\n      AVX (5 files):             + SSSE3 SSE4_1 POPCNT SSE4_2 AVX\n      FP16 (0 files):            + SSSE3 SSE4_1 POPCNT SSE4_2 AVX FP16\n      AVX2 (37 files):           + SSSE3 SSE4_1 POPCNT SSE4_2 AVX FP16 AVX2 FMA3\n      AVX512_SKX (16 files):     + SSSE3 SSE4_1 POPCNT SSE4_2 AVX FP16 AVX2 FMA3 AVX_512F AVX512_COMMON AVX512_SKX\n      AVX512_CLX (0 files):      + SSSE3 SSE4_1 POPCNT SSE4_2 AVX FP16 AVX2 FMA3 AVX_512F AVX512_COMMON AVX512_SKX AVX512_CLX\n\n  C/C++:\n    Built as dynamic libs?:      YES\n    C++ standard:                17\n    C++ Compiler:                C:/CODING/rppg_btp/.cuda-build/compiler/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/cl.exe  (ver 19.39.33523.0)\n    C++ flags (Release):         /DWIN32 /D_WINDOWS /W4 /GR  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /fp:precise /FS    /EHa /wd4127 /wd4251 /wd4324 /wd4275 /wd4512 /wd4589 /wd4819  /O2 /Ob2 /DNDEBUG \n    C++ flags (Debug):           /DWIN32 /D_WINDOWS /W4 /GR  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /fp:precise /FS    /EHa /wd4127 /wd4251 /wd4324 /wd4275 /wd4512 /wd4589 /wd4819  /Zi /Ob0 /Od /RTC1 \n    C Compiler:                  C:/CODING/rppg_btp/.cuda-build/compiler/VC/Tools/MSVC/14.39.33519/bin/Hostx64/x64/cl.exe\n    C flags (Release):           /DWIN32 /D_WINDOWS /W3  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /fp:precise /FS      /O2 /Ob2 /DNDEBUG \n    C flags (Debug):             /DWIN32 /D_WINDOWS /W3  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /fp:precise /FS    /Zi /Ob0 /Od /RTC1 \n    Linker flags (Release):      /machine:x64  /INCREMENTAL:NO \n    Linker flags (Debug):        /machine:x64  /debug /INCREMENTAL \n    ccache:                      NO\n    Precompiled headers:         NO\n    Extra dependencies:          cudart_static.lib nppc.lib nppial.lib nppicc.lib nppidei.lib nppif.lib nppig.lib nppim.lib nppist.lib nppisu.lib nppitc.lib npps.lib cublas.lib cufft.lib -LIBPATH:\"C:/CODING/rppg_btp/.cuda-build/toolkit/Library/lib/x64\"\n    3rdparty dependencies:\n\n  OpenCV modules:\n    To be built:                 core cudaarithm cudafeatures2d cudafilters cudaimgproc cudaoptflow cudawarping cudev features flann geometry imgcodecs imgproc optflow python3 stereo video videoio ximgproc\n    Disabled:                    bgsegm bioinspired calib ccalib cudabgsegm cudacodec cudalegacy cudaobjdetect cudastereo datasets dnn dnn_objdetect dnn_superres dpm face fuzzy gapi hfs highgui img_hash intensity_transform java_bindings_generator js_bindings_generator line_descriptor ml objc_bindings_generator objdetect phase_unwrapping photo plot ptcloud python_tests quality rapid reg rgbd saliency shape signal stitching structured_light superres surface_matching text tracking videostab wechat_qrcode world xfeatures2d xobjdetect xphoto xstereo\n    Disabled by dependency:      -\n    Unavailable:                 alphamat cannops cvv fastcv freetype hdf java julia matlab ovis sfm ts viz\n    Applications:                apps\n    Documentation:               NO\n    Non-free algorithms:         NO\n\n  Windows RT support:            NO\n\n  GUI: \n    Win32 UI:                    YES\n    VTK support:                 NO\n    Built-in fonts:              sans\n\n  Media I/O: \n    ZLib:                        build (ver 1.3.2)\n    JPEG:                        build-libjpeg-turbo (ver 3.1.2-70)\n      SIMD Support Request:      YES\n      SIMD Support:              NO\n    WEBP:                        build (ver decoder: 0x0210, encoder: 0x0210, demux: 0x0107)\n    AVIF:                        NO\n    PNG:                         build (ver 1.6.57)\n      SIMD Support Request:      YES\n      SIMD Support:              YES (Intel SSE)\n      Metadata Support:          EXIF XMP ICC cICP\n    TIFF:                        build (ver 42 - 4.7.2)\n    JPEG 2000:                   build (ver 2.5.4)\n    OpenEXR:                     NO\n    GIF:                         YES\n    HDR:                         YES\n    SUNRASTER:                   YES\n    PXM:                         YES\n    PFM:                         YES\n\n  Video I/O:\n    FFMPEG:                      YES (prebuilt binaries)\n      avcodec:                   YES (63.1.102)\n      avformat:                  YES (63.1.102)\n      avutil:                    YES (61.1.102)\n      swscale:                   YES (10.1.102)\n      avdevice:                  NO\n    GStreamer:                   NO\n    DirectShow:                  YES\n    Media Foundation:            YES\n      DXVA:                      YES\n    Orbbec:                      YES\n\n  Parallel framework:            Concurrency\n\n  Trace:                         YES (with Intel ITT(3.25.4))\n\n  Other third-party libraries:\n    HarfBuzz:                    build (14.2.1)\n    Intel IPP:                   2026.1.0 [2026.1.0]\n           at:                   C:/CODING/rppg_btp/.cuda-build/opencv-build-msvc/3rdparty/ippicv/ippicv_win/icv\n    Intel IPP IW:                sources (2026.1.0)\n              at:                C:/CODING/rppg_btp/.cuda-build/opencv-build-msvc/3rdparty/ippicv/ippicv_win/iw\n    Lapack:                      YES (Built-In libclapack)\n    Eigen:                       NO\n    Custom HAL:                  YES (ipp (ver 0.0.1))\n    Protobuf:                    build (3.19.1)\n    Flatbuffers:                 builtin/3rdparty (25.9.23)\n\n  NVIDIA CUDA:                   YES (ver 13.0, CUFFT CUBLAS)\n    NVIDIA GPU arch:             86\n    NVIDIA PTX archs:\n\n  ONNX Runtime:                  NO\n\n  Python 3:\n    Interpreter:                 C:/CODING/rppg_btp/.venv-cuda/Scripts/python.exe (ver 3.13.13)\n    Libraries:                   C:/Users/Lakshay/miniconda3/libs/python313.lib (ver 3.13.13)\n    Limited API:                 NO\n    numpy:                       C:/CODING/rppg_btp/.venv-cuda/Lib/site-packages/numpy/_core/include (ver 2.5.5)\n    install path:                C:/CODING/rppg_btp/.venv-cuda/Lib/site-packages/cv2/python-3.13\n\n  Python (for build):            C:/CODING/rppg_btp/.venv-cuda/Scripts/python.exe\n\n  Install to:                    C:/CODING/rppg_btp/.cuda-build/opencv-install\n-----------------------------------------------------------------\n\n",
+    "tolerances": {
+      "interior_median_displacement_error_pixels": 0.25,
+      "interior_cpu_gpu_mean_endpoint_difference_pixels": 0.5
+    },
+    "pairs": [
+      {
+        "stationary": true,
+        "pair": 1,
+        "gpu_times": {
+          "grayscale_seconds": 0.0005795000033685938,
+          "upload_seconds": 0.00032730000384617597,
+          "synchronized_compute_seconds": 0.08102519999374636,
+          "download_seconds": 0.0036660999903688207,
+          "total_seconds": 0.08715099999972153
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          }
+        ]
+      },
+      {
+        "stationary": true,
+        "pair": 2,
+        "gpu_times": {
+          "grayscale_seconds": 0.00036800000816583633,
+          "upload_seconds": 0.00035450000723358244,
+          "synchronized_compute_seconds": 0.013546700007282197,
+          "download_seconds": 0.003483100008452311,
+          "total_seconds": 0.018412900011753663
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          }
+        ]
+      },
+      {
+        "stationary": true,
+        "pair": 3,
+        "gpu_times": {
+          "grayscale_seconds": 0.00022810000518802553,
+          "upload_seconds": 0.00025499999173916876,
+          "synchronized_compute_seconds": 0.012126599991461262,
+          "download_seconds": 0.0034306999878026545,
+          "total_seconds": 0.016700899999705143
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          }
+        ]
+      },
+      {
+        "stationary": true,
+        "pair": 4,
+        "gpu_times": {
+          "grayscale_seconds": 0.0002575999969849363,
+          "upload_seconds": 0.000298400002066046,
+          "synchronized_compute_seconds": 0.011385099991457537,
+          "download_seconds": 0.0023378999903798103,
+          "total_seconds": 0.014972199991461821
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          }
+        ]
+      },
+      {
+        "stationary": true,
+        "pair": 5,
+        "gpu_times": {
+          "grayscale_seconds": 0.0002463999990141019,
+          "upload_seconds": 0.000375000003259629,
+          "synchronized_compute_seconds": 0.0125312999880407,
+          "download_seconds": 0.0028263999993214384,
+          "total_seconds": 0.016753699994296767
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          }
+        ]
+      },
+      {
+        "stationary": true,
+        "pair": 6,
+        "gpu_times": {
+          "grayscale_seconds": 0.0002153999957954511,
+          "upload_seconds": 0.00029290000384207815,
+          "synchronized_compute_seconds": 0.011127099991426803,
+          "download_seconds": 0.0025428999942960218,
+          "total_seconds": 0.01476040000852663
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          }
+        ]
+      },
+      {
+        "stationary": true,
+        "pair": 7,
+        "gpu_times": {
+          "grayscale_seconds": 0.00042979999852832407,
+          "upload_seconds": 0.0003449000068940222,
+          "synchronized_compute_seconds": 0.013303900006576441,
+          "download_seconds": 0.002747499995166436,
+          "total_seconds": 0.017534500002511777
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          }
+        ]
+      },
+      {
+        "stationary": true,
+        "pair": 8,
+        "gpu_times": {
+          "grayscale_seconds": 0.0002207000070484355,
+          "upload_seconds": 0.00030390000029001385,
+          "synchronized_compute_seconds": 0.016447600006358698,
+          "download_seconds": 0.002977299998747185,
+          "total_seconds": 0.02063960001396481
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          }
+        ]
+      },
+      {
+        "stationary": true,
+        "pair": 9,
+        "gpu_times": {
+          "grayscale_seconds": 0.00023009999131318182,
+          "upload_seconds": 0.0002497999957995489,
+          "synchronized_compute_seconds": 0.011455300002126023,
+          "download_seconds": 0.002748500002780929,
+          "total_seconds": 0.015355499999714084
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          }
+        ]
+      },
+      {
+        "stationary": true,
+        "pair": 10,
+        "gpu_times": {
+          "grayscale_seconds": 0.0003868999920086935,
+          "upload_seconds": 0.0002688000095076859,
+          "synchronized_compute_seconds": 0.011701399998855777,
+          "download_seconds": 0.003346500001498498,
+          "total_seconds": 0.0163707999890903
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -8.864052460921812e-07,
+              -3.7343880876505864e-08
+            ],
+            "displacement_error": 8.871915383606061e-07,
+            "cpu_gpu_mean_endpoint_difference": 4.468701263249386e-06
+          }
+        ]
+      },
+      {
+        "stationary": false,
+        "pair": 1,
+        "gpu_times": {
+          "grayscale_seconds": 0.0002682000049389899,
+          "upload_seconds": 0.00019910000264644623,
+          "synchronized_compute_seconds": 0.011484099988592789,
+          "download_seconds": 0.0028664999990724027,
+          "total_seconds": 0.015648400003556162
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              0.9999256134033203,
+              0.9999251365661621
+            ],
+            "displacement_error": 0.00010553624728777655,
+            "cpu_gpu_mean_endpoint_difference": 4.791595529241022e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -0.9999251365661621,
+              -0.9999253153800964
+            ],
+            "displacement_error": 0.00010574651850600152,
+            "cpu_gpu_mean_endpoint_difference": 4.584883299685316e-06
+          }
+        ]
+      },
+      {
+        "stationary": false,
+        "pair": 2,
+        "gpu_times": {
+          "grayscale_seconds": 0.00024229999689850956,
+          "upload_seconds": 0.000341799997841008,
+          "synchronized_compute_seconds": 0.015089900000020862,
+          "download_seconds": 0.0030497999978251755,
+          "total_seconds": 0.019374199997400865
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              0.9999254941940308,
+              0.9999256134033203
+            ],
+            "displacement_error": 0.00010528286132468227,
+            "cpu_gpu_mean_endpoint_difference": 4.614035788108595e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -0.9999252557754517,
+              -0.999925434589386
+            ],
+            "displacement_error": 0.00010557793123266392,
+            "cpu_gpu_mean_endpoint_difference": 4.7347971303679515e-06
+          }
+        ]
+      },
+      {
+        "stationary": false,
+        "pair": 3,
+        "gpu_times": {
+          "grayscale_seconds": 0.00017169999773614109,
+          "upload_seconds": 0.00022869999520480633,
+          "synchronized_compute_seconds": 0.012888299999758601,
+          "download_seconds": 0.0035291000094730407,
+          "total_seconds": 0.017491200007498264
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              0.9999254941940308,
+              0.9999250769615173
+            ],
+            "displacement_error": 0.00010566256110184361,
+            "cpu_gpu_mean_endpoint_difference": 4.794618689629715e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -0.9999250173568726,
+              -0.9999252557754517
+            ],
+            "displacement_error": 0.00010587301768491292,
+            "cpu_gpu_mean_endpoint_difference": 4.574131253320957e-06
+          }
+        ]
+      },
+      {
+        "stationary": false,
+        "pair": 4,
+        "gpu_times": {
+          "grayscale_seconds": 0.00022690001060254872,
+          "upload_seconds": 0.00028900000324938446,
+          "synchronized_compute_seconds": 0.011133699998026714,
+          "download_seconds": 0.001778700010618195,
+          "total_seconds": 0.013917500007664785
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              0.9999255537986755,
+              0.9999256134033203
+            ],
+            "displacement_error": 0.00010524068917119916,
+            "cpu_gpu_mean_endpoint_difference": 4.569496923068073e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -0.9999251961708069,
+              -0.9999253749847412
+            ],
+            "displacement_error": 0.00010566222486928458,
+            "cpu_gpu_mean_endpoint_difference": 4.7576832002960145e-06
+          }
+        ]
+      },
+      {
+        "stationary": false,
+        "pair": 5,
+        "gpu_times": {
+          "grayscale_seconds": 0.00017290000687353313,
+          "upload_seconds": 0.0003972999984398484,
+          "synchronized_compute_seconds": 0.014809700005571358,
+          "download_seconds": 0.0023994999937713146,
+          "total_seconds": 0.01851340000575874
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              0.9999254941940308,
+              0.9999250769615173
+            ],
+            "displacement_error": 0.00010566256110184361,
+            "cpu_gpu_mean_endpoint_difference": 4.806560809811344e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -0.9999249577522278,
+              -0.9999252557754517
+            ],
+            "displacement_error": 0.00010591523995176248,
+            "cpu_gpu_mean_endpoint_difference": 4.58043768958305e-06
+          }
+        ]
+      },
+      {
+        "stationary": false,
+        "pair": 6,
+        "gpu_times": {
+          "grayscale_seconds": 0.0001795999996829778,
+          "upload_seconds": 0.0003223000094294548,
+          "synchronized_compute_seconds": 0.011442900009569712,
+          "download_seconds": 0.0020213999960105866,
+          "total_seconds": 0.014574099986930378
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              0.9999255537986755,
+              0.9999255537986755
+            ],
+            "displacement_error": 0.00010528282758021329,
+            "cpu_gpu_mean_endpoint_difference": 4.657783392758574e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -0.9999251961708069,
+              -0.9999253153800964
+            ],
+            "displacement_error": 0.00010570432967524393,
+            "cpu_gpu_mean_endpoint_difference": 4.773363798449282e-06
+          }
+        ]
+      },
+      {
+        "stationary": false,
+        "pair": 7,
+        "gpu_times": {
+          "grayscale_seconds": 0.00022079999325796962,
+          "upload_seconds": 0.0003206999972462654,
+          "synchronized_compute_seconds": 0.01247960000182502,
+          "download_seconds": 0.003191800002241507,
+          "total_seconds": 0.016838499999721535
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              0.9999253749847412,
+              0.9999249577522278
+            ],
+            "displacement_error": 0.00010583114783976065,
+            "cpu_gpu_mean_endpoint_difference": 4.7874991651042365e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -0.9999247789382935,
+              -0.9999251365661621
+            ],
+            "displacement_error": 0.00010612606583803893,
+            "cpu_gpu_mean_endpoint_difference": 4.592041022988269e-06
+          }
+        ]
+      },
+      {
+        "stationary": false,
+        "pair": 8,
+        "gpu_times": {
+          "grayscale_seconds": 0.000487600002088584,
+          "upload_seconds": 0.0002758000046014786,
+          "synchronized_compute_seconds": 0.047590399990440346,
+          "download_seconds": 0.0034367000043857843,
+          "total_seconds": 0.05248050000227522
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              0.999925434589386,
+              0.9999254941940308
+            ],
+            "displacement_error": 0.00010540927655174494,
+            "cpu_gpu_mean_endpoint_difference": 4.608638391800923e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -0.9999251365661621,
+              -0.9999253153800964
+            ],
+            "displacement_error": 0.00010574651850600152,
+            "cpu_gpu_mean_endpoint_difference": 4.797849214810412e-06
+          }
+        ]
+      },
+      {
+        "stationary": false,
+        "pair": 9,
+        "gpu_times": {
+          "grayscale_seconds": 0.00021230000129435211,
+          "upload_seconds": 0.00034580001374706626,
+          "synchronized_compute_seconds": 0.012957300001289696,
+          "download_seconds": 0.0031205000123009086,
+          "total_seconds": 0.01756379999278579
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              0.9999253153800964,
+              0.999924898147583
+            ],
+            "displacement_error": 0.00010591544120950245,
+            "cpu_gpu_mean_endpoint_difference": 4.853603968513198e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -0.9999247193336487,
+              -0.9999251365661621
+            ],
+            "displacement_error": 0.00010616832132184602,
+            "cpu_gpu_mean_endpoint_difference": 4.583982899930561e-06
+          }
+        ]
+      },
+      {
+        "stationary": false,
+        "pair": 10,
+        "gpu_times": {
+          "grayscale_seconds": 0.0002182000025641173,
+          "upload_seconds": 0.000337499994202517,
+          "synchronized_compute_seconds": 0.04230030000326224,
+          "download_seconds": 0.003802699997322634,
+          "total_seconds": 0.047413499996764585
+        },
+        "directions": [
+          {
+            "sign": 1,
+            "median": [
+              0.999925434589386,
+              0.9999254941940308
+            ],
+            "displacement_error": 0.00010540927655174494,
+            "cpu_gpu_mean_endpoint_difference": 4.682941380451666e-06
+          },
+          {
+            "sign": -1,
+            "median": [
+              -0.9999250769615173,
+              -0.9999252557754517
+            ],
+            "displacement_error": 0.00010583081214281454,
+            "cpu_gpu_mean_endpoint_difference": 4.802047442353796e-06
+          }
+        ]
+      }
+    ],
+    "passed": true,
+    "wall_seconds_including_cpu_comparison": 6.8723164000111865,
+    "proof": "CUDA Farneback calc, stream synchronization, float32 download and displacement assertions; no fallback"
+  },
+  "diagnostics_wall_seconds": 9.659355000010692
+}

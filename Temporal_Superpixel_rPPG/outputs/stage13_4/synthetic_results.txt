@@ -1,0 +1,51 @@
+test_asf_roundtrip_and_amplitude_conjugacy (tests.test_recovery.RecoveryControls.test_asf_roundtrip_and_amplitude_conjugacy) ... ASF block artifact amplitude ratio=0.01, weak pulse/DC preserved
+ok
+test_band_limited_noise_and_edge_trend (tests.test_recovery.RecoveryControls.test_band_limited_noise_and_edge_trend) ... Broadband vs filtered-noise median autocorrelation [0.04380922 0.03177982] resolved 24 frequencies BPM [69.0, 93.0, 120.0, 126.0, 99.0, 126.0, 75.0, 84.0, 156.0, 180.0, 84.0, 132.0, 150.0, 105.0, 126.0, 129.0, 87.0, 150.0, 144.0, 78.0, 123.0, 177.0, 126.0, 87.0]
+Edge trend valid 75.0
+Edge trend valid 75.0
+ok
+test_gap_short_runs_and_exact_clock (tests.test_recovery.RecoveryControls.test_gap_short_runs_and_exact_clock) ... ok
+test_polarity_floor_harmonic_ties_and_psd_equivalence (tests.test_recovery.RecoveryControls.test_polarity_floor_harmonic_ties_and_psd_equivalence) ... Opposite polarity H1 cancels, H3 resolves 75 BPM; dominant harmonic retained at 150 BPM
+ok
+test_rgb_controls (tests.test_recovery.RecoveryControls.test_rgb_controls) ... weak + noise F0 pos V1 gates 1 selected 0 H-BPM {'H1': 76.66666666666666, 'H2': 76.66666666666666, 'H3': 76.66666666666666}
+weak + noise F0 chrom V1 gates 4 selected 4 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+weak + noise F1 pos V1 gates 3 selected 3 H-BPM {'H1': 76.66666666666666, 'H2': 76.66666666666666, 'H3': 76.66666666666666}
+weak + noise F1 chrom V1 gates 4 selected 4 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+weak + noise A pos V1 gates 3 selected 3 H-BPM {'H1': 76.66666666666666, 'H2': 76.66666666666666, 'H3': 76.66666666666666}
+weak + noise A chrom V1 gates 4 selected 4 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+shared adjacent pulse F0 pos V1 gates 5 selected 5 H-BPM {'H1': 76.66666666666666, 'H2': 76.66666666666666, 'H3': 76.66666666666666}
+shared adjacent pulse F0 chrom V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+shared adjacent pulse F1 pos V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 76.66666666666666, 'H3': 73.33333333333333}
+shared adjacent pulse F1 chrom V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+shared adjacent pulse A pos V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 76.66666666666666, 'H3': 73.33333333333333}
+shared adjacent pulse A chrom V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+pure common-mode + noise F0 pos V1 gates 0 selected 0 H-BPM {'H1': 103.33333333333333, 'H2': 199.99999999999997, 'H3': 199.99999999999997}
+pure common-mode + noise F0 chrom V1 gates 1 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 116.66666666666667, 'H3': 116.66666666666667}
+pure common-mode + noise F1 pos V1 gates 0 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 83.33333333333333, 'H3': 83.33333333333333}
+pure common-mode + noise F1 chrom V1 gates 1 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 116.66666666666667, 'H3': 116.66666666666667}
+pure common-mode + noise A pos V1 gates 0 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 83.33333333333333, 'H3': 83.33333333333333}
+pure common-mode + noise A chrom V1 gates 1 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 116.66666666666667, 'H3': 116.66666666666667}
+common-mode with chromatic leakage F0 pos V1 gates 5 selected 5 H-BPM {'H1': 150.0, 'H2': 150.0, 'H3': 150.0}
+common-mode with chromatic leakage F0 chrom V1 gates 1 selected 0 H-BPM {'H1': 80.0, 'H2': 80.0, 'H3': 80.0}
+common-mode with chromatic leakage F1 pos V1 gates 5 selected 5 H-BPM {'H1': 150.0, 'H2': 150.0, 'H3': 150.0}
+common-mode with chromatic leakage F1 chrom V1 gates 1 selected 0 H-BPM {'H1': 80.0, 'H2': 116.66666666666667, 'H3': 80.0}
+common-mode with chromatic leakage A pos V1 gates 0 selected 0 H-BPM {'H1': 150.0, 'H2': 150.0, 'H3': 150.0}
+common-mode with chromatic leakage A chrom V1 gates 1 selected 0 H-BPM {'H1': 80.0, 'H2': 80.0, 'H3': 80.0}
+pulse and stronger artifact F0 pos V1 gates 5 selected 5 H-BPM {'H1': 150.0, 'H2': 150.0, 'H3': 150.0}
+pulse and stronger artifact F0 chrom V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+pulse and stronger artifact F1 pos V1 gates 5 selected 5 H-BPM {'H1': 150.0, 'H2': 150.0, 'H3': 150.0}
+pulse and stronger artifact F1 chrom V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+pulse and stronger artifact A pos V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 76.66666666666666, 'H3': 73.33333333333333}
+pulse and stronger artifact A chrom V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+same-frequency mixture F0 pos V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 76.66666666666666, 'H3': 73.33333333333333}
+same-frequency mixture F0 chrom V1 gates 0 selected 0 H-BPM {'H1': 103.33333333333333, 'H2': 116.66666666666667, 'H3': 116.66666666666667}
+same-frequency mixture F1 pos V1 gates 5 selected 5 H-BPM {'H1': 76.66666666666666, 'H2': 76.66666666666666, 'H3': 76.66666666666666}
+same-frequency mixture F1 chrom V1 gates 0 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 116.66666666666667, 'H3': 116.66666666666667}
+same-frequency mixture A pos V1 gates 2 selected 0 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+same-frequency mixture A chrom V1 gates 0 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 96.66666666666666, 'H3': 96.66666666666666}
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 4.523s
+
+OK

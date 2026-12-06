@@ -1,0 +1,190 @@
+{
+  "status": "passed",
+  "evidence": "engineering_only",
+  "conditions": {
+    "clean": {
+      "frames": 30,
+      "wall_seconds": 27.895695400016848,
+      "phases": {
+        "decode_transform_hash_seconds": 1.120071299985284,
+        "tracking_rgb_seconds": 23.10228449999704,
+        "detector_seconds": 1.8768483000458218
+      },
+      "detector": {
+        "interpreter": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe",
+        "python": "3.13.13",
+        "opencv": "5.1.0",
+        "numpy": "2.5.5",
+        "cv2_module": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+        "xml": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml",
+        "xml_sha256": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+        "classifier": "cv2.CascadeClassifier",
+        "threads": 1
+      },
+      "label_connectivity_verified": true,
+      "detection_status": {
+        "valid": 30
+      },
+      "tracking_regions": 4472,
+      "inherited": 4111,
+      "births": 212,
+      "retirements": 212,
+      "grids": {
+        "primary": {
+          "windows": [],
+          "exclusions": [
+            {
+              "index": 0,
+              "start_seconds": 0.0,
+              "end_seconds": 20.0,
+              "reason": "incomplete_timeline"
+            }
+          ],
+          "clock": {
+            "decoder": {
+              "first_seconds": 0.0,
+              "last_seconds": 0.97942,
+              "measured_fps": 29.60936064201262,
+              "max_period_error_fraction": 2.9046983984759578e-06,
+              "max_absolute_drift_seconds": 4.938244868579744e-08
+            },
+            "nominal": {
+              "first_seconds": 0.0,
+              "last_seconds": 0.9794199550804236,
+              "measured_fps": 29.609362,
+              "max_period_error_fraction": 2.4424906541753444e-15,
+              "max_absolute_drift_seconds": 0.0
+            }
+          }
+        },
+        "secondary": {
+          "windows": [],
+          "exclusions": [],
+          "clock": {
+            "decoder": {
+              "first_seconds": 0.0,
+              "last_seconds": 0.97942,
+              "measured_fps": 29.60936064201262,
+              "max_period_error_fraction": 2.9046983984759578e-06,
+              "max_absolute_drift_seconds": 4.938244868579744e-08
+            },
+            "nominal": {
+              "first_seconds": 0.0,
+              "last_seconds": 0.9794199550804236,
+              "measured_fps": 29.609362,
+              "max_period_error_fraction": 2.4424906541753444e-15,
+              "max_absolute_drift_seconds": 0.0
+            }
+          }
+        }
+      },
+      "rgb_observations": 4472,
+      "sp_candidate_status": {
+        "pos/run_too_short": 4472,
+        "chrom/run_too_short": 4472
+      },
+      "baseline_candidate_status": {
+        "pos": {
+          "run_too_short": 30
+        },
+        "chrom": {
+          "run_too_short": 30
+        }
+      },
+      "stage5_window_samples": 48,
+      "storage_bytes": 2719789
+    },
+    "translation": {
+      "frames": 30,
+      "wall_seconds": 26.561269199999515,
+      "phases": {
+        "decode_transform_hash_seconds": 0.5537805999920238,
+        "tracking_rgb_seconds": 22.585660700075096,
+        "detector_seconds": 1.8765055000549182
+      },
+      "detector": {
+        "interpreter": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe",
+        "python": "3.13.13",
+        "opencv": "5.1.0",
+        "numpy": "2.5.5",
+        "cv2_module": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+        "xml": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml",
+        "xml_sha256": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+        "classifier": "cv2.CascadeClassifier",
+        "threads": 1
+      },
+      "label_connectivity_verified": true,
+      "detection_status": {
+        "valid": 30
+      },
+      "tracking_regions": 4453,
+      "inherited": 3999,
+      "births": 305,
+      "retirements": 306,
+      "grids": {
+        "primary": {
+          "windows": [],
+          "exclusions": [
+            {
+              "index": 0,
+              "start_seconds": 0.0,
+              "end_seconds": 20.0,
+              "reason": "incomplete_timeline"
+            }
+          ],
+          "clock": {
+            "decoder": {
+              "first_seconds": 0.0,
+              "last_seconds": 0.97942,
+              "measured_fps": 29.60936064201262,
+              "max_period_error_fraction": 2.9046983984759578e-06,
+              "max_absolute_drift_seconds": 4.938244868579744e-08
+            },
+            "nominal": {
+              "first_seconds": 0.0,
+              "last_seconds": 0.9794199550804236,
+              "measured_fps": 29.609362,
+              "max_period_error_fraction": 2.4424906541753444e-15,
+              "max_absolute_drift_seconds": 0.0
+            }
+          }
+        },
+        "secondary": {
+          "windows": [],
+          "exclusions": [],
+          "clock": {
+            "decoder": {
+              "first_seconds": 0.0,
+              "last_seconds": 0.97942,
+              "measured_fps": 29.60936064201262,
+              "max_period_error_fraction": 2.9046983984759578e-06,
+              "max_absolute_drift_seconds": 4.938244868579744e-08
+            },
+            "nominal": {
+              "first_seconds": 0.0,
+              "last_seconds": 0.9794199550804236,
+              "measured_fps": 29.609362,
+              "max_period_error_fraction": 2.4424906541753444e-15,
+              "max_absolute_drift_seconds": 0.0
+            }
+          }
+        }
+      },
+      "rgb_observations": 4453,
+      "sp_candidate_status": {
+        "pos/run_too_short": 4453,
+        "chrom/run_too_short": 4453
+      },
+      "baseline_candidate_status": {
+        "pos": {
+          "run_too_short": 30
+        },
+        "chrom": {
+          "run_too_short": 30
+        }
+      },
+      "stage5_window_samples": 48,
+      "storage_bytes": 2706576
+    }
+  }
+}

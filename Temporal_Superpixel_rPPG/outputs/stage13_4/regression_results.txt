@@ -1,0 +1,88 @@
+test_birth_confidence_and_duplicate_keys (tests.test_candidate_signals.CandidateSignalsTest.test_birth_confidence_and_duplicate_keys) ... ok
+test_flat_zero_and_common_illumination (tests.test_candidate_signals.CandidateSignalsTest.test_flat_zero_and_common_illumination) ... ok
+test_gaps_invalid_rows_and_edges (tests.test_candidate_signals.CandidateSignalsTest.test_gaps_invalid_rows_and_edges) ... ok
+test_padding_irregular_clock_and_duration (tests.test_candidate_signals.CandidateSignalsTest.test_padding_irregular_clock_and_duration) ... ok
+test_projection_order (tests.test_candidate_signals.CandidateSignalsTest.test_projection_order) ... ok
+test_reference_reconstruction_pulse_and_repeatability (tests.test_candidate_signals.CandidateSignalsTest.test_reference_reconstruction_pulse_and_repeatability) ... ok
+test_pulsatility (unittest.loader._FailedTest.test_pulsatility) ... ERROR
+test_ambiguous_disjoint_and_overlapping_groups (tests.test_region_selection.RegionSelectionTests.test_ambiguous_disjoint_and_overlapping_groups) ... ok
+test_chrom_endpoint_and_clock_disagreement (tests.test_region_selection.RegionSelectionTests.test_chrom_endpoint_and_clock_disagreement) ... ok
+test_geometry_and_harmonic_penalty (tests.test_region_selection.RegionSelectionTests.test_geometry_and_harmonic_penalty) ... ok
+test_group_memberships_ties_and_no_transitive_chain (tests.test_region_selection.RegionSelectionTests.test_group_memberships_ties_and_no_transitive_chain) ... ok
+test_inconsistent_halves_and_weak_periodicity (tests.test_region_selection.RegionSelectionTests.test_inconsistent_halves_and_weak_periodicity) ... ok
+test_native_and_paired_recompute_peers_and_normalize_weights (tests.test_region_selection.RegionSelectionTests.test_native_and_paired_recompute_peers_and_normalize_weights) ... ok
+test_reference_audit_guard (tests.test_region_selection.RegionSelectionTests.test_reference_audit_guard) ... ok
+test_singletons_empty_and_motion_limitation (tests.test_region_selection.RegionSelectionTests.test_singletons_empty_and_motion_limitation) ... ok
+test_strong_synthetic_candidates_against_noise (tests.test_region_selection.RegionSelectionTests.test_strong_synthetic_candidates_against_noise) ... ok
+test_unavailable_data_never_imputed (tests.test_region_selection.RegionSelectionTests.test_unavailable_data_never_imputed) ... ok
+test_degenerate_missing_nonfinite_and_no_anchor_fallback (tests.test_signal_fusion.SignalFusionTests.test_degenerate_missing_nonfinite_and_no_anchor_fallback) ... ok
+test_exact_candidate_frames_and_timestamps (tests.test_signal_fusion.SignalFusionTests.test_exact_candidate_frames_and_timestamps) ... ok
+test_inclusive_gate_and_deterministic_weight_tie (tests.test_signal_fusion.SignalFusionTests.test_inclusive_gate_and_deterministic_weight_tie) ... ok
+test_inverted_and_shared_motion (tests.test_signal_fusion.SignalFusionTests.test_inverted_and_shared_motion) ... ok
+test_synthetic_smoke (tests.test_signal_fusion.SignalFusionTests.test_synthetic_smoke) ... ok
+test_timeline_gap_touching_and_overlap (tests.test_signal_fusion.SignalFusionTests.test_timeline_gap_touching_and_overlap) ... ok
+test_weight_validation_and_roundoff (tests.test_signal_fusion.SignalFusionTests.test_weight_validation_and_roundoff) ... ok
+test_weighted_sum_after_sign_and_explicit_rejection (tests.test_signal_fusion.SignalFusionTests.test_weighted_sum_after_sign_and_explicit_rejection) ... ok
+test_bin_aligned_and_off_bin_frequency (tests.test_heart_rate.HeartRateTests.test_bin_aligned_and_off_bin_frequency) ... ok
+test_constant_near_zero_and_nonfinite (tests.test_heart_rate.HeartRateTests.test_constant_near_zero_and_nonfinite) ... ok
+test_edge_low_power_and_no_peak_have_explicit_reasons (tests.test_heart_rate.HeartRateTests.test_edge_low_power_and_no_peak_have_explicit_reasons) ... ok
+test_exact_frame_and_timestamp_validation (tests.test_heart_rate.HeartRateTests.test_exact_frame_and_timestamp_validation) ... ok
+test_harmonic_ambiguity_preserves_dominant_bin (tests.test_heart_rate.HeartRateTests.test_harmonic_ambiguity_preserves_dominant_bin) ... ok
+test_shared_stage6_and_direct_psd_agree (tests.test_heart_rate.HeartRateTests.test_shared_stage6_and_direct_psd_agree) ... ok
+test_synthetic_smoke (tests.test_heart_rate.HeartRateTests.test_synthetic_smoke) ... ok
+test_ties_are_unresolved_and_ordered (tests.test_heart_rate.HeartRateTests.test_ties_are_unresolved_and_ordered) ... ok
+test_constant_and_linear_heart_rate_at_irregular_timestamps (tests.test_evaluation.EvaluationTests.test_constant_and_linear_heart_rate_at_irregular_timestamps) ... ok
+test_duplicate_policy_and_exact_half_open_boundary (tests.test_evaluation.EvaluationTests.test_duplicate_policy_and_exact_half_open_boundary) ... ok
+test_frozen_handoff_mismatch (tests.test_evaluation.EvaluationTests.test_frozen_handoff_mismatch) ... ok
+test_loader_schema_and_clock_failures (tests.test_evaluation.EvaluationTests.test_loader_schema_and_clock_failures) ... ok
+test_missing_coverage_long_gaps_and_nonfinite (tests.test_evaluation.EvaluationTests.test_missing_coverage_long_gaps_and_nonfinite) ... ok
+test_signed_errors_metrics_and_insufficient_denominators (tests.test_evaluation.EvaluationTests.test_signed_errors_metrics_and_insufficient_denominators) ... ok
+test_synthetic_smoke (tests.test_evaluation.EvaluationTests.test_synthetic_smoke) ... ok
+test_explicit_cpu_backend_and_worker_transport (tests.test_robustness.RobustnessTests.test_explicit_cpu_backend_and_worker_transport) ... ok
+test_frozen_grid_rejects_mismatch_and_incomplete_window (tests.test_robustness.RobustnessTests.test_frozen_grid_rejects_mismatch_and_incomplete_window) ... ok
+test_mock_rgb_runs_four_frozen_pipelines (tests.test_robustness.RobustnessTests.test_mock_rgb_runs_four_frozen_pipelines) ... ok
+test_native_and_paired_metrics (tests.test_robustness.RobustnessTests.test_native_and_paired_metrics) ... ok
+test_output_boundary_and_no_overwrite (tests.test_robustness.RobustnessTests.test_output_boundary_and_no_overwrite) ... ok
+test_reference_guard_and_freeze (tests.test_robustness.RobustnessTests.test_reference_guard_and_freeze) ... ok
+test_same_frame_order_and_clocks (tests.test_robustness.RobustnessTests.test_same_frame_order_and_clocks) ... ok
+test_transforms_deterministic_and_bounded (tests.test_robustness.RobustnessTests.test_transforms_deterministic_and_bounded) ... ok
+test_cluster_cap_and_sign (tests.test_selection_v2.SelectionV2Tests.test_cluster_cap_and_sign) ... ok
+test_duplicate_memberships_ties_chain_and_order (tests.test_selection_v2.SelectionV2Tests.test_duplicate_memberships_ties_chain_and_order) ... ok
+test_fusion_and_invalid_clock (tests.test_selection_v2.SelectionV2Tests.test_fusion_and_invalid_clock) ... ok
+test_half_support_arithmetic_and_scope (tests.test_selection_v2.SelectionV2Tests.test_half_support_arithmetic_and_scope) ... ok
+test_known_missing_and_clipped_components (tests.test_selection_v2.SelectionV2Tests.test_known_missing_and_clipped_components) ... ok
+test_stress_examples_and_log_outcomes (tests.test_selection_v2.SelectionV2Tests.test_stress_examples_and_log_outcomes) ... Synthetic independent: V2-A=1.5 (best scores [2.0]), V2-B=1.5 (best scores [2.0])
+Synthetic duplicated_nuisance: V2-A=1.1 (best scores [6.0, 2.0]), V2-B=1.5 (best scores [2.0, 0.5])
+Synthetic correlated_pulse: V2-A=1.5 (best scores [2.0]), V2-B=no_group_with_minimum_distinct_ids_and_clusters (best scores [0.5])
+Synthetic phase_shift: V2-A=1.1 (best scores [6.0, 2.0]), V2-B=1.5 (best scores [2.0, 1.0])
+ok
+test_temporal_support_and_invalid_samples (tests.test_selection_v2.SelectionV2Tests.test_temporal_support_and_invalid_samples) ... ok
+test_unsupported_competitor_and_singleton (tests.test_selection_v2.SelectionV2Tests.test_unsupported_competitor_and_singleton) ... ok
+test_valid_fusion_reaches_the_frozen_estimator (tests.test_selection_v2.SelectionV2Tests.test_valid_fusion_reaches_the_frozen_estimator) ... ok
+test_gate_counts_and_oracle_denominators (tests.test_stage13_diagnostics.DiagnosticsTests.test_gate_counts_and_oracle_denominators) ... ok
+test_multi_segment_coherence_and_missingness (tests.test_stage13_diagnostics.DiagnosticsTests.test_multi_segment_coherence_and_missingness) ... ok
+test_partition_and_leave_one_out (tests.test_stage13_diagnostics.DiagnosticsTests.test_partition_and_leave_one_out) ... ok
+test_spectral_and_rgb_relationships (tests.test_stage13_diagnostics.DiagnosticsTests.test_spectral_and_rgb_relationships) ... ok
+test_adjacent_mixed_patches_dilute_and_cancel (tests.test_spatial_pooling.SpatialPoolingTests.test_adjacent_mixed_patches_dilute_and_cancel) ... ok
+test_distinct_ranked_peak_grid_and_half_support (tests.test_spatial_pooling.SpatialPoolingTests.test_distinct_ranked_peak_grid_and_half_support) ... ok
+test_edges_persistence_order_deduplication_and_missing_neighbors (tests.test_spatial_pooling.SpatialPoolingTests.test_edges_persistence_order_deduplication_and_missing_neighbors) ... ok
+test_fixed_weight_rgb_and_full_exclusion (tests.test_spatial_pooling.SpatialPoolingTests.test_fixed_weight_rgb_and_full_exclusion) ... ok
+test_gap_context_matching_and_hann_phase (tests.test_spatial_pooling.SpatialPoolingTests.test_gap_context_matching_and_hann_phase) ... ok
+test_independent_noise_vs_coherent_nuisance (tests.test_spatial_pooling.SpatialPoolingTests.test_independent_noise_vs_coherent_nuisance) ... ok
+
+======================================================================
+ERROR: test_pulsatility (unittest.loader._FailedTest.test_pulsatility)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_pulsatility
+Traceback (most recent call last):
+  File "C:\Users\Lakshay\miniconda3\Lib\unittest\loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+  File "C:\CODING\rppg_btp\Temporal_Superpixel_rPPG\tests\test_pulsatility.py", line 19, in <module>
+    from test_rgb_extraction import align, fixture
+ModuleNotFoundError: No module named 'test_rgb_extraction'
+
+
+----------------------------------------------------------------------
+Ran 67 tests in 7.865s
+
+FAILED (errors=1)

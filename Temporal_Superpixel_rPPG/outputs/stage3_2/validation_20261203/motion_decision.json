@@ -1,0 +1,6 @@
+{
+  "source_frames": [700, 849],
+  "result": "Short-segment tracking stability improved in both windows, with continued spatial-only fragmentation and observable forehead footprint drift.",
+  "recommendation": "Keep every-frame SLIC as the default. Carry the repair variant into a separately approved validation of at least 20 seconds with more meaningful motion.",
+  "longer_validation_run": false
+}

@@ -1,0 +1,8 @@
+{
+  "frozen_before_reference_parse": true,
+  "sha256": {
+    "frozen_reference_policy.json": "d29d25a774144f3d752a7d8f529d67c7076d6585723f64a643184c44b9d1899c",
+    "input_manifest.json": "09c32cd8f07763197951b01c0825c0ab8a97948e6801dee9f3f2f0d262197a2e"
+  },
+  "notes": "No offset search, clock stretching, prediction generation, reference-assisted selection or parameter fitting. Pilot is verified before historical reference parsing. Scope is the three named development recordings."
+}

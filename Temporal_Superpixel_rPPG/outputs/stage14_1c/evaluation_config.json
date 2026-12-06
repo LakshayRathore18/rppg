@@ -1,0 +1,19 @@
+{
+  "scenario": "exploratory_first_timestamp_rebased_nominal_zero",
+  "strict_available": false,
+  "max_reference_gap_seconds": 0.25,
+  "alignment": "Subtract each clock's own first timestamp, assume these instants coincide, and use archived exact window membership.",
+  "historical_policy_difference": "Stage 13.6 used the saved timestamp axis with assumed common zero. This scenario rebases both axes explicitly.",
+  "interpolation": "Historical reported HR, duplicate-time arithmetic mean, piecewise linear integral, no extrapolation",
+  "scenario_authorization": "Explicitly specified in Stage 14.1C prompt",
+  "seal": "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage14_1b\\prediction_freeze.json",
+  "seal_sha256": "7afd71e885376e045f2a5ff94c9494e1ccb957d91c91c3fb8939c8737fc1302e",
+  "recording": "subject_04_placeholder",
+  "independent_subject": false,
+  "frozen_config_sha256": {
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage13_7\\frozen_comparators.json": "ff7b78b41554a7d298b1f9e7154714fca462e8a0dd24f3f5e2366e4a0a77bc71",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage14_1b\\tracklet_config.json": "936d5775f675406fe0c9d84ca656e6c336e8b4993d297f1562f94fdb77e4e35e",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage14_1b\\extraction_config.json": "26ef483dbe3da603893e5b00468320212ff5fabd9c3166e8c1c5cbb09e31bb6b",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\outputs\\stage14_1b\\comparators.json": "ff7b78b41554a7d298b1f9e7154714fca462e8a0dd24f3f5e2366e4a0a77bc71"
+  }
+}

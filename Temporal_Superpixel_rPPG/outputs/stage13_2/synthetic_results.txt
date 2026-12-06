@@ -1,0 +1,18 @@
+test_cluster_cap_and_sign (test_selection_v2.SelectionV2Tests.test_cluster_cap_and_sign) ... ok
+test_duplicate_memberships_ties_chain_and_order (test_selection_v2.SelectionV2Tests.test_duplicate_memberships_ties_chain_and_order) ... ok
+test_fusion_and_invalid_clock (test_selection_v2.SelectionV2Tests.test_fusion_and_invalid_clock) ... ok
+test_half_support_arithmetic_and_scope (test_selection_v2.SelectionV2Tests.test_half_support_arithmetic_and_scope) ... ok
+test_known_missing_and_clipped_components (test_selection_v2.SelectionV2Tests.test_known_missing_and_clipped_components) ... ok
+test_stress_examples_and_log_outcomes (test_selection_v2.SelectionV2Tests.test_stress_examples_and_log_outcomes) ... Synthetic independent: V2-A=1.5 (best scores [2.0]), V2-B=1.5 (best scores [2.0])
+Synthetic duplicated_nuisance: V2-A=1.1 (best scores [6.0, 2.0]), V2-B=1.5 (best scores [2.0, 0.5])
+Synthetic correlated_pulse: V2-A=1.5 (best scores [2.0]), V2-B=no_group_with_minimum_distinct_ids_and_clusters (best scores [0.5])
+Synthetic phase_shift: V2-A=1.1 (best scores [6.0, 2.0]), V2-B=1.5 (best scores [2.0, 1.0])
+ok
+test_temporal_support_and_invalid_samples (test_selection_v2.SelectionV2Tests.test_temporal_support_and_invalid_samples) ... ok
+test_unsupported_competitor_and_singleton (test_selection_v2.SelectionV2Tests.test_unsupported_competitor_and_singleton) ... ok
+test_valid_fusion_reaches_the_frozen_estimator (test_selection_v2.SelectionV2Tests.test_valid_fusion_reaches_the_frozen_estimator) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.053s
+
+OK

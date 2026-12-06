@@ -23,12 +23,7 @@ ground_truth_*.json
 ground-truth/
 ground-truth.*
 
-# Local notes with recording-specific physiological reference values
-/Temporal_Superpixel_rPPG/README.md
-/research_progress_visuals_prompt.md
-/stages/stage_10_ground_truth_evaluation_prompt.md
-
-# Participant images and extracted frames
+# Images outside the reviewed research output tree
 participant_images/
 participant_frames/
 frames/
@@ -44,17 +39,38 @@ frames/
 *.heif
 *.avif
 
+# Archive-readable results and diagnostics from the project output tree.
+# New uploads are reviewed for size, duplication, participant permissions and secrets.
+*.log
+/Temporal_Superpixel_rPPG/outputs/**/*
+!/Temporal_Superpixel_rPPG/outputs/**/
+!/Temporal_Superpixel_rPPG/outputs/**/*.md
+!/Temporal_Superpixel_rPPG/outputs/**/*.csv
+!/Temporal_Superpixel_rPPG/outputs/**/*.json
+!/Temporal_Superpixel_rPPG/outputs/**/*test*.txt
+!/Temporal_Superpixel_rPPG/outputs/**/*test*.log
+!/Temporal_Superpixel_rPPG/outputs/**/*regression*.txt
+!/Temporal_Superpixel_rPPG/outputs/**/*smoke_status.log
+!/Temporal_Superpixel_rPPG/outputs/**/synthetic_results.txt
+!/Temporal_Superpixel_rPPG/outputs/.gitignore
+
 # Generated extraction caches and experiment outputs
 .cache/
 cache/
 extraction_cache/
 extraction_caches/
-outputs/
+label_maps/
+validity_maps/
+rgb_cache/
+*.csv.gz
 *.npy
 *.npz
-*.log
 *.tmp
 *.tmp.*
+**/outputs/**/ground_truth*.png
+**/outputs/**/raw_row_summary.csv
+**/outputs/**/rgb_observations.csv
+**/outputs/**/*.tmp.txt
 
 # Virtual environments, local builds, and Python caches
 .venv/

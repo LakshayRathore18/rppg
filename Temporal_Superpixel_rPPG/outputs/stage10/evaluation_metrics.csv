@@ -1,0 +1,7 @@
+method,population,scope,planned_windows,prediction_available,reference_available,algorithmically_unavailable,selection_rejected,fusion_rejected,unresolved_spectrum,evaluable_windows,mae_bpm,rmse_bpm,signed_bias_bpm,inference_status
+pos,native,all_planned,3,2,3,0,1,0,0,2,7.495836340851589,9.605685856308568,-7.495836340851589,insufficient_data_single_recording
+pos,native,common_planned,2,1,2,0,1,0,0,1,1.4890369999999962,1.4890369999999962,-1.4890369999999962,insufficient_data_single_recording
+pos,paired,matched_common,2,1,2,0,1,0,0,1,1.4890369999999962,1.4890369999999962,-1.4890369999999962,insufficient_data_single_recording
+chrom,native,all_planned,3,1,3,1,1,0,0,1,37.50042321621622,37.50042321621622,-37.50042321621622,insufficient_data_single_recording
+chrom,native,common_planned,2,1,2,0,1,0,0,1,37.50042321621622,37.50042321621622,-37.50042321621622,insufficient_data_single_recording
+chrom,paired,matched_common,2,1,2,0,1,0,0,1,37.50042321621622,37.50042321621622,-37.50042321621622,insufficient_data_single_recording

@@ -1,0 +1,5 @@
+{
+  "command": "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe -B stage12b.py --recording recording_02 --approval 12B --resume",
+  "analysis_source_sha256": "e74629074910d06eb04b7d03d143ada5befb5306f8a320f5aab35b6ccddc2355",
+  "recording_id": "recording_02"
+}

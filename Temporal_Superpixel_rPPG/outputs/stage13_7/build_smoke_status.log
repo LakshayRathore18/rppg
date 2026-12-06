@@ -1,0 +1,16 @@
+Stage 13.7 reference implementation probe
+git ls-remote (sandboxed): connection to github.com:443 unavailable.
+git ls-remote (approved public metadata read): bc661af4a0b5edd8a6d60599f3e7cdcbd05ad5d6 refs/heads/master
+GitHub recursive tree at pinned SHA: 12 files, no license or copying file.
+GitHub license API: HTTP 404 Not Found.
+Pinned public source access: succeeded in memory.
+Workspace-local CMake: 3.31.10.
+MinGW GCC from PATH: 6.3.0.
+Workspace-local MSVC binaries: VC Tools 14.39.33519.
+Workspace OpenCV SDK config: 5.1.0.
+OpenCV 3.4.1 SDK and GSL headers/libs: not located in inspected workspace build paths.
+wsl.exe --list --quiet: Access is denied. Wsl/EnumerateDistros/Service/E_ACCESSDENIED.
+License gate: blocked, applicable upstream permission not established.
+Configure/compile: not started. No compiler result exists.
+Synthetic smoke: not run. Numeric masks, parent behavior and RGB files not validated at runtime.
+Development clip: not run. No clip selected by error and no replacement method used.

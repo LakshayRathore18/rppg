@@ -1,0 +1,144 @@
+{
+  "stage1_lossless_frame_checks": [
+    0,
+    341,
+    683,
+    1025,
+    1367
+  ],
+  "stage4_original_region_mean_checks": [
+    [
+      0,
+      0,
+      753
+    ],
+    [
+      0,
+      74,
+      2574
+    ],
+    [
+      0,
+      148,
+      1360
+    ],
+    [
+      683,
+      2,
+      2586
+    ],
+    [
+      683,
+      142,
+      1778
+    ],
+    [
+      683,
+      6253,
+      2012
+    ],
+    [
+      1367,
+      2,
+      2678
+    ],
+    [
+      1367,
+      148,
+      1212
+    ],
+    [
+      1367,
+      12269,
+      1631
+    ]
+  ],
+  "detector": {
+    "interpreter": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe",
+    "python": "3.13.13",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "cv2_module": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+    "xml": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml",
+    "xml_sha256": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+    "classifier": "cv2.CascadeClassifier",
+    "threads": 1
+  },
+  "worker_command": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe -B C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\src\\face_roi_baseline.py C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml 480 640",
+  "actual_decoded_frames": 1368,
+  "expected_source_frames": 1368,
+  "verified_read_termination": true,
+  "dimensions": [
+    640,
+    480
+  ],
+  "decoder_backend": "MSMF",
+  "fps": 29.609362,
+  "decoder_span_s": 46.1678303,
+  "nominal_span_s": 46.167830296377204,
+  "statuses": {
+    "valid": 1368
+  },
+  "detection_counts": {
+    "1": 1368
+  },
+  "valid_roi_frames": 1368,
+  "detector_frame_denominator": 1368,
+  "first_failure": null,
+  "roi_area_pixels": {
+    "min": 10137,
+    "median": 10752.0,
+    "max": 11385
+  },
+  "invalid_frame_runs_half_open": [],
+  "runtime_seconds": {
+    "msmf_decode": 55.762144700682256,
+    "raw_pipe_and_detection": 68.84241280038259,
+    "measurement_and_checks": 1.427611200400861
+  },
+  "exact_worker_payload_verified": 1368,
+  "timing": {
+    "regular": true,
+    "measured_fps": 29.60936199767655,
+    "first_to_last_seconds": 46.1678303,
+    "max_period_error_fraction": 2.904698575889597e-06,
+    "max_drift_seconds": 4.996415725599945e-08
+  },
+  "segments": [
+    [
+      0,
+      1368
+    ]
+  ],
+  "candidate_coverage": {
+    "pos": {
+      "valid_samples": 1368,
+      "denominator": 1368,
+      "statuses": {
+        "valid": 1368
+      },
+      "processing_windows": {
+        "near_zero_channel_mean": 0,
+        "degenerate_projection": 0,
+        "degenerate_candidate": 0,
+        "usable": 1321
+      },
+      "extractor_seconds": 0.08320330001879483
+    },
+    "chrom": {
+      "valid_samples": 1366,
+      "denominator": 1368,
+      "statuses": {
+        "zero_hann_weight": 2,
+        "valid": 1366
+      },
+      "processing_windows": {
+        "near_zero_channel_mean": 0,
+        "degenerate_projection": 0,
+        "degenerate_candidate": 0,
+        "usable": 56
+      },
+      "extractor_seconds": 0.0076323999965097755
+    }
+  }
+}

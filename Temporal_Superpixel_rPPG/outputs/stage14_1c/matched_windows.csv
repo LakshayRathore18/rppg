@@ -1,0 +1,481 @@
+grid,method,left_branch,left_weight,left_duration,right_branch,right_weight,right_duration,window_index,start_seconds,end_seconds,first_frame,last_frame,reference_bpm,support,left_predicted_bpm,right_predicted_bpm,left_absolute_error,right_absolute_error,left_minus_right_absolute_error,within_5_gain,within_5_loss,within_5_left_only,within_5_right_only
+primary,pos,T-new,equal,8,T-long,equal,8,0,0.0,20.0,0,590,97.59916475,matched,59.4,64.19999999999999,38.19916475,33.39916475000001,4.79999999999999,False,False,False,False
+primary,pos,T-new,equal,8,T-long,equal,8,1,10.0,30.0,296,885,45.4198101925,matched,112.19999999999999,112.8,66.7801898075,67.38018980749999,-0.5999999999999943,False,False,False,False
+primary,pos,T-new,equal,8,T-long,equal,8,2,20.0,40.0,591,1180,5.051821250000001,matched,127.8,52.8,122.74817875,47.748178749999994,75.0,False,False,False,False
+primary,pos,T-new,equal,8,T-long,equal,8,3,30.0,50.0,886,1475,23.124163807500004,matched,60.0,82.8,36.875836192499996,59.67583619249999,-22.799999999999997,False,False,False,False
+primary,pos,T-new,equal,8,T-long,equal,8,4,40.0,60.0,1181,1770,54.405815,matched,75.0,75.0,20.594185000000003,20.594185000000003,0.0,False,False,False,False
+primary,pos,T-new,equal,8,T-all,equal,8,0,0.0,20.0,0,590,97.59916475,matched,59.4,64.19999999999999,38.19916475,33.39916475000001,4.79999999999999,False,False,False,False
+primary,pos,T-new,equal,8,T-all,equal,8,1,10.0,30.0,296,885,45.4198101925,matched,112.19999999999999,112.8,66.7801898075,67.38018980749999,-0.5999999999999943,False,False,False,False
+primary,pos,T-new,equal,8,T-all,equal,8,2,20.0,40.0,591,1180,5.051821250000001,matched,127.8,52.8,122.74817875,47.748178749999994,75.0,False,False,False,False
+primary,pos,T-new,equal,8,T-all,equal,8,3,30.0,50.0,886,1475,23.124163807500004,matched,60.0,90.0,36.875836192499996,66.8758361925,-30.000000000000007,False,False,False,False
+primary,pos,T-new,equal,8,T-all,equal,8,4,40.0,60.0,1181,1770,54.405815,matched,75.0,75.0,20.594185000000003,20.594185000000003,0.0,False,False,False,False
+primary,pos,T-long,equal,8,T20,equal,20,0,0.0,20.0,0,590,97.59916475,matched,64.19999999999999,95.39999999999999,33.39916475000001,2.1991647500000084,31.200000000000003,False,True,False,False
+primary,pos,T-long,equal,8,T20,equal,20,1,10.0,30.0,296,885,45.4198101925,matched,112.8,72.0,67.38018980749999,26.5801898075,40.79999999999999,False,False,False,False
+primary,pos,T-long,equal,8,T20,equal,20,2,20.0,40.0,591,1180,5.051821250000001,matched,52.8,51.0,47.748178749999994,45.94817875,1.7999999999999972,False,False,False,False
+primary,pos,T-long,equal,8,T20,equal,20,3,30.0,50.0,886,1475,23.124163807500004,matched,82.8,53.99999999999999,59.67583619249999,30.87583619249999,28.800000000000004,False,False,False,False
+primary,pos,T-long,equal,8,T20,equal,20,4,40.0,60.0,1181,1770,54.405815,matched,75.0,77.99999999999999,20.594185000000003,23.59418499999999,-2.999999999999986,False,False,False,False
+primary,pos,T-new,bounded,8,T-long,bounded,8,0,0.0,20.0,0,590,97.59916475,matched,60.0,64.19999999999999,37.59916475,33.39916475000001,4.199999999999989,False,False,False,False
+primary,pos,T-new,bounded,8,T-long,bounded,8,1,10.0,30.0,296,885,45.4198101925,matched,112.19999999999999,112.8,66.7801898075,67.38018980749999,-0.5999999999999943,False,False,False,False
+primary,pos,T-new,bounded,8,T-long,bounded,8,2,20.0,40.0,591,1180,5.051821250000001,matched,127.8,127.2,122.74817875,122.14817875,0.5999999999999943,False,False,False,False
+primary,pos,T-new,bounded,8,T-long,bounded,8,3,30.0,50.0,886,1475,23.124163807500004,matched,60.0,82.8,36.875836192499996,59.67583619249999,-22.799999999999997,False,False,False,False
+primary,pos,T-new,bounded,8,T-long,bounded,8,4,40.0,60.0,1181,1770,54.405815,matched,61.800000000000004,75.0,7.394185000000007,20.594185000000003,-13.199999999999996,False,False,False,False
+primary,pos,T-new,bounded,8,T-all,bounded,8,0,0.0,20.0,0,590,97.59916475,matched,60.0,64.19999999999999,37.59916475,33.39916475000001,4.199999999999989,False,False,False,False
+primary,pos,T-new,bounded,8,T-all,bounded,8,1,10.0,30.0,296,885,45.4198101925,matched,112.19999999999999,112.8,66.7801898075,67.38018980749999,-0.5999999999999943,False,False,False,False
+primary,pos,T-new,bounded,8,T-all,bounded,8,2,20.0,40.0,591,1180,5.051821250000001,matched,127.8,52.8,122.74817875,47.748178749999994,75.0,False,False,False,False
+primary,pos,T-new,bounded,8,T-all,bounded,8,3,30.0,50.0,886,1475,23.124163807500004,matched,60.0,90.0,36.875836192499996,66.8758361925,-30.000000000000007,False,False,False,False
+primary,pos,T-new,bounded,8,T-all,bounded,8,4,40.0,60.0,1181,1770,54.405815,matched,61.800000000000004,75.0,7.394185000000007,20.594185000000003,-13.199999999999996,False,False,False,False
+primary,pos,T-long,bounded,8,T20,equal,20,0,0.0,20.0,0,590,97.59916475,matched,64.19999999999999,95.39999999999999,33.39916475000001,2.1991647500000084,31.200000000000003,False,True,False,False
+primary,pos,T-long,bounded,8,T20,equal,20,1,10.0,30.0,296,885,45.4198101925,matched,112.8,72.0,67.38018980749999,26.5801898075,40.79999999999999,False,False,False,False
+primary,pos,T-long,bounded,8,T20,equal,20,2,20.0,40.0,591,1180,5.051821250000001,matched,127.2,51.0,122.14817875,45.94817875,76.2,False,False,False,False
+primary,pos,T-long,bounded,8,T20,equal,20,3,30.0,50.0,886,1475,23.124163807500004,matched,82.8,53.99999999999999,59.67583619249999,30.87583619249999,28.800000000000004,False,False,False,False
+primary,pos,T-long,bounded,8,T20,equal,20,4,40.0,60.0,1181,1770,54.405815,matched,75.0,77.99999999999999,20.594185000000003,23.59418499999999,-2.999999999999986,False,False,False,False
+primary,pos,T-long,bounded,8,T-long,equal,8,0,0.0,20.0,0,590,97.59916475,matched,64.19999999999999,64.19999999999999,33.39916475000001,33.39916475000001,0.0,False,False,False,False
+primary,pos,T-long,bounded,8,T-long,equal,8,1,10.0,30.0,296,885,45.4198101925,matched,112.8,112.8,67.38018980749999,67.38018980749999,0.0,False,False,False,False
+primary,pos,T-long,bounded,8,T-long,equal,8,2,20.0,40.0,591,1180,5.051821250000001,matched,127.2,52.8,122.14817875,47.748178749999994,74.4,False,False,False,False
+primary,pos,T-long,bounded,8,T-long,equal,8,3,30.0,50.0,886,1475,23.124163807500004,matched,82.8,82.8,59.67583619249999,59.67583619249999,0.0,False,False,False,False
+primary,pos,T-long,bounded,8,T-long,equal,8,4,40.0,60.0,1181,1770,54.405815,matched,75.0,75.0,20.594185000000003,20.594185000000003,0.0,False,False,False,False
+primary,pos,T-all,bounded,8,T-all,equal,8,0,0.0,20.0,0,590,97.59916475,matched,64.19999999999999,64.19999999999999,33.39916475000001,33.39916475000001,0.0,False,False,False,False
+primary,pos,T-all,bounded,8,T-all,equal,8,1,10.0,30.0,296,885,45.4198101925,matched,112.8,112.8,67.38018980749999,67.38018980749999,0.0,False,False,False,False
+primary,pos,T-all,bounded,8,T-all,equal,8,2,20.0,40.0,591,1180,5.051821250000001,matched,52.8,52.8,47.748178749999994,47.748178749999994,0.0,False,False,False,False
+primary,pos,T-all,bounded,8,T-all,equal,8,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,90.0,66.8758361925,66.8758361925,0.0,False,False,False,False
+primary,pos,T-all,bounded,8,T-all,equal,8,4,40.0,60.0,1181,1770,54.405815,matched,75.0,75.0,20.594185000000003,20.594185000000003,0.0,False,False,False,False
+primary,pos,T-new,bounded,8,T-new,equal,8,0,0.0,20.0,0,590,97.59916475,matched,60.0,59.4,37.59916475,38.19916475,-0.6000000000000014,False,False,False,False
+primary,pos,T-new,bounded,8,T-new,equal,8,1,10.0,30.0,296,885,45.4198101925,matched,112.19999999999999,112.19999999999999,66.7801898075,66.7801898075,0.0,False,False,False,False
+primary,pos,T-new,bounded,8,T-new,equal,8,2,20.0,40.0,591,1180,5.051821250000001,matched,127.8,127.8,122.74817875,122.74817875,0.0,False,False,False,False
+primary,pos,T-new,bounded,8,T-new,equal,8,3,30.0,50.0,886,1475,23.124163807500004,matched,60.0,60.0,36.875836192499996,36.875836192499996,0.0,False,False,False,False
+primary,pos,T-new,bounded,8,T-new,equal,8,4,40.0,60.0,1181,1770,54.405815,matched,61.800000000000004,75.0,7.394185000000007,20.594185000000003,-13.199999999999996,False,False,False,False
+primary,pos,T20,equal,20,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,95.39999999999999,,2.1991647500000084,,,False,False,True,False
+primary,pos,T20,equal,20,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,72.0,,26.5801898075,,,False,False,False,False
+primary,pos,T20,equal,20,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,51.0,,45.94817875,,,False,False,False,False
+primary,pos,T20,equal,20,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,left_only,53.99999999999999,,30.87583619249999,,,False,False,False,False
+primary,pos,T20,equal,20,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,77.99999999999999,,23.59418499999999,,,False,False,False,False
+primary,pos,T20,equal,20,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,matched,95.39999999999999,119.81920406091373,2.1991647500000084,22.220039310913734,-20.020874560913725,True,False,False,False
+primary,pos,T20,equal,20,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,72.0,132.02451620338982,26.5801898075,86.60470601088983,-60.02451620338983,False,False,False,False
+primary,pos,T20,equal,20,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,51.0,132.02451620338982,45.94817875,126.97269495338982,-81.02451620338982,False,False,False,False
+primary,pos,T20,equal,20,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,53.99999999999999,132.02451620338982,30.87583619249999,108.90035239588983,-78.02451620338984,False,False,False,False
+primary,pos,T20,equal,20,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,77.99999999999999,,23.59418499999999,,,False,False,False,False
+primary,pos,T-long,equal,8,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,64.19999999999999,,33.39916475000001,,,False,False,False,False
+primary,pos,T-long,equal,8,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,112.8,,67.38018980749999,,,False,False,False,False
+primary,pos,T-long,equal,8,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,52.8,,47.748178749999994,,,False,False,False,False
+primary,pos,T-long,equal,8,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,left_only,82.8,,59.67583619249999,,,False,False,False,False
+primary,pos,T-long,equal,8,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,pos,T-long,equal,8,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,matched,64.19999999999999,119.81920406091373,33.39916475000001,22.220039310913734,11.179125439086278,False,False,False,False
+primary,pos,T-long,equal,8,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,112.8,132.02451620338982,67.38018980749999,86.60470601088983,-19.22451620338984,False,False,False,False
+primary,pos,T-long,equal,8,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,52.8,132.02451620338982,47.748178749999994,126.97269495338982,-79.22451620338983,False,False,False,False
+primary,pos,T-long,equal,8,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,82.8,132.02451620338982,59.67583619249999,108.90035239588983,-49.22451620338983,False,False,False,False
+primary,pos,T-long,equal,8,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,pos,T-long,bounded,8,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,64.19999999999999,,33.39916475000001,,,False,False,False,False
+primary,pos,T-long,bounded,8,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,112.8,,67.38018980749999,,,False,False,False,False
+primary,pos,T-long,bounded,8,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,127.2,,122.14817875,,,False,False,False,False
+primary,pos,T-long,bounded,8,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,left_only,82.8,,59.67583619249999,,,False,False,False,False
+primary,pos,T-long,bounded,8,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,pos,T-long,bounded,8,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,matched,64.19999999999999,119.81920406091373,33.39916475000001,22.220039310913734,11.179125439086278,False,False,False,False
+primary,pos,T-long,bounded,8,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,112.8,132.02451620338982,67.38018980749999,86.60470601088983,-19.22451620338984,False,False,False,False
+primary,pos,T-long,bounded,8,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,127.2,132.02451620338982,122.14817875,126.97269495338982,-4.82451620338982,False,False,False,False
+primary,pos,T-long,bounded,8,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,82.8,132.02451620338982,59.67583619249999,108.90035239588983,-49.22451620338983,False,False,False,False
+primary,pos,T-long,bounded,8,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,pos,T-all,equal,8,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,64.19999999999999,,33.39916475000001,,,False,False,False,False
+primary,pos,T-all,equal,8,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,112.8,,67.38018980749999,,,False,False,False,False
+primary,pos,T-all,equal,8,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,52.8,,47.748178749999994,,,False,False,False,False
+primary,pos,T-all,equal,8,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,left_only,90.0,,66.8758361925,,,False,False,False,False
+primary,pos,T-all,equal,8,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,pos,T-all,equal,8,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,matched,64.19999999999999,119.81920406091373,33.39916475000001,22.220039310913734,11.179125439086278,False,False,False,False
+primary,pos,T-all,equal,8,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,112.8,132.02451620338982,67.38018980749999,86.60470601088983,-19.22451620338984,False,False,False,False
+primary,pos,T-all,equal,8,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,52.8,132.02451620338982,47.748178749999994,126.97269495338982,-79.22451620338983,False,False,False,False
+primary,pos,T-all,equal,8,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,132.02451620338982,66.8758361925,108.90035239588983,-42.02451620338982,False,False,False,False
+primary,pos,T-all,equal,8,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,pos,T-all,bounded,8,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,64.19999999999999,,33.39916475000001,,,False,False,False,False
+primary,pos,T-all,bounded,8,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,112.8,,67.38018980749999,,,False,False,False,False
+primary,pos,T-all,bounded,8,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,52.8,,47.748178749999994,,,False,False,False,False
+primary,pos,T-all,bounded,8,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,left_only,90.0,,66.8758361925,,,False,False,False,False
+primary,pos,T-all,bounded,8,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,pos,T-all,bounded,8,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,matched,64.19999999999999,119.81920406091373,33.39916475000001,22.220039310913734,11.179125439086278,False,False,False,False
+primary,pos,T-all,bounded,8,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,112.8,132.02451620338982,67.38018980749999,86.60470601088983,-19.22451620338984,False,False,False,False
+primary,pos,T-all,bounded,8,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,52.8,132.02451620338982,47.748178749999994,126.97269495338982,-79.22451620338983,False,False,False,False
+primary,pos,T-all,bounded,8,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,132.02451620338982,66.8758361925,108.90035239588983,-42.02451620338982,False,False,False,False
+primary,pos,T-all,bounded,8,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,pos,T-new,equal,8,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,59.4,,38.19916475,,,False,False,False,False
+primary,pos,T-new,equal,8,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,112.19999999999999,,66.7801898075,,,False,False,False,False
+primary,pos,T-new,equal,8,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,127.8,,122.74817875,,,False,False,False,False
+primary,pos,T-new,equal,8,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,left_only,60.0,,36.875836192499996,,,False,False,False,False
+primary,pos,T-new,equal,8,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,pos,T-new,equal,8,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,matched,59.4,119.81920406091373,38.19916475,22.220039310913734,15.979125439086268,False,False,False,False
+primary,pos,T-new,equal,8,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,112.19999999999999,132.02451620338982,66.7801898075,86.60470601088983,-19.824516203389834,False,False,False,False
+primary,pos,T-new,equal,8,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,127.8,132.02451620338982,122.74817875,126.97269495338982,-4.224516203389825,False,False,False,False
+primary,pos,T-new,equal,8,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,60.0,132.02451620338982,36.875836192499996,108.90035239588983,-72.02451620338982,False,False,False,False
+primary,pos,T-new,equal,8,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,pos,T-new,bounded,8,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,60.0,,37.59916475,,,False,False,False,False
+primary,pos,T-new,bounded,8,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,112.19999999999999,,66.7801898075,,,False,False,False,False
+primary,pos,T-new,bounded,8,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,127.8,,122.74817875,,,False,False,False,False
+primary,pos,T-new,bounded,8,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,left_only,60.0,,36.875836192499996,,,False,False,False,False
+primary,pos,T-new,bounded,8,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,61.800000000000004,,7.394185000000007,,,False,False,False,False
+primary,pos,T-new,bounded,8,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,matched,60.0,119.81920406091373,37.59916475,22.220039310913734,15.379125439086266,False,False,False,False
+primary,pos,T-new,bounded,8,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,112.19999999999999,132.02451620338982,66.7801898075,86.60470601088983,-19.824516203389834,False,False,False,False
+primary,pos,T-new,bounded,8,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,127.8,132.02451620338982,122.74817875,126.97269495338982,-4.224516203389825,False,False,False,False
+primary,pos,T-new,bounded,8,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,60.0,132.02451620338982,36.875836192499996,108.90035239588983,-72.02451620338982,False,False,False,False
+primary,pos,T-new,bounded,8,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,61.800000000000004,,7.394185000000007,,,False,False,False,False
+primary,pos,V1,historical,20,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,right_only,,119.81920406091373,,22.220039310913734,,False,False,False,False
+primary,pos,V1,historical,20,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,right_only,,132.02451620338982,,86.60470601088983,,False,False,False,False
+primary,pos,V1,historical,20,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,right_only,,132.02451620338982,,126.97269495338982,,False,False,False,False
+primary,pos,V1,historical,20,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,right_only,,132.02451620338982,,108.90035239588983,,False,False,False,False
+primary,pos,V1,historical,20,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,neither,,,,,,False,False,False,False
+primary,chrom,T-new,equal,8,T-long,equal,8,0,0.0,20.0,0,590,97.59916475,matched,72.0,79.80000000000001,25.59916475,17.79916474999999,7.800000000000011,False,False,False,False
+primary,chrom,T-new,equal,8,T-long,equal,8,1,10.0,30.0,296,885,45.4198101925,matched,79.19999999999999,105.0,33.78018980749999,59.5801898075,-25.80000000000001,False,False,False,False
+primary,chrom,T-new,equal,8,T-long,equal,8,2,20.0,40.0,591,1180,5.051821250000001,matched,105.0,82.2,99.94817875,77.14817875,22.799999999999997,False,False,False,False
+primary,chrom,T-new,equal,8,T-long,equal,8,3,30.0,50.0,886,1475,23.124163807500004,matched,150.0,90.0,126.8758361925,66.8758361925,60.0,False,False,False,False
+primary,chrom,T-new,equal,8,T-long,equal,8,4,40.0,60.0,1181,1770,54.405815,matched,75.0,82.2,20.594185000000003,27.794185000000006,-7.200000000000003,False,False,False,False
+primary,chrom,T-new,equal,8,T-all,equal,8,0,0.0,20.0,0,590,97.59916475,matched,72.0,79.80000000000001,25.59916475,17.79916474999999,7.800000000000011,False,False,False,False
+primary,chrom,T-new,equal,8,T-all,equal,8,1,10.0,30.0,296,885,45.4198101925,matched,79.19999999999999,105.0,33.78018980749999,59.5801898075,-25.80000000000001,False,False,False,False
+primary,chrom,T-new,equal,8,T-all,equal,8,2,20.0,40.0,591,1180,5.051821250000001,matched,105.0,82.2,99.94817875,77.14817875,22.799999999999997,False,False,False,False
+primary,chrom,T-new,equal,8,T-all,equal,8,3,30.0,50.0,886,1475,23.124163807500004,matched,150.0,90.0,126.8758361925,66.8758361925,60.0,False,False,False,False
+primary,chrom,T-new,equal,8,T-all,equal,8,4,40.0,60.0,1181,1770,54.405815,matched,75.0,75.0,20.594185000000003,20.594185000000003,0.0,False,False,False,False
+primary,chrom,T-long,equal,8,T20,equal,20,0,0.0,20.0,0,590,97.59916475,matched,79.80000000000001,86.39999999999999,17.79916474999999,11.199164750000008,6.59999999999998,False,False,False,False
+primary,chrom,T-long,equal,8,T20,equal,20,1,10.0,30.0,296,885,45.4198101925,matched,105.0,84.0,59.5801898075,38.5801898075,21.0,False,False,False,False
+primary,chrom,T-long,equal,8,T20,equal,20,2,20.0,40.0,591,1180,5.051821250000001,matched,82.2,84.0,77.14817875,78.94817875,-1.7999999999999972,False,False,False,False
+primary,chrom,T-long,equal,8,T20,equal,20,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,81.0,66.8758361925,57.875836192499996,9.000000000000007,False,False,False,False
+primary,chrom,T-long,equal,8,T20,equal,20,4,40.0,60.0,1181,1770,54.405815,matched,82.2,81.0,27.794185000000006,26.594185000000003,1.2000000000000028,False,False,False,False
+primary,chrom,T-new,bounded,8,T-long,bounded,8,0,0.0,20.0,0,590,97.59916475,matched,72.0,80.39999999999999,25.59916475,17.19916475000001,8.399999999999991,False,False,False,False
+primary,chrom,T-new,bounded,8,T-long,bounded,8,1,10.0,30.0,296,885,45.4198101925,matched,80.39999999999999,105.0,34.98018980749999,59.5801898075,-24.60000000000001,False,False,False,False
+primary,chrom,T-new,bounded,8,T-long,bounded,8,2,20.0,40.0,591,1180,5.051821250000001,matched,105.0,82.2,99.94817875,77.14817875,22.799999999999997,False,False,False,False
+primary,chrom,T-new,bounded,8,T-long,bounded,8,3,30.0,50.0,886,1475,23.124163807500004,matched,150.0,90.0,126.8758361925,66.8758361925,60.0,False,False,False,False
+primary,chrom,T-new,bounded,8,T-long,bounded,8,4,40.0,60.0,1181,1770,54.405815,matched,75.0,82.2,20.594185000000003,27.794185000000006,-7.200000000000003,False,False,False,False
+primary,chrom,T-new,bounded,8,T-all,bounded,8,0,0.0,20.0,0,590,97.59916475,matched,72.0,79.80000000000001,25.59916475,17.79916474999999,7.800000000000011,False,False,False,False
+primary,chrom,T-new,bounded,8,T-all,bounded,8,1,10.0,30.0,296,885,45.4198101925,matched,80.39999999999999,105.0,34.98018980749999,59.5801898075,-24.60000000000001,False,False,False,False
+primary,chrom,T-new,bounded,8,T-all,bounded,8,2,20.0,40.0,591,1180,5.051821250000001,matched,105.0,82.2,99.94817875,77.14817875,22.799999999999997,False,False,False,False
+primary,chrom,T-new,bounded,8,T-all,bounded,8,3,30.0,50.0,886,1475,23.124163807500004,matched,150.0,90.0,126.8758361925,66.8758361925,60.0,False,False,False,False
+primary,chrom,T-new,bounded,8,T-all,bounded,8,4,40.0,60.0,1181,1770,54.405815,matched,75.0,75.0,20.594185000000003,20.594185000000003,0.0,False,False,False,False
+primary,chrom,T-long,bounded,8,T20,equal,20,0,0.0,20.0,0,590,97.59916475,matched,80.39999999999999,86.39999999999999,17.19916475000001,11.199164750000008,6.0,False,False,False,False
+primary,chrom,T-long,bounded,8,T20,equal,20,1,10.0,30.0,296,885,45.4198101925,matched,105.0,84.0,59.5801898075,38.5801898075,21.0,False,False,False,False
+primary,chrom,T-long,bounded,8,T20,equal,20,2,20.0,40.0,591,1180,5.051821250000001,matched,82.2,84.0,77.14817875,78.94817875,-1.7999999999999972,False,False,False,False
+primary,chrom,T-long,bounded,8,T20,equal,20,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,81.0,66.8758361925,57.875836192499996,9.000000000000007,False,False,False,False
+primary,chrom,T-long,bounded,8,T20,equal,20,4,40.0,60.0,1181,1770,54.405815,matched,82.2,81.0,27.794185000000006,26.594185000000003,1.2000000000000028,False,False,False,False
+primary,chrom,T-long,bounded,8,T-long,equal,8,0,0.0,20.0,0,590,97.59916475,matched,80.39999999999999,79.80000000000001,17.19916475000001,17.79916474999999,-0.5999999999999801,False,False,False,False
+primary,chrom,T-long,bounded,8,T-long,equal,8,1,10.0,30.0,296,885,45.4198101925,matched,105.0,105.0,59.5801898075,59.5801898075,0.0,False,False,False,False
+primary,chrom,T-long,bounded,8,T-long,equal,8,2,20.0,40.0,591,1180,5.051821250000001,matched,82.2,82.2,77.14817875,77.14817875,0.0,False,False,False,False
+primary,chrom,T-long,bounded,8,T-long,equal,8,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,90.0,66.8758361925,66.8758361925,0.0,False,False,False,False
+primary,chrom,T-long,bounded,8,T-long,equal,8,4,40.0,60.0,1181,1770,54.405815,matched,82.2,82.2,27.794185000000006,27.794185000000006,0.0,False,False,False,False
+primary,chrom,T-all,bounded,8,T-all,equal,8,0,0.0,20.0,0,590,97.59916475,matched,79.80000000000001,79.80000000000001,17.79916474999999,17.79916474999999,0.0,False,False,False,False
+primary,chrom,T-all,bounded,8,T-all,equal,8,1,10.0,30.0,296,885,45.4198101925,matched,105.0,105.0,59.5801898075,59.5801898075,0.0,False,False,False,False
+primary,chrom,T-all,bounded,8,T-all,equal,8,2,20.0,40.0,591,1180,5.051821250000001,matched,82.2,82.2,77.14817875,77.14817875,0.0,False,False,False,False
+primary,chrom,T-all,bounded,8,T-all,equal,8,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,90.0,66.8758361925,66.8758361925,0.0,False,False,False,False
+primary,chrom,T-all,bounded,8,T-all,equal,8,4,40.0,60.0,1181,1770,54.405815,matched,75.0,75.0,20.594185000000003,20.594185000000003,0.0,False,False,False,False
+primary,chrom,T-new,bounded,8,T-new,equal,8,0,0.0,20.0,0,590,97.59916475,matched,72.0,72.0,25.59916475,25.59916475,0.0,False,False,False,False
+primary,chrom,T-new,bounded,8,T-new,equal,8,1,10.0,30.0,296,885,45.4198101925,matched,80.39999999999999,79.19999999999999,34.98018980749999,33.78018980749999,1.2000000000000028,False,False,False,False
+primary,chrom,T-new,bounded,8,T-new,equal,8,2,20.0,40.0,591,1180,5.051821250000001,matched,105.0,105.0,99.94817875,99.94817875,0.0,False,False,False,False
+primary,chrom,T-new,bounded,8,T-new,equal,8,3,30.0,50.0,886,1475,23.124163807500004,matched,150.0,150.0,126.8758361925,126.8758361925,0.0,False,False,False,False
+primary,chrom,T-new,bounded,8,T-new,equal,8,4,40.0,60.0,1181,1770,54.405815,matched,75.0,75.0,20.594185000000003,20.594185000000003,0.0,False,False,False,False
+primary,chrom,T20,equal,20,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,86.39999999999999,,11.199164750000008,,,False,False,False,False
+primary,chrom,T20,equal,20,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,84.0,,38.5801898075,,,False,False,False,False
+primary,chrom,T20,equal,20,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,84.0,,78.94817875,,,False,False,False,False
+primary,chrom,T20,equal,20,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,81.0,81.0150440338983,57.875836192499996,57.8908802263983,-0.015044033898305997,False,False,False,False
+primary,chrom,T20,equal,20,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,81.0,,26.594185000000003,,,False,False,False,False
+primary,chrom,T20,equal,20,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,86.39999999999999,,11.199164750000008,,,False,False,False,False
+primary,chrom,T20,equal,20,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,84.0,132.02451620338982,38.5801898075,86.60470601088983,-48.02451620338983,False,False,False,False
+primary,chrom,T20,equal,20,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,84.0,132.02451620338982,78.94817875,126.97269495338982,-48.02451620338982,False,False,False,False
+primary,chrom,T20,equal,20,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,81.0,132.02451620338982,57.875836192499996,108.90035239588983,-51.02451620338983,False,False,False,False
+primary,chrom,T20,equal,20,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,81.0,,26.594185000000003,,,False,False,False,False
+primary,chrom,T-long,equal,8,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,79.80000000000001,,17.79916474999999,,,False,False,False,False
+primary,chrom,T-long,equal,8,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,105.0,,59.5801898075,,,False,False,False,False
+primary,chrom,T-long,equal,8,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,82.2,,77.14817875,,,False,False,False,False
+primary,chrom,T-long,equal,8,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,81.0150440338983,66.8758361925,57.8908802263983,8.984955966101701,False,False,False,False
+primary,chrom,T-long,equal,8,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,82.2,,27.794185000000006,,,False,False,False,False
+primary,chrom,T-long,equal,8,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,79.80000000000001,,17.79916474999999,,,False,False,False,False
+primary,chrom,T-long,equal,8,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,105.0,132.02451620338982,59.5801898075,86.60470601088983,-27.02451620338983,False,False,False,False
+primary,chrom,T-long,equal,8,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,82.2,132.02451620338982,77.14817875,126.97269495338982,-49.82451620338982,False,False,False,False
+primary,chrom,T-long,equal,8,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,132.02451620338982,66.8758361925,108.90035239588983,-42.02451620338982,False,False,False,False
+primary,chrom,T-long,equal,8,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,82.2,,27.794185000000006,,,False,False,False,False
+primary,chrom,T-long,bounded,8,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,80.39999999999999,,17.19916475000001,,,False,False,False,False
+primary,chrom,T-long,bounded,8,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,105.0,,59.5801898075,,,False,False,False,False
+primary,chrom,T-long,bounded,8,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,82.2,,77.14817875,,,False,False,False,False
+primary,chrom,T-long,bounded,8,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,81.0150440338983,66.8758361925,57.8908802263983,8.984955966101701,False,False,False,False
+primary,chrom,T-long,bounded,8,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,82.2,,27.794185000000006,,,False,False,False,False
+primary,chrom,T-long,bounded,8,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,80.39999999999999,,17.19916475000001,,,False,False,False,False
+primary,chrom,T-long,bounded,8,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,105.0,132.02451620338982,59.5801898075,86.60470601088983,-27.02451620338983,False,False,False,False
+primary,chrom,T-long,bounded,8,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,82.2,132.02451620338982,77.14817875,126.97269495338982,-49.82451620338982,False,False,False,False
+primary,chrom,T-long,bounded,8,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,132.02451620338982,66.8758361925,108.90035239588983,-42.02451620338982,False,False,False,False
+primary,chrom,T-long,bounded,8,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,82.2,,27.794185000000006,,,False,False,False,False
+primary,chrom,T-all,equal,8,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,79.80000000000001,,17.79916474999999,,,False,False,False,False
+primary,chrom,T-all,equal,8,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,105.0,,59.5801898075,,,False,False,False,False
+primary,chrom,T-all,equal,8,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,82.2,,77.14817875,,,False,False,False,False
+primary,chrom,T-all,equal,8,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,81.0150440338983,66.8758361925,57.8908802263983,8.984955966101701,False,False,False,False
+primary,chrom,T-all,equal,8,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,chrom,T-all,equal,8,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,79.80000000000001,,17.79916474999999,,,False,False,False,False
+primary,chrom,T-all,equal,8,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,105.0,132.02451620338982,59.5801898075,86.60470601088983,-27.02451620338983,False,False,False,False
+primary,chrom,T-all,equal,8,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,82.2,132.02451620338982,77.14817875,126.97269495338982,-49.82451620338982,False,False,False,False
+primary,chrom,T-all,equal,8,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,132.02451620338982,66.8758361925,108.90035239588983,-42.02451620338982,False,False,False,False
+primary,chrom,T-all,equal,8,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,chrom,T-all,bounded,8,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,79.80000000000001,,17.79916474999999,,,False,False,False,False
+primary,chrom,T-all,bounded,8,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,105.0,,59.5801898075,,,False,False,False,False
+primary,chrom,T-all,bounded,8,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,82.2,,77.14817875,,,False,False,False,False
+primary,chrom,T-all,bounded,8,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,81.0150440338983,66.8758361925,57.8908802263983,8.984955966101701,False,False,False,False
+primary,chrom,T-all,bounded,8,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,chrom,T-all,bounded,8,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,79.80000000000001,,17.79916474999999,,,False,False,False,False
+primary,chrom,T-all,bounded,8,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,105.0,132.02451620338982,59.5801898075,86.60470601088983,-27.02451620338983,False,False,False,False
+primary,chrom,T-all,bounded,8,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,82.2,132.02451620338982,77.14817875,126.97269495338982,-49.82451620338982,False,False,False,False
+primary,chrom,T-all,bounded,8,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,90.0,132.02451620338982,66.8758361925,108.90035239588983,-42.02451620338982,False,False,False,False
+primary,chrom,T-all,bounded,8,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,chrom,T-new,equal,8,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,72.0,,25.59916475,,,False,False,False,False
+primary,chrom,T-new,equal,8,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,79.19999999999999,,33.78018980749999,,,False,False,False,False
+primary,chrom,T-new,equal,8,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,105.0,,99.94817875,,,False,False,False,False
+primary,chrom,T-new,equal,8,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,150.0,81.0150440338983,126.8758361925,57.8908802263983,68.9849559661017,False,False,False,False
+primary,chrom,T-new,equal,8,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,chrom,T-new,equal,8,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,72.0,,25.59916475,,,False,False,False,False
+primary,chrom,T-new,equal,8,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,79.19999999999999,132.02451620338982,33.78018980749999,86.60470601088983,-52.82451620338984,False,False,False,False
+primary,chrom,T-new,equal,8,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,105.0,132.02451620338982,99.94817875,126.97269495338982,-27.024516203389823,False,False,False,False
+primary,chrom,T-new,equal,8,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,150.0,132.02451620338982,126.8758361925,108.90035239588983,17.975483796610177,False,False,False,False
+primary,chrom,T-new,equal,8,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,chrom,T-new,bounded,8,V1,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,72.0,,25.59916475,,,False,False,False,False
+primary,chrom,T-new,bounded,8,V1,historical,20,1,10.0,30.0,296,885,45.4198101925,left_only,80.39999999999999,,34.98018980749999,,,False,False,False,False
+primary,chrom,T-new,bounded,8,V1,historical,20,2,20.0,40.0,591,1180,5.051821250000001,left_only,105.0,,99.94817875,,,False,False,False,False
+primary,chrom,T-new,bounded,8,V1,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,150.0,81.0150440338983,126.8758361925,57.8908802263983,68.9849559661017,False,False,False,False
+primary,chrom,T-new,bounded,8,V1,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,chrom,T-new,bounded,8,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,left_only,72.0,,25.59916475,,,False,False,False,False
+primary,chrom,T-new,bounded,8,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,matched,80.39999999999999,132.02451620338982,34.98018980749999,86.60470601088983,-51.62451620338984,False,False,False,False
+primary,chrom,T-new,bounded,8,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,matched,105.0,132.02451620338982,99.94817875,126.97269495338982,-27.024516203389823,False,False,False,False
+primary,chrom,T-new,bounded,8,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,150.0,132.02451620338982,126.8758361925,108.90035239588983,17.975483796610177,False,False,False,False
+primary,chrom,T-new,bounded,8,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,left_only,75.0,,20.594185000000003,,,False,False,False,False
+primary,chrom,V1,historical,20,Face ROI,historical,20,0,0.0,20.0,0,590,97.59916475,neither,,,,,,False,False,False,False
+primary,chrom,V1,historical,20,Face ROI,historical,20,1,10.0,30.0,296,885,45.4198101925,right_only,,132.02451620338982,,86.60470601088983,,False,False,False,False
+primary,chrom,V1,historical,20,Face ROI,historical,20,2,20.0,40.0,591,1180,5.051821250000001,right_only,,132.02451620338982,,126.97269495338982,,False,False,False,False
+primary,chrom,V1,historical,20,Face ROI,historical,20,3,30.0,50.0,886,1475,23.124163807500004,matched,81.0150440338983,132.02451620338982,57.8908802263983,108.90035239588983,-51.009472169491524,False,False,False,False
+primary,chrom,V1,historical,20,Face ROI,historical,20,4,40.0,60.0,1181,1770,54.405815,neither,,,,,,False,False,False,False
+secondary,pos,T-new,equal,8,T-long,equal,8,0,1.0,21.0,30,619,92.42946475,matched,60.0,75.0,32.429464749999994,17.429464749999994,15.0,False,False,False,False
+secondary,pos,T-new,equal,8,T-long,equal,8,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,120.0,80.4141248075,80.4141248075,0.0,False,False,False,False
+secondary,pos,T-new,equal,8,T-long,equal,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,52.8,52.8,47.667728749999995,47.667728749999995,0.0,False,False,False,False
+secondary,pos,T-new,equal,8,T-long,equal,8,3,31.0,51.0,915,1504,24.0844013075,matched,60.0,75.0,35.9155986925,50.9155986925,-15.0,False,False,False,False
+secondary,pos,T-new,equal,8,T-long,equal,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,105.0,75.0,44.72037350000001,14.720373500000008,30.0,False,False,False,False
+secondary,pos,T-new,equal,8,T-all,equal,8,0,1.0,21.0,30,619,92.42946475,matched,60.0,60.0,32.429464749999994,32.429464749999994,0.0,False,False,False,False
+secondary,pos,T-new,equal,8,T-all,equal,8,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,120.0,80.4141248075,80.4141248075,0.0,False,False,False,False
+secondary,pos,T-new,equal,8,T-all,equal,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,52.8,52.8,47.667728749999995,47.667728749999995,0.0,False,False,False,False
+secondary,pos,T-new,equal,8,T-all,equal,8,3,31.0,51.0,915,1504,24.0844013075,matched,60.0,75.0,35.9155986925,50.9155986925,-15.0,False,False,False,False
+secondary,pos,T-new,equal,8,T-all,equal,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,105.0,75.0,44.72037350000001,14.720373500000008,30.0,False,False,False,False
+secondary,pos,T-long,equal,8,T20,equal,20,0,1.0,21.0,30,619,92.42946475,matched,75.0,92.99999999999999,17.429464749999994,0.5705352499999918,16.858929500000002,False,True,False,False
+secondary,pos,T-long,equal,8,T20,equal,20,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,129.0,80.4141248075,89.4141248075,-9.0,False,False,False,False
+secondary,pos,T-long,equal,8,T20,equal,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,52.8,51.0,47.667728749999995,45.86772875,1.7999999999999972,False,False,False,False
+secondary,pos,T-long,equal,8,T20,equal,20,3,31.0,51.0,915,1504,24.0844013075,matched,75.0,53.99999999999999,50.9155986925,29.915598692499994,21.000000000000004,False,False,False,False
+secondary,pos,T-long,equal,8,T20,equal,20,4,41.0,61.0,1210,1799,60.27962649999999,matched,75.0,77.99999999999999,14.720373500000008,17.720373499999994,-2.999999999999986,False,False,False,False
+secondary,pos,T-new,bounded,8,T-long,bounded,8,0,1.0,21.0,30,619,92.42946475,matched,60.0,75.0,32.429464749999994,17.429464749999994,15.0,False,False,False,False
+secondary,pos,T-new,bounded,8,T-long,bounded,8,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,120.0,80.4141248075,80.4141248075,0.0,False,False,False,False
+secondary,pos,T-new,bounded,8,T-long,bounded,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,127.2,52.8,122.06772875,47.667728749999995,74.4,False,False,False,False
+secondary,pos,T-new,bounded,8,T-long,bounded,8,3,31.0,51.0,915,1504,24.0844013075,matched,60.0,75.0,35.9155986925,50.9155986925,-15.0,False,False,False,False
+secondary,pos,T-new,bounded,8,T-long,bounded,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,105.0,75.0,44.72037350000001,14.720373500000008,30.0,False,False,False,False
+secondary,pos,T-new,bounded,8,T-all,bounded,8,0,1.0,21.0,30,619,92.42946475,matched,60.0,60.0,32.429464749999994,32.429464749999994,0.0,False,False,False,False
+secondary,pos,T-new,bounded,8,T-all,bounded,8,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,120.0,80.4141248075,80.4141248075,0.0,False,False,False,False
+secondary,pos,T-new,bounded,8,T-all,bounded,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,127.2,52.8,122.06772875,47.667728749999995,74.4,False,False,False,False
+secondary,pos,T-new,bounded,8,T-all,bounded,8,3,31.0,51.0,915,1504,24.0844013075,matched,60.0,75.0,35.9155986925,50.9155986925,-15.0,False,False,False,False
+secondary,pos,T-new,bounded,8,T-all,bounded,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,105.0,75.0,44.72037350000001,14.720373500000008,30.0,False,False,False,False
+secondary,pos,T-long,bounded,8,T20,equal,20,0,1.0,21.0,30,619,92.42946475,matched,75.0,92.99999999999999,17.429464749999994,0.5705352499999918,16.858929500000002,False,True,False,False
+secondary,pos,T-long,bounded,8,T20,equal,20,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,129.0,80.4141248075,89.4141248075,-9.0,False,False,False,False
+secondary,pos,T-long,bounded,8,T20,equal,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,52.8,51.0,47.667728749999995,45.86772875,1.7999999999999972,False,False,False,False
+secondary,pos,T-long,bounded,8,T20,equal,20,3,31.0,51.0,915,1504,24.0844013075,matched,75.0,53.99999999999999,50.9155986925,29.915598692499994,21.000000000000004,False,False,False,False
+secondary,pos,T-long,bounded,8,T20,equal,20,4,41.0,61.0,1210,1799,60.27962649999999,matched,75.0,77.99999999999999,14.720373500000008,17.720373499999994,-2.999999999999986,False,False,False,False
+secondary,pos,T-long,bounded,8,T-long,equal,8,0,1.0,21.0,30,619,92.42946475,matched,75.0,75.0,17.429464749999994,17.429464749999994,0.0,False,False,False,False
+secondary,pos,T-long,bounded,8,T-long,equal,8,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,120.0,80.4141248075,80.4141248075,0.0,False,False,False,False
+secondary,pos,T-long,bounded,8,T-long,equal,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,52.8,52.8,47.667728749999995,47.667728749999995,0.0,False,False,False,False
+secondary,pos,T-long,bounded,8,T-long,equal,8,3,31.0,51.0,915,1504,24.0844013075,matched,75.0,75.0,50.9155986925,50.9155986925,0.0,False,False,False,False
+secondary,pos,T-long,bounded,8,T-long,equal,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,75.0,75.0,14.720373500000008,14.720373500000008,0.0,False,False,False,False
+secondary,pos,T-all,bounded,8,T-all,equal,8,0,1.0,21.0,30,619,92.42946475,matched,60.0,60.0,32.429464749999994,32.429464749999994,0.0,False,False,False,False
+secondary,pos,T-all,bounded,8,T-all,equal,8,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,120.0,80.4141248075,80.4141248075,0.0,False,False,False,False
+secondary,pos,T-all,bounded,8,T-all,equal,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,52.8,52.8,47.667728749999995,47.667728749999995,0.0,False,False,False,False
+secondary,pos,T-all,bounded,8,T-all,equal,8,3,31.0,51.0,915,1504,24.0844013075,matched,75.0,75.0,50.9155986925,50.9155986925,0.0,False,False,False,False
+secondary,pos,T-all,bounded,8,T-all,equal,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,75.0,75.0,14.720373500000008,14.720373500000008,0.0,False,False,False,False
+secondary,pos,T-new,bounded,8,T-new,equal,8,0,1.0,21.0,30,619,92.42946475,matched,60.0,60.0,32.429464749999994,32.429464749999994,0.0,False,False,False,False
+secondary,pos,T-new,bounded,8,T-new,equal,8,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,120.0,80.4141248075,80.4141248075,0.0,False,False,False,False
+secondary,pos,T-new,bounded,8,T-new,equal,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,127.2,52.8,122.06772875,47.667728749999995,74.4,False,False,False,False
+secondary,pos,T-new,bounded,8,T-new,equal,8,3,31.0,51.0,915,1504,24.0844013075,matched,60.0,60.0,35.9155986925,35.9155986925,0.0,False,False,False,False
+secondary,pos,T-new,bounded,8,T-new,equal,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,105.0,105.0,44.72037350000001,44.72037350000001,0.0,False,False,False,False
+secondary,pos,T20,equal,20,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,92.99999999999999,,0.5705352499999918,,,False,False,True,False
+secondary,pos,T20,equal,20,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,129.0,,89.4141248075,,,False,False,False,False
+secondary,pos,T20,equal,20,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,left_only,51.0,,45.86772875,,,False,False,False,False
+secondary,pos,T20,equal,20,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,53.99999999999999,,29.915598692499994,,,False,False,False,False
+secondary,pos,T20,equal,20,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,77.99999999999999,,17.720373499999994,,,False,False,False,False
+secondary,pos,T20,equal,20,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,92.99999999999999,120.02228745762713,0.5705352499999918,27.592822707627136,-27.022287457627144,True,False,False,False
+secondary,pos,T20,equal,20,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,129.0,132.02451620338982,89.4141248075,92.43864101088982,-3.0245162033898225,False,False,False,False
+secondary,pos,T20,equal,20,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,51.0,132.02451620338982,45.86772875,126.89224495338982,-81.02451620338982,False,False,False,False
+secondary,pos,T20,equal,20,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,53.99999999999999,,29.915598692499994,,,False,False,False,False
+secondary,pos,T20,equal,20,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,77.99999999999999,,17.720373499999994,,,False,False,False,False
+secondary,pos,T-long,equal,8,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,75.0,,17.429464749999994,,,False,False,False,False
+secondary,pos,T-long,equal,8,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,120.0,,80.4141248075,,,False,False,False,False
+secondary,pos,T-long,equal,8,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,left_only,52.8,,47.667728749999995,,,False,False,False,False
+secondary,pos,T-long,equal,8,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,75.0,,50.9155986925,,,False,False,False,False
+secondary,pos,T-long,equal,8,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,75.0,,14.720373500000008,,,False,False,False,False
+secondary,pos,T-long,equal,8,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,75.0,120.02228745762713,17.429464749999994,27.592822707627136,-10.163357957627142,False,False,False,False
+secondary,pos,T-long,equal,8,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,132.02451620338982,80.4141248075,92.43864101088982,-12.024516203389823,False,False,False,False
+secondary,pos,T-long,equal,8,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,52.8,132.02451620338982,47.667728749999995,126.89224495338982,-79.22451620338983,False,False,False,False
+secondary,pos,T-long,equal,8,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,75.0,,50.9155986925,,,False,False,False,False
+secondary,pos,T-long,equal,8,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,75.0,,14.720373500000008,,,False,False,False,False
+secondary,pos,T-long,bounded,8,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,75.0,,17.429464749999994,,,False,False,False,False
+secondary,pos,T-long,bounded,8,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,120.0,,80.4141248075,,,False,False,False,False
+secondary,pos,T-long,bounded,8,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,left_only,52.8,,47.667728749999995,,,False,False,False,False
+secondary,pos,T-long,bounded,8,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,75.0,,50.9155986925,,,False,False,False,False
+secondary,pos,T-long,bounded,8,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,75.0,,14.720373500000008,,,False,False,False,False
+secondary,pos,T-long,bounded,8,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,75.0,120.02228745762713,17.429464749999994,27.592822707627136,-10.163357957627142,False,False,False,False
+secondary,pos,T-long,bounded,8,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,132.02451620338982,80.4141248075,92.43864101088982,-12.024516203389823,False,False,False,False
+secondary,pos,T-long,bounded,8,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,52.8,132.02451620338982,47.667728749999995,126.89224495338982,-79.22451620338983,False,False,False,False
+secondary,pos,T-long,bounded,8,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,75.0,,50.9155986925,,,False,False,False,False
+secondary,pos,T-long,bounded,8,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,75.0,,14.720373500000008,,,False,False,False,False
+secondary,pos,T-all,equal,8,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,60.0,,32.429464749999994,,,False,False,False,False
+secondary,pos,T-all,equal,8,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,120.0,,80.4141248075,,,False,False,False,False
+secondary,pos,T-all,equal,8,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,left_only,52.8,,47.667728749999995,,,False,False,False,False
+secondary,pos,T-all,equal,8,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,75.0,,50.9155986925,,,False,False,False,False
+secondary,pos,T-all,equal,8,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,75.0,,14.720373500000008,,,False,False,False,False
+secondary,pos,T-all,equal,8,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,60.0,120.02228745762713,32.429464749999994,27.592822707627136,4.836642042372858,False,False,False,False
+secondary,pos,T-all,equal,8,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,132.02451620338982,80.4141248075,92.43864101088982,-12.024516203389823,False,False,False,False
+secondary,pos,T-all,equal,8,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,52.8,132.02451620338982,47.667728749999995,126.89224495338982,-79.22451620338983,False,False,False,False
+secondary,pos,T-all,equal,8,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,75.0,,50.9155986925,,,False,False,False,False
+secondary,pos,T-all,equal,8,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,75.0,,14.720373500000008,,,False,False,False,False
+secondary,pos,T-all,bounded,8,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,60.0,,32.429464749999994,,,False,False,False,False
+secondary,pos,T-all,bounded,8,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,120.0,,80.4141248075,,,False,False,False,False
+secondary,pos,T-all,bounded,8,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,left_only,52.8,,47.667728749999995,,,False,False,False,False
+secondary,pos,T-all,bounded,8,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,75.0,,50.9155986925,,,False,False,False,False
+secondary,pos,T-all,bounded,8,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,75.0,,14.720373500000008,,,False,False,False,False
+secondary,pos,T-all,bounded,8,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,60.0,120.02228745762713,32.429464749999994,27.592822707627136,4.836642042372858,False,False,False,False
+secondary,pos,T-all,bounded,8,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,132.02451620338982,80.4141248075,92.43864101088982,-12.024516203389823,False,False,False,False
+secondary,pos,T-all,bounded,8,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,52.8,132.02451620338982,47.667728749999995,126.89224495338982,-79.22451620338983,False,False,False,False
+secondary,pos,T-all,bounded,8,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,75.0,,50.9155986925,,,False,False,False,False
+secondary,pos,T-all,bounded,8,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,75.0,,14.720373500000008,,,False,False,False,False
+secondary,pos,T-new,equal,8,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,60.0,,32.429464749999994,,,False,False,False,False
+secondary,pos,T-new,equal,8,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,120.0,,80.4141248075,,,False,False,False,False
+secondary,pos,T-new,equal,8,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,left_only,52.8,,47.667728749999995,,,False,False,False,False
+secondary,pos,T-new,equal,8,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,60.0,,35.9155986925,,,False,False,False,False
+secondary,pos,T-new,equal,8,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,105.0,,44.72037350000001,,,False,False,False,False
+secondary,pos,T-new,equal,8,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,60.0,120.02228745762713,32.429464749999994,27.592822707627136,4.836642042372858,False,False,False,False
+secondary,pos,T-new,equal,8,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,132.02451620338982,80.4141248075,92.43864101088982,-12.024516203389823,False,False,False,False
+secondary,pos,T-new,equal,8,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,52.8,132.02451620338982,47.667728749999995,126.89224495338982,-79.22451620338983,False,False,False,False
+secondary,pos,T-new,equal,8,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,60.0,,35.9155986925,,,False,False,False,False
+secondary,pos,T-new,equal,8,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,105.0,,44.72037350000001,,,False,False,False,False
+secondary,pos,T-new,bounded,8,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,60.0,,32.429464749999994,,,False,False,False,False
+secondary,pos,T-new,bounded,8,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,120.0,,80.4141248075,,,False,False,False,False
+secondary,pos,T-new,bounded,8,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,left_only,127.2,,122.06772875,,,False,False,False,False
+secondary,pos,T-new,bounded,8,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,60.0,,35.9155986925,,,False,False,False,False
+secondary,pos,T-new,bounded,8,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,105.0,,44.72037350000001,,,False,False,False,False
+secondary,pos,T-new,bounded,8,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,60.0,120.02228745762713,32.429464749999994,27.592822707627136,4.836642042372858,False,False,False,False
+secondary,pos,T-new,bounded,8,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,120.0,132.02451620338982,80.4141248075,92.43864101088982,-12.024516203389823,False,False,False,False
+secondary,pos,T-new,bounded,8,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,127.2,132.02451620338982,122.06772875,126.89224495338982,-4.82451620338982,False,False,False,False
+secondary,pos,T-new,bounded,8,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,60.0,,35.9155986925,,,False,False,False,False
+secondary,pos,T-new,bounded,8,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,105.0,,44.72037350000001,,,False,False,False,False
+secondary,pos,V1,historical,20,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,right_only,,120.02228745762713,,27.592822707627136,,False,False,False,False
+secondary,pos,V1,historical,20,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,right_only,,132.02451620338982,,92.43864101088982,,False,False,False,False
+secondary,pos,V1,historical,20,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,right_only,,132.02451620338982,,126.89224495338982,,False,False,False,False
+secondary,pos,V1,historical,20,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,neither,,,,,,False,False,False,False
+secondary,pos,V1,historical,20,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,neither,,,,,,False,False,False,False
+secondary,chrom,T-new,equal,8,T-long,equal,8,0,1.0,21.0,30,619,92.42946475,matched,75.0,82.2,17.429464749999994,10.229464749999991,7.200000000000003,False,False,False,False
+secondary,chrom,T-new,equal,8,T-long,equal,8,1,11.0,31.0,325,914,39.585875192500005,matched,75.0,105.0,35.414124807499995,65.4141248075,-30.000000000000007,False,False,False,False
+secondary,chrom,T-new,equal,8,T-long,equal,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,105.0,82.2,99.86772875,77.06772875,22.799999999999997,False,False,False,False
+secondary,chrom,T-new,equal,8,T-long,equal,8,3,31.0,51.0,915,1504,24.0844013075,matched,97.8,82.8,73.7155986925,58.715598692499995,15.0,False,False,False,False
+secondary,chrom,T-new,equal,8,T-long,equal,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,90.0,75.0,29.720373500000008,14.720373500000008,15.0,False,False,False,False
+secondary,chrom,T-new,equal,8,T-all,equal,8,0,1.0,21.0,30,619,92.42946475,matched,75.0,82.2,17.429464749999994,10.229464749999991,7.200000000000003,False,False,False,False
+secondary,chrom,T-new,equal,8,T-all,equal,8,1,11.0,31.0,325,914,39.585875192500005,matched,75.0,105.0,35.414124807499995,65.4141248075,-30.000000000000007,False,False,False,False
+secondary,chrom,T-new,equal,8,T-all,equal,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,105.0,82.2,99.86772875,77.06772875,22.799999999999997,False,False,False,False
+secondary,chrom,T-new,equal,8,T-all,equal,8,3,31.0,51.0,915,1504,24.0844013075,matched,97.8,82.2,73.7155986925,58.1155986925,15.599999999999994,False,False,False,False
+secondary,chrom,T-new,equal,8,T-all,equal,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,90.0,79.80000000000001,29.720373500000008,19.52037350000002,10.199999999999989,False,False,False,False
+secondary,chrom,T-long,equal,8,T20,equal,20,0,1.0,21.0,30,619,92.42946475,matched,82.2,87.0,10.229464749999991,5.429464749999994,4.799999999999997,False,False,False,False
+secondary,chrom,T-long,equal,8,T20,equal,20,1,11.0,31.0,325,914,39.585875192500005,matched,105.0,126.0,65.4141248075,86.4141248075,-21.0,False,False,False,False
+secondary,chrom,T-long,equal,8,T20,equal,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,82.2,84.0,77.06772875,78.86772875,-1.7999999999999972,False,False,False,False
+secondary,chrom,T-long,equal,8,T20,equal,20,3,31.0,51.0,915,1504,24.0844013075,matched,82.8,81.0,58.715598692499995,56.9155986925,1.7999999999999972,False,False,False,False
+secondary,chrom,T-long,equal,8,T20,equal,20,4,41.0,61.0,1210,1799,60.27962649999999,matched,75.0,81.0,14.720373500000008,20.720373500000008,-6.0,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-long,bounded,8,0,1.0,21.0,30,619,92.42946475,matched,75.0,82.2,17.429464749999994,10.229464749999991,7.200000000000003,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-long,bounded,8,1,11.0,31.0,325,914,39.585875192500005,matched,75.0,105.0,35.414124807499995,65.4141248075,-30.000000000000007,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-long,bounded,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,105.0,82.2,99.86772875,77.06772875,22.799999999999997,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-long,bounded,8,3,31.0,51.0,915,1504,24.0844013075,matched,97.8,90.0,73.7155986925,65.9155986925,7.799999999999997,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-long,bounded,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,90.0,75.0,29.720373500000008,14.720373500000008,15.0,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-all,bounded,8,0,1.0,21.0,30,619,92.42946475,matched,75.0,82.2,17.429464749999994,10.229464749999991,7.200000000000003,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-all,bounded,8,1,11.0,31.0,325,914,39.585875192500005,matched,75.0,105.0,35.414124807499995,65.4141248075,-30.000000000000007,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-all,bounded,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,105.0,82.2,99.86772875,77.06772875,22.799999999999997,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-all,bounded,8,3,31.0,51.0,915,1504,24.0844013075,matched,97.8,82.2,73.7155986925,58.1155986925,15.599999999999994,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-all,bounded,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,90.0,79.80000000000001,29.720373500000008,19.52037350000002,10.199999999999989,False,False,False,False
+secondary,chrom,T-long,bounded,8,T20,equal,20,0,1.0,21.0,30,619,92.42946475,matched,82.2,87.0,10.229464749999991,5.429464749999994,4.799999999999997,False,False,False,False
+secondary,chrom,T-long,bounded,8,T20,equal,20,1,11.0,31.0,325,914,39.585875192500005,matched,105.0,126.0,65.4141248075,86.4141248075,-21.0,False,False,False,False
+secondary,chrom,T-long,bounded,8,T20,equal,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,82.2,84.0,77.06772875,78.86772875,-1.7999999999999972,False,False,False,False
+secondary,chrom,T-long,bounded,8,T20,equal,20,3,31.0,51.0,915,1504,24.0844013075,matched,90.0,81.0,65.9155986925,56.9155986925,9.0,False,False,False,False
+secondary,chrom,T-long,bounded,8,T20,equal,20,4,41.0,61.0,1210,1799,60.27962649999999,matched,75.0,81.0,14.720373500000008,20.720373500000008,-6.0,False,False,False,False
+secondary,chrom,T-long,bounded,8,T-long,equal,8,0,1.0,21.0,30,619,92.42946475,matched,82.2,82.2,10.229464749999991,10.229464749999991,0.0,False,False,False,False
+secondary,chrom,T-long,bounded,8,T-long,equal,8,1,11.0,31.0,325,914,39.585875192500005,matched,105.0,105.0,65.4141248075,65.4141248075,0.0,False,False,False,False
+secondary,chrom,T-long,bounded,8,T-long,equal,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,82.2,82.2,77.06772875,77.06772875,0.0,False,False,False,False
+secondary,chrom,T-long,bounded,8,T-long,equal,8,3,31.0,51.0,915,1504,24.0844013075,matched,90.0,82.8,65.9155986925,58.715598692499995,7.200000000000003,False,False,False,False
+secondary,chrom,T-long,bounded,8,T-long,equal,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,75.0,75.0,14.720373500000008,14.720373500000008,0.0,False,False,False,False
+secondary,chrom,T-all,bounded,8,T-all,equal,8,0,1.0,21.0,30,619,92.42946475,matched,82.2,82.2,10.229464749999991,10.229464749999991,0.0,False,False,False,False
+secondary,chrom,T-all,bounded,8,T-all,equal,8,1,11.0,31.0,325,914,39.585875192500005,matched,105.0,105.0,65.4141248075,65.4141248075,0.0,False,False,False,False
+secondary,chrom,T-all,bounded,8,T-all,equal,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,82.2,82.2,77.06772875,77.06772875,0.0,False,False,False,False
+secondary,chrom,T-all,bounded,8,T-all,equal,8,3,31.0,51.0,915,1504,24.0844013075,matched,82.2,82.2,58.1155986925,58.1155986925,0.0,False,False,False,False
+secondary,chrom,T-all,bounded,8,T-all,equal,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,79.80000000000001,79.80000000000001,19.52037350000002,19.52037350000002,0.0,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-new,equal,8,0,1.0,21.0,30,619,92.42946475,matched,75.0,75.0,17.429464749999994,17.429464749999994,0.0,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-new,equal,8,1,11.0,31.0,325,914,39.585875192500005,matched,75.0,75.0,35.414124807499995,35.414124807499995,0.0,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-new,equal,8,2,21.0,41.0,620,1209,5.1322712500000005,matched,105.0,105.0,99.86772875,99.86772875,0.0,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-new,equal,8,3,31.0,51.0,915,1504,24.0844013075,matched,97.8,97.8,73.7155986925,73.7155986925,0.0,False,False,False,False
+secondary,chrom,T-new,bounded,8,T-new,equal,8,4,41.0,61.0,1210,1799,60.27962649999999,matched,90.0,90.0,29.720373500000008,29.720373500000008,0.0,False,False,False,False
+secondary,chrom,T20,equal,20,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,87.0,,5.429464749999994,,,False,False,False,False
+secondary,chrom,T20,equal,20,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,126.0,,86.4141248075,,,False,False,False,False
+secondary,chrom,T20,equal,20,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,84.0,60.011143728813565,78.86772875,54.87887247881356,23.988856271186435,False,False,False,False
+secondary,chrom,T20,equal,20,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,matched,81.0,87.01615840677967,56.9155986925,62.931757099279665,-6.016158406779667,False,False,False,False
+secondary,chrom,T20,equal,20,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,81.0,,20.720373500000008,,,False,False,False,False
+secondary,chrom,T20,equal,20,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,87.0,117.02173027118644,5.429464749999994,24.592265521186448,-19.162800771186454,False,False,False,False
+secondary,chrom,T20,equal,20,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,126.0,132.02451620338982,86.4141248075,92.43864101088982,-6.0245162033898225,False,False,False,False
+secondary,chrom,T20,equal,20,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,84.0,132.02451620338982,78.86772875,126.89224495338982,-48.02451620338982,False,False,False,False
+secondary,chrom,T20,equal,20,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,81.0,,56.9155986925,,,False,False,False,False
+secondary,chrom,T20,equal,20,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,81.0,,20.720373500000008,,,False,False,False,False
+secondary,chrom,T-long,equal,8,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,82.2,,10.229464749999991,,,False,False,False,False
+secondary,chrom,T-long,equal,8,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,105.0,,65.4141248075,,,False,False,False,False
+secondary,chrom,T-long,equal,8,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,82.2,60.011143728813565,77.06772875,54.87887247881356,22.188856271186438,False,False,False,False
+secondary,chrom,T-long,equal,8,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,matched,82.8,87.01615840677967,58.715598692499995,62.931757099279665,-4.21615840677967,False,False,False,False
+secondary,chrom,T-long,equal,8,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,75.0,,14.720373500000008,,,False,False,False,False
+secondary,chrom,T-long,equal,8,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,82.2,117.02173027118644,10.229464749999991,24.592265521186448,-14.362800771186457,False,False,False,False
+secondary,chrom,T-long,equal,8,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,105.0,132.02451620338982,65.4141248075,92.43864101088982,-27.024516203389823,False,False,False,False
+secondary,chrom,T-long,equal,8,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,82.2,132.02451620338982,77.06772875,126.89224495338982,-49.82451620338982,False,False,False,False
+secondary,chrom,T-long,equal,8,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,82.8,,58.715598692499995,,,False,False,False,False
+secondary,chrom,T-long,equal,8,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,75.0,,14.720373500000008,,,False,False,False,False
+secondary,chrom,T-long,bounded,8,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,82.2,,10.229464749999991,,,False,False,False,False
+secondary,chrom,T-long,bounded,8,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,105.0,,65.4141248075,,,False,False,False,False
+secondary,chrom,T-long,bounded,8,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,82.2,60.011143728813565,77.06772875,54.87887247881356,22.188856271186438,False,False,False,False
+secondary,chrom,T-long,bounded,8,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,matched,90.0,87.01615840677967,65.9155986925,62.931757099279665,2.9838415932203333,False,False,False,False
+secondary,chrom,T-long,bounded,8,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,75.0,,14.720373500000008,,,False,False,False,False
+secondary,chrom,T-long,bounded,8,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,82.2,117.02173027118644,10.229464749999991,24.592265521186448,-14.362800771186457,False,False,False,False
+secondary,chrom,T-long,bounded,8,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,105.0,132.02451620338982,65.4141248075,92.43864101088982,-27.024516203389823,False,False,False,False
+secondary,chrom,T-long,bounded,8,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,82.2,132.02451620338982,77.06772875,126.89224495338982,-49.82451620338982,False,False,False,False
+secondary,chrom,T-long,bounded,8,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,90.0,,65.9155986925,,,False,False,False,False
+secondary,chrom,T-long,bounded,8,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,75.0,,14.720373500000008,,,False,False,False,False
+secondary,chrom,T-all,equal,8,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,82.2,,10.229464749999991,,,False,False,False,False
+secondary,chrom,T-all,equal,8,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,105.0,,65.4141248075,,,False,False,False,False
+secondary,chrom,T-all,equal,8,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,82.2,60.011143728813565,77.06772875,54.87887247881356,22.188856271186438,False,False,False,False
+secondary,chrom,T-all,equal,8,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,matched,82.2,87.01615840677967,58.1155986925,62.931757099279665,-4.816158406779664,False,False,False,False
+secondary,chrom,T-all,equal,8,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,79.80000000000001,,19.52037350000002,,,False,False,False,False
+secondary,chrom,T-all,equal,8,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,82.2,117.02173027118644,10.229464749999991,24.592265521186448,-14.362800771186457,False,False,False,False
+secondary,chrom,T-all,equal,8,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,105.0,132.02451620338982,65.4141248075,92.43864101088982,-27.024516203389823,False,False,False,False
+secondary,chrom,T-all,equal,8,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,82.2,132.02451620338982,77.06772875,126.89224495338982,-49.82451620338982,False,False,False,False
+secondary,chrom,T-all,equal,8,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,82.2,,58.1155986925,,,False,False,False,False
+secondary,chrom,T-all,equal,8,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,79.80000000000001,,19.52037350000002,,,False,False,False,False
+secondary,chrom,T-all,bounded,8,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,82.2,,10.229464749999991,,,False,False,False,False
+secondary,chrom,T-all,bounded,8,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,105.0,,65.4141248075,,,False,False,False,False
+secondary,chrom,T-all,bounded,8,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,82.2,60.011143728813565,77.06772875,54.87887247881356,22.188856271186438,False,False,False,False
+secondary,chrom,T-all,bounded,8,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,matched,82.2,87.01615840677967,58.1155986925,62.931757099279665,-4.816158406779664,False,False,False,False
+secondary,chrom,T-all,bounded,8,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,79.80000000000001,,19.52037350000002,,,False,False,False,False
+secondary,chrom,T-all,bounded,8,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,82.2,117.02173027118644,10.229464749999991,24.592265521186448,-14.362800771186457,False,False,False,False
+secondary,chrom,T-all,bounded,8,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,105.0,132.02451620338982,65.4141248075,92.43864101088982,-27.024516203389823,False,False,False,False
+secondary,chrom,T-all,bounded,8,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,82.2,132.02451620338982,77.06772875,126.89224495338982,-49.82451620338982,False,False,False,False
+secondary,chrom,T-all,bounded,8,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,82.2,,58.1155986925,,,False,False,False,False
+secondary,chrom,T-all,bounded,8,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,79.80000000000001,,19.52037350000002,,,False,False,False,False
+secondary,chrom,T-new,equal,8,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,75.0,,17.429464749999994,,,False,False,False,False
+secondary,chrom,T-new,equal,8,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,75.0,,35.414124807499995,,,False,False,False,False
+secondary,chrom,T-new,equal,8,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,105.0,60.011143728813565,99.86772875,54.87887247881356,44.988856271186435,False,False,False,False
+secondary,chrom,T-new,equal,8,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,matched,97.8,87.01615840677967,73.7155986925,62.931757099279665,10.78384159322033,False,False,False,False
+secondary,chrom,T-new,equal,8,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,90.0,,29.720373500000008,,,False,False,False,False
+secondary,chrom,T-new,equal,8,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,75.0,117.02173027118644,17.429464749999994,24.592265521186448,-7.162800771186454,False,False,False,False
+secondary,chrom,T-new,equal,8,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,75.0,132.02451620338982,35.414124807499995,92.43864101088982,-57.02451620338983,False,False,False,False
+secondary,chrom,T-new,equal,8,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,105.0,132.02451620338982,99.86772875,126.89224495338982,-27.024516203389823,False,False,False,False
+secondary,chrom,T-new,equal,8,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,97.8,,73.7155986925,,,False,False,False,False
+secondary,chrom,T-new,equal,8,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,90.0,,29.720373500000008,,,False,False,False,False
+secondary,chrom,T-new,bounded,8,V1,historical,20,0,1.0,21.0,30,619,92.42946475,left_only,75.0,,17.429464749999994,,,False,False,False,False
+secondary,chrom,T-new,bounded,8,V1,historical,20,1,11.0,31.0,325,914,39.585875192500005,left_only,75.0,,35.414124807499995,,,False,False,False,False
+secondary,chrom,T-new,bounded,8,V1,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,105.0,60.011143728813565,99.86772875,54.87887247881356,44.988856271186435,False,False,False,False
+secondary,chrom,T-new,bounded,8,V1,historical,20,3,31.0,51.0,915,1504,24.0844013075,matched,97.8,87.01615840677967,73.7155986925,62.931757099279665,10.78384159322033,False,False,False,False
+secondary,chrom,T-new,bounded,8,V1,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,90.0,,29.720373500000008,,,False,False,False,False
+secondary,chrom,T-new,bounded,8,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,matched,75.0,117.02173027118644,17.429464749999994,24.592265521186448,-7.162800771186454,False,False,False,False
+secondary,chrom,T-new,bounded,8,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,matched,75.0,132.02451620338982,35.414124807499995,92.43864101088982,-57.02451620338983,False,False,False,False
+secondary,chrom,T-new,bounded,8,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,105.0,132.02451620338982,99.86772875,126.89224495338982,-27.024516203389823,False,False,False,False
+secondary,chrom,T-new,bounded,8,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,97.8,,73.7155986925,,,False,False,False,False
+secondary,chrom,T-new,bounded,8,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,left_only,90.0,,29.720373500000008,,,False,False,False,False
+secondary,chrom,V1,historical,20,Face ROI,historical,20,0,1.0,21.0,30,619,92.42946475,right_only,,117.02173027118644,,24.592265521186448,,False,False,False,False
+secondary,chrom,V1,historical,20,Face ROI,historical,20,1,11.0,31.0,325,914,39.585875192500005,right_only,,132.02451620338982,,92.43864101088982,,False,False,False,False
+secondary,chrom,V1,historical,20,Face ROI,historical,20,2,21.0,41.0,620,1209,5.1322712500000005,matched,60.011143728813565,132.02451620338982,54.87887247881356,126.89224495338982,-72.01337247457626,False,False,False,False
+secondary,chrom,V1,historical,20,Face ROI,historical,20,3,31.0,51.0,915,1504,24.0844013075,left_only,87.01615840677967,,62.931757099279665,,,False,False,False,False
+secondary,chrom,V1,historical,20,Face ROI,historical,20,4,41.0,61.0,1210,1799,60.27962649999999,neither,,,,,,False,False,False,False

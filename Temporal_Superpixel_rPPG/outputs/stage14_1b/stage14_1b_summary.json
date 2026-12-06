@@ -1,0 +1,631 @@
+{
+  "status": "predictions_frozen",
+  "independent_subject": false,
+  "strict_accuracy_available": false,
+  "frames": 2016,
+  "fps": 29.505479,
+  "extraction_seconds": 3524.7768310999963,
+  "extraction_bytes": 94753538,
+  "tracklets": {
+    "recording": "subject_04_placeholder",
+    "map_frames": 2016,
+    "observations": 298451,
+    "distinct_ids": 19941,
+    "runs": 19941
+  },
+  "lifetime_frames": {
+    "count": 19941,
+    "minimum": 1.0,
+    "p05": 1.0,
+    "median": 2.0,
+    "p95": 23.0,
+    "maximum": 2016.0,
+    "mean": 14.966701770222155
+  },
+  "rate_rows": 180,
+  "coverage": [
+    {
+      "grid": "primary",
+      "branch": "Face ROI",
+      "weighting": "historical",
+      "method": "chrom",
+      "predicted_bpm": [
+        null,
+        132.02451620338982,
+        132.02451620338982,
+        132.02451620338982,
+        null
+      ],
+      "planned": 5,
+      "resolved": 3,
+      "abstentions": {
+        "invalid_candidate_samples": 1,
+        "detector_roi_unavailable|invalid_candidate_samples": 1
+      }
+    },
+    {
+      "grid": "primary",
+      "branch": "Face ROI",
+      "weighting": "historical",
+      "method": "pos",
+      "predicted_bpm": [
+        119.81920406091373,
+        132.02451620338982,
+        132.02451620338982,
+        132.02451620338982,
+        null
+      ],
+      "planned": 5,
+      "resolved": 4,
+      "abstentions": {
+        "detector_roi_unavailable": 1
+      }
+    },
+    {
+      "grid": "primary",
+      "branch": "T-all",
+      "weighting": "bounded",
+      "method": "chrom",
+      "predicted_bpm": [
+        79.80000000000001,
+        105.0,
+        82.2,
+        90.0,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T-all",
+      "weighting": "bounded",
+      "method": "pos",
+      "predicted_bpm": [
+        64.19999999999999,
+        112.8,
+        52.8,
+        90.0,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T-all",
+      "weighting": "equal",
+      "method": "chrom",
+      "predicted_bpm": [
+        79.80000000000001,
+        105.0,
+        82.2,
+        90.0,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T-all",
+      "weighting": "equal",
+      "method": "pos",
+      "predicted_bpm": [
+        64.19999999999999,
+        112.8,
+        52.8,
+        90.0,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T-long",
+      "weighting": "bounded",
+      "method": "chrom",
+      "predicted_bpm": [
+        80.39999999999999,
+        105.0,
+        82.2,
+        90.0,
+        82.2
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T-long",
+      "weighting": "bounded",
+      "method": "pos",
+      "predicted_bpm": [
+        64.19999999999999,
+        112.8,
+        127.2,
+        82.8,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T-long",
+      "weighting": "equal",
+      "method": "chrom",
+      "predicted_bpm": [
+        79.80000000000001,
+        105.0,
+        82.2,
+        90.0,
+        82.2
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T-long",
+      "weighting": "equal",
+      "method": "pos",
+      "predicted_bpm": [
+        64.19999999999999,
+        112.8,
+        52.8,
+        82.8,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T-new",
+      "weighting": "bounded",
+      "method": "chrom",
+      "predicted_bpm": [
+        72.0,
+        80.39999999999999,
+        105.0,
+        150.0,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T-new",
+      "weighting": "bounded",
+      "method": "pos",
+      "predicted_bpm": [
+        60.0,
+        112.19999999999999,
+        127.8,
+        60.0,
+        61.800000000000004
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T-new",
+      "weighting": "equal",
+      "method": "chrom",
+      "predicted_bpm": [
+        72.0,
+        79.19999999999999,
+        105.0,
+        150.0,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T-new",
+      "weighting": "equal",
+      "method": "pos",
+      "predicted_bpm": [
+        59.4,
+        112.19999999999999,
+        127.8,
+        60.0,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T20",
+      "weighting": "equal",
+      "method": "chrom",
+      "predicted_bpm": [
+        86.39999999999999,
+        84.0,
+        84.0,
+        81.0,
+        81.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "T20",
+      "weighting": "equal",
+      "method": "pos",
+      "predicted_bpm": [
+        95.39999999999999,
+        72.0,
+        51.0,
+        53.99999999999999,
+        77.99999999999999
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "primary",
+      "branch": "V1",
+      "weighting": "historical",
+      "method": "chrom",
+      "predicted_bpm": [
+        null,
+        null,
+        null,
+        81.0150440338983,
+        null
+      ],
+      "planned": 5,
+      "resolved": 1,
+      "abstentions": {
+        "chrom_hann_zero_endpoint": 1,
+        "insufficient_disjoint_dominance|ambiguous_competing_groups": 1,
+        "no_group_with_minimum_distinct_ids": 1,
+        "insufficient_coherent_candidates": 1
+      }
+    },
+    {
+      "grid": "primary",
+      "branch": "V1",
+      "weighting": "historical",
+      "method": "pos",
+      "predicted_bpm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "planned": 5,
+      "resolved": 0,
+      "abstentions": {
+        "insufficient_coherent_candidates": 1,
+        "no_group_with_minimum_distinct_ids": 4
+      }
+    },
+    {
+      "grid": "secondary",
+      "branch": "Face ROI",
+      "weighting": "historical",
+      "method": "chrom",
+      "predicted_bpm": [
+        117.02173027118644,
+        132.02451620338982,
+        132.02451620338982,
+        null,
+        null
+      ],
+      "planned": 5,
+      "resolved": 3,
+      "abstentions": {
+        "detector_roi_unavailable|invalid_candidate_samples": 2
+      }
+    },
+    {
+      "grid": "secondary",
+      "branch": "Face ROI",
+      "weighting": "historical",
+      "method": "pos",
+      "predicted_bpm": [
+        120.02228745762713,
+        132.02451620338982,
+        132.02451620338982,
+        null,
+        null
+      ],
+      "planned": 5,
+      "resolved": 3,
+      "abstentions": {
+        "detector_roi_unavailable": 2
+      }
+    },
+    {
+      "grid": "secondary",
+      "branch": "T-all",
+      "weighting": "bounded",
+      "method": "chrom",
+      "predicted_bpm": [
+        82.2,
+        105.0,
+        82.2,
+        82.2,
+        79.80000000000001
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T-all",
+      "weighting": "bounded",
+      "method": "pos",
+      "predicted_bpm": [
+        60.0,
+        120.0,
+        52.8,
+        75.0,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T-all",
+      "weighting": "equal",
+      "method": "chrom",
+      "predicted_bpm": [
+        82.2,
+        105.0,
+        82.2,
+        82.2,
+        79.80000000000001
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T-all",
+      "weighting": "equal",
+      "method": "pos",
+      "predicted_bpm": [
+        60.0,
+        120.0,
+        52.8,
+        75.0,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T-long",
+      "weighting": "bounded",
+      "method": "chrom",
+      "predicted_bpm": [
+        82.2,
+        105.0,
+        82.2,
+        90.0,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T-long",
+      "weighting": "bounded",
+      "method": "pos",
+      "predicted_bpm": [
+        75.0,
+        120.0,
+        52.8,
+        75.0,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T-long",
+      "weighting": "equal",
+      "method": "chrom",
+      "predicted_bpm": [
+        82.2,
+        105.0,
+        82.2,
+        82.8,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T-long",
+      "weighting": "equal",
+      "method": "pos",
+      "predicted_bpm": [
+        75.0,
+        120.0,
+        52.8,
+        75.0,
+        75.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T-new",
+      "weighting": "bounded",
+      "method": "chrom",
+      "predicted_bpm": [
+        75.0,
+        75.0,
+        105.0,
+        97.8,
+        90.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T-new",
+      "weighting": "bounded",
+      "method": "pos",
+      "predicted_bpm": [
+        60.0,
+        120.0,
+        127.2,
+        60.0,
+        105.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T-new",
+      "weighting": "equal",
+      "method": "chrom",
+      "predicted_bpm": [
+        75.0,
+        75.0,
+        105.0,
+        97.8,
+        90.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T-new",
+      "weighting": "equal",
+      "method": "pos",
+      "predicted_bpm": [
+        60.0,
+        120.0,
+        52.8,
+        60.0,
+        105.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T20",
+      "weighting": "equal",
+      "method": "chrom",
+      "predicted_bpm": [
+        87.0,
+        126.0,
+        84.0,
+        81.0,
+        81.0
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "T20",
+      "weighting": "equal",
+      "method": "pos",
+      "predicted_bpm": [
+        92.99999999999999,
+        129.0,
+        51.0,
+        53.99999999999999,
+        77.99999999999999
+      ],
+      "planned": 5,
+      "resolved": 5,
+      "abstentions": {}
+    },
+    {
+      "grid": "secondary",
+      "branch": "V1",
+      "weighting": "historical",
+      "method": "chrom",
+      "predicted_bpm": [
+        null,
+        null,
+        60.011143728813565,
+        87.01615840677967,
+        null
+      ],
+      "planned": 5,
+      "resolved": 2,
+      "abstentions": {
+        "insufficient_coherent_candidates": 2,
+        "no_group_with_minimum_distinct_ids": 1
+      }
+    },
+    {
+      "grid": "secondary",
+      "branch": "V1",
+      "weighting": "historical",
+      "method": "pos",
+      "predicted_bpm": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "planned": 5,
+      "resolved": 0,
+      "abstentions": {
+        "no_group_with_minimum_distinct_ids": 3,
+        "no_candidates_passed_evidence_gates": 2
+      }
+    }
+  ],
+  "finalization_seconds": 5.436701699989499,
+  "recovered_plot_export": true,
+  "regression_results": "regression_results.txt",
+  "synthetic_results": "synthetic_results.txt"
+}

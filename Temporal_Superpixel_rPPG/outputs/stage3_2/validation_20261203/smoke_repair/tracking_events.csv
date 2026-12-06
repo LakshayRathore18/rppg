@@ -1,0 +1,1651 @@
+frame_index,event,local_id,persistent_id,links,reason
+0,birth,0,0,[],initial_spatial_observation_no_temporal_match
+0,birth,1,1,[],initial_spatial_observation_no_temporal_match
+0,birth,2,2,[],initial_spatial_observation_no_temporal_match
+0,birth,3,3,[],initial_spatial_observation_no_temporal_match
+0,birth,4,4,[],initial_spatial_observation_no_temporal_match
+0,birth,5,5,[],initial_spatial_observation_no_temporal_match
+0,birth,6,6,[],initial_spatial_observation_no_temporal_match
+0,birth,7,7,[],initial_spatial_observation_no_temporal_match
+0,birth,8,8,[],initial_spatial_observation_no_temporal_match
+0,birth,9,9,[],initial_spatial_observation_no_temporal_match
+0,birth,10,10,[],initial_spatial_observation_no_temporal_match
+0,birth,11,11,[],initial_spatial_observation_no_temporal_match
+0,birth,12,12,[],initial_spatial_observation_no_temporal_match
+0,birth,13,13,[],initial_spatial_observation_no_temporal_match
+0,birth,14,14,[],initial_spatial_observation_no_temporal_match
+0,birth,15,15,[],initial_spatial_observation_no_temporal_match
+0,birth,16,16,[],initial_spatial_observation_no_temporal_match
+0,birth,17,17,[],initial_spatial_observation_no_temporal_match
+0,birth,18,18,[],initial_spatial_observation_no_temporal_match
+0,birth,19,19,[],initial_spatial_observation_no_temporal_match
+0,birth,20,20,[],initial_spatial_observation_no_temporal_match
+0,birth,21,21,[],initial_spatial_observation_no_temporal_match
+0,birth,22,22,[],initial_spatial_observation_no_temporal_match
+0,birth,23,23,[],initial_spatial_observation_no_temporal_match
+0,birth,24,24,[],initial_spatial_observation_no_temporal_match
+0,birth,25,25,[],initial_spatial_observation_no_temporal_match
+0,birth,26,26,[],initial_spatial_observation_no_temporal_match
+0,birth,27,27,[],initial_spatial_observation_no_temporal_match
+0,birth,28,28,[],initial_spatial_observation_no_temporal_match
+0,birth,29,29,[],initial_spatial_observation_no_temporal_match
+0,birth,30,30,[],initial_spatial_observation_no_temporal_match
+0,birth,31,31,[],initial_spatial_observation_no_temporal_match
+0,birth,32,32,[],initial_spatial_observation_no_temporal_match
+0,birth,33,33,[],initial_spatial_observation_no_temporal_match
+0,birth,34,34,[],initial_spatial_observation_no_temporal_match
+0,birth,35,35,[],initial_spatial_observation_no_temporal_match
+0,birth,36,36,[],initial_spatial_observation_no_temporal_match
+0,birth,37,37,[],initial_spatial_observation_no_temporal_match
+0,birth,38,38,[],initial_spatial_observation_no_temporal_match
+0,birth,39,39,[],initial_spatial_observation_no_temporal_match
+0,birth,40,40,[],initial_spatial_observation_no_temporal_match
+0,birth,41,41,[],initial_spatial_observation_no_temporal_match
+0,birth,42,42,[],initial_spatial_observation_no_temporal_match
+0,birth,43,43,[],initial_spatial_observation_no_temporal_match
+0,birth,44,44,[],initial_spatial_observation_no_temporal_match
+0,birth,45,45,[],initial_spatial_observation_no_temporal_match
+0,birth,46,46,[],initial_spatial_observation_no_temporal_match
+0,birth,47,47,[],initial_spatial_observation_no_temporal_match
+0,birth,48,48,[],initial_spatial_observation_no_temporal_match
+0,birth,49,49,[],initial_spatial_observation_no_temporal_match
+0,birth,50,50,[],initial_spatial_observation_no_temporal_match
+0,birth,51,51,[],initial_spatial_observation_no_temporal_match
+0,birth,52,52,[],initial_spatial_observation_no_temporal_match
+0,birth,53,53,[],initial_spatial_observation_no_temporal_match
+0,birth,54,54,[],initial_spatial_observation_no_temporal_match
+0,birth,55,55,[],initial_spatial_observation_no_temporal_match
+0,birth,56,56,[],initial_spatial_observation_no_temporal_match
+0,birth,57,57,[],initial_spatial_observation_no_temporal_match
+0,birth,58,58,[],initial_spatial_observation_no_temporal_match
+0,birth,59,59,[],initial_spatial_observation_no_temporal_match
+0,birth,60,60,[],initial_spatial_observation_no_temporal_match
+0,birth,61,61,[],initial_spatial_observation_no_temporal_match
+0,birth,62,62,[],initial_spatial_observation_no_temporal_match
+0,birth,63,63,[],initial_spatial_observation_no_temporal_match
+0,birth,64,64,[],initial_spatial_observation_no_temporal_match
+0,birth,65,65,[],initial_spatial_observation_no_temporal_match
+0,birth,66,66,[],initial_spatial_observation_no_temporal_match
+0,birth,67,67,[],initial_spatial_observation_no_temporal_match
+0,birth,68,68,[],initial_spatial_observation_no_temporal_match
+0,birth,69,69,[],initial_spatial_observation_no_temporal_match
+0,birth,70,70,[],initial_spatial_observation_no_temporal_match
+0,birth,71,71,[],initial_spatial_observation_no_temporal_match
+0,birth,72,72,[],initial_spatial_observation_no_temporal_match
+0,birth,73,73,[],initial_spatial_observation_no_temporal_match
+0,birth,74,74,[],initial_spatial_observation_no_temporal_match
+0,birth,75,75,[],initial_spatial_observation_no_temporal_match
+0,birth,76,76,[],initial_spatial_observation_no_temporal_match
+0,birth,77,77,[],initial_spatial_observation_no_temporal_match
+0,birth,78,78,[],initial_spatial_observation_no_temporal_match
+0,birth,79,79,[],initial_spatial_observation_no_temporal_match
+0,birth,80,80,[],initial_spatial_observation_no_temporal_match
+0,birth,81,81,[],initial_spatial_observation_no_temporal_match
+0,birth,82,82,[],initial_spatial_observation_no_temporal_match
+0,birth,83,83,[],initial_spatial_observation_no_temporal_match
+0,birth,84,84,[],initial_spatial_observation_no_temporal_match
+0,birth,85,85,[],initial_spatial_observation_no_temporal_match
+0,birth,86,86,[],initial_spatial_observation_no_temporal_match
+0,birth,87,87,[],initial_spatial_observation_no_temporal_match
+0,birth,88,88,[],initial_spatial_observation_no_temporal_match
+0,birth,89,89,[],initial_spatial_observation_no_temporal_match
+0,birth,90,90,[],initial_spatial_observation_no_temporal_match
+0,birth,91,91,[],initial_spatial_observation_no_temporal_match
+0,birth,92,92,[],initial_spatial_observation_no_temporal_match
+0,birth,93,93,[],initial_spatial_observation_no_temporal_match
+0,birth,94,94,[],initial_spatial_observation_no_temporal_match
+0,birth,95,95,[],initial_spatial_observation_no_temporal_match
+0,birth,96,96,[],initial_spatial_observation_no_temporal_match
+0,birth,97,97,[],initial_spatial_observation_no_temporal_match
+0,birth,98,98,[],initial_spatial_observation_no_temporal_match
+0,birth,99,99,[],initial_spatial_observation_no_temporal_match
+0,birth,100,100,[],initial_spatial_observation_no_temporal_match
+0,birth,101,101,[],initial_spatial_observation_no_temporal_match
+0,birth,102,102,[],initial_spatial_observation_no_temporal_match
+0,birth,103,103,[],initial_spatial_observation_no_temporal_match
+0,birth,104,104,[],initial_spatial_observation_no_temporal_match
+0,birth,105,105,[],initial_spatial_observation_no_temporal_match
+0,birth,106,106,[],initial_spatial_observation_no_temporal_match
+0,birth,107,107,[],initial_spatial_observation_no_temporal_match
+0,birth,108,108,[],initial_spatial_observation_no_temporal_match
+0,birth,109,109,[],initial_spatial_observation_no_temporal_match
+0,birth,110,110,[],initial_spatial_observation_no_temporal_match
+0,birth,111,111,[],initial_spatial_observation_no_temporal_match
+0,birth,112,112,[],initial_spatial_observation_no_temporal_match
+0,birth,113,113,[],initial_spatial_observation_no_temporal_match
+0,birth,114,114,[],initial_spatial_observation_no_temporal_match
+0,birth,115,115,[],initial_spatial_observation_no_temporal_match
+0,birth,116,116,[],initial_spatial_observation_no_temporal_match
+0,birth,117,117,[],initial_spatial_observation_no_temporal_match
+0,birth,118,118,[],initial_spatial_observation_no_temporal_match
+0,birth,119,119,[],initial_spatial_observation_no_temporal_match
+0,birth,120,120,[],initial_spatial_observation_no_temporal_match
+0,birth,121,121,[],initial_spatial_observation_no_temporal_match
+0,birth,122,122,[],initial_spatial_observation_no_temporal_match
+0,birth,123,123,[],initial_spatial_observation_no_temporal_match
+0,birth,124,124,[],initial_spatial_observation_no_temporal_match
+0,birth,125,125,[],initial_spatial_observation_no_temporal_match
+0,birth,126,126,[],initial_spatial_observation_no_temporal_match
+0,birth,127,127,[],initial_spatial_observation_no_temporal_match
+0,birth,128,128,[],initial_spatial_observation_no_temporal_match
+0,birth,129,129,[],initial_spatial_observation_no_temporal_match
+0,birth,130,130,[],initial_spatial_observation_no_temporal_match
+0,birth,131,131,[],initial_spatial_observation_no_temporal_match
+0,birth,132,132,[],initial_spatial_observation_no_temporal_match
+0,birth,133,133,[],initial_spatial_observation_no_temporal_match
+0,birth,134,134,[],initial_spatial_observation_no_temporal_match
+0,birth,135,135,[],initial_spatial_observation_no_temporal_match
+0,birth,136,136,[],initial_spatial_observation_no_temporal_match
+0,birth,137,137,[],initial_spatial_observation_no_temporal_match
+0,birth,138,138,[],initial_spatial_observation_no_temporal_match
+0,birth,139,139,[],initial_spatial_observation_no_temporal_match
+0,birth,140,140,[],initial_spatial_observation_no_temporal_match
+0,birth,141,141,[],initial_spatial_observation_no_temporal_match
+0,birth,142,142,[],initial_spatial_observation_no_temporal_match
+0,birth,143,143,[],initial_spatial_observation_no_temporal_match
+0,birth,144,144,[],initial_spatial_observation_no_temporal_match
+0,birth,145,145,[],initial_spatial_observation_no_temporal_match
+0,birth,146,146,[],initial_spatial_observation_no_temporal_match
+0,birth,147,147,[],initial_spatial_observation_no_temporal_match
+0,birth,148,148,[],initial_spatial_observation_no_temporal_match
+1,birth,0,149,[],no_accepted_match_not_proven_new_visibility
+1,birth,1,150,[],no_accepted_match_not_proven_new_visibility
+1,birth,2,151,[],no_accepted_match_not_proven_new_visibility
+1,birth,3,152,[],no_accepted_match_not_proven_new_visibility
+1,birth,4,153,[],no_accepted_match_not_proven_new_visibility
+1,birth,5,154,[],no_accepted_match_not_proven_new_visibility
+1,birth,6,155,[],no_accepted_match_not_proven_new_visibility
+1,birth,7,156,[],no_accepted_match_not_proven_new_visibility
+1,birth,8,157,[],no_accepted_match_not_proven_new_visibility
+1,birth,9,158,[],no_accepted_match_not_proven_new_visibility
+1,birth,10,159,[],no_accepted_match_not_proven_new_visibility
+1,birth,11,160,[],no_accepted_match_not_proven_new_visibility
+1,birth,12,161,[],no_accepted_match_not_proven_new_visibility
+1,birth,13,162,[],no_accepted_match_not_proven_new_visibility
+1,birth,14,163,[],no_accepted_match_not_proven_new_visibility
+1,birth,15,164,[],no_accepted_match_not_proven_new_visibility
+1,birth,16,165,[],no_accepted_match_not_proven_new_visibility
+1,birth,17,166,[],no_accepted_match_not_proven_new_visibility
+1,birth,18,167,[],no_accepted_match_not_proven_new_visibility
+1,birth,19,168,[],no_accepted_match_not_proven_new_visibility
+1,birth,20,169,[],no_accepted_match_not_proven_new_visibility
+1,birth,21,170,[],no_accepted_match_not_proven_new_visibility
+1,birth,22,171,[],no_accepted_match_not_proven_new_visibility
+1,birth,25,172,[],no_accepted_match_not_proven_new_visibility
+1,birth,37,173,[],no_accepted_match_not_proven_new_visibility
+1,birth,49,174,[],no_accepted_match_not_proven_new_visibility
+1,birth,50,175,[],no_accepted_match_not_proven_new_visibility
+1,birth,67,176,[],no_accepted_match_not_proven_new_visibility
+2,birth,0,177,[],no_accepted_match_not_proven_new_visibility
+2,birth,1,178,[],no_accepted_match_not_proven_new_visibility
+2,birth,2,179,[],no_accepted_match_not_proven_new_visibility
+2,birth,3,180,[],no_accepted_match_not_proven_new_visibility
+2,birth,4,181,[],no_accepted_match_not_proven_new_visibility
+2,birth,5,182,[],no_accepted_match_not_proven_new_visibility
+2,birth,6,183,[],no_accepted_match_not_proven_new_visibility
+2,birth,7,184,[],no_accepted_match_not_proven_new_visibility
+2,birth,8,185,[],no_accepted_match_not_proven_new_visibility
+2,birth,9,186,[],no_accepted_match_not_proven_new_visibility
+2,birth,10,187,[],no_accepted_match_not_proven_new_visibility
+2,birth,11,188,[],no_accepted_match_not_proven_new_visibility
+2,birth,12,189,[],no_accepted_match_not_proven_new_visibility
+2,birth,13,190,[],no_accepted_match_not_proven_new_visibility
+2,birth,14,191,[],no_accepted_match_not_proven_new_visibility
+2,birth,15,192,[],no_accepted_match_not_proven_new_visibility
+2,birth,16,193,[],no_accepted_match_not_proven_new_visibility
+2,birth,17,194,[],no_accepted_match_not_proven_new_visibility
+2,birth,18,195,[],no_accepted_match_not_proven_new_visibility
+2,birth,19,196,[],no_accepted_match_not_proven_new_visibility
+2,birth,20,197,[],no_accepted_match_not_proven_new_visibility
+2,birth,21,198,[],no_accepted_match_not_proven_new_visibility
+2,birth,22,199,[],no_accepted_match_not_proven_new_visibility
+2,birth,23,200,[],no_accepted_match_not_proven_new_visibility
+2,birth,24,201,[],no_accepted_match_not_proven_new_visibility
+2,birth,25,202,[],no_accepted_match_not_proven_new_visibility
+2,retirement,,149,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,150,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,151,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,152,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,153,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,154,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,155,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,156,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,157,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,158,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,159,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,160,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,161,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,162,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,163,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,164,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,165,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,166,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,167,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,168,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,169,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,170,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,171,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,172,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,173,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,174,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,175,[],no_accepted_successor_no_gap_reconnection
+2,retirement,,176,[],no_accepted_successor_no_gap_reconnection
+3,birth,0,203,[],no_accepted_match_not_proven_new_visibility
+3,birth,1,204,[],no_accepted_match_not_proven_new_visibility
+3,birth,2,205,[],no_accepted_match_not_proven_new_visibility
+3,birth,3,206,[],no_accepted_match_not_proven_new_visibility
+3,birth,4,207,[],no_accepted_match_not_proven_new_visibility
+3,birth,5,208,[],no_accepted_match_not_proven_new_visibility
+3,birth,6,209,[],no_accepted_match_not_proven_new_visibility
+3,birth,7,210,[],no_accepted_match_not_proven_new_visibility
+3,birth,8,211,[],no_accepted_match_not_proven_new_visibility
+3,birth,9,212,[],no_accepted_match_not_proven_new_visibility
+3,birth,10,213,[],no_accepted_match_not_proven_new_visibility
+3,birth,11,214,[],no_accepted_match_not_proven_new_visibility
+3,birth,12,215,[],no_accepted_match_not_proven_new_visibility
+3,birth,13,216,[],no_accepted_match_not_proven_new_visibility
+3,birth,14,217,[],no_accepted_match_not_proven_new_visibility
+3,birth,15,218,[],no_accepted_match_not_proven_new_visibility
+3,birth,16,219,[],no_accepted_match_not_proven_new_visibility
+3,birth,17,220,[],no_accepted_match_not_proven_new_visibility
+3,birth,18,221,[],no_accepted_match_not_proven_new_visibility
+3,birth,19,222,[],no_accepted_match_not_proven_new_visibility
+3,birth,20,223,[],no_accepted_match_not_proven_new_visibility
+3,birth,21,224,[],no_accepted_match_not_proven_new_visibility
+3,birth,22,225,[],no_accepted_match_not_proven_new_visibility
+3,birth,106,226,[],no_accepted_match_not_proven_new_visibility
+3,retirement,,177,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,178,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,179,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,180,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,181,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,182,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,183,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,184,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,185,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,186,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,187,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,188,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,189,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,190,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,191,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,192,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,193,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,194,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,195,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,196,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,197,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,198,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,199,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,200,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,201,[],no_accepted_successor_no_gap_reconnection
+3,retirement,,202,[],no_accepted_successor_no_gap_reconnection
+4,birth,0,227,[],no_accepted_match_not_proven_new_visibility
+4,birth,1,228,[],no_accepted_match_not_proven_new_visibility
+4,birth,2,229,[],no_accepted_match_not_proven_new_visibility
+4,birth,3,230,[],no_accepted_match_not_proven_new_visibility
+4,birth,4,231,[],no_accepted_match_not_proven_new_visibility
+4,birth,5,232,[],no_accepted_match_not_proven_new_visibility
+4,birth,6,233,[],no_accepted_match_not_proven_new_visibility
+4,birth,7,234,[],no_accepted_match_not_proven_new_visibility
+4,birth,8,235,[],no_accepted_match_not_proven_new_visibility
+4,birth,9,236,[],no_accepted_match_not_proven_new_visibility
+4,birth,10,237,[],no_accepted_match_not_proven_new_visibility
+4,birth,11,238,[],no_accepted_match_not_proven_new_visibility
+4,birth,12,239,[],no_accepted_match_not_proven_new_visibility
+4,birth,13,240,[],no_accepted_match_not_proven_new_visibility
+4,birth,14,241,[],no_accepted_match_not_proven_new_visibility
+4,birth,15,242,[],no_accepted_match_not_proven_new_visibility
+4,birth,16,243,[],no_accepted_match_not_proven_new_visibility
+4,birth,17,244,[],no_accepted_match_not_proven_new_visibility
+4,birth,18,245,[],no_accepted_match_not_proven_new_visibility
+4,birth,19,246,[],no_accepted_match_not_proven_new_visibility
+4,birth,20,247,[],no_accepted_match_not_proven_new_visibility
+4,retirement,,203,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,204,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,205,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,206,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,207,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,208,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,209,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,210,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,211,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,212,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,213,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,214,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,215,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,216,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,217,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,218,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,219,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,220,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,221,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,222,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,223,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,224,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,225,[],no_accepted_successor_no_gap_reconnection
+4,retirement,,226,[],no_accepted_successor_no_gap_reconnection
+5,potential_split,,1,"[1, 13]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,10,"[10, 11]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,27,"[22, 28]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,30,"[27, 42]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,40,"[41, 54]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,96,"[97, 109]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,97,"[97, 99, 115]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,98,"[99, 102]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,113,"[106, 114]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,116,"[109, 115, 130]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,121,"[109, 124]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,117,"[115, 118]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,114,"[117, 128]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,123,"[122, 128]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,129,"[124, 130]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,143,"[124, 146]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,139,"[126, 140, 149]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,131,"[128, 143]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,132,"[132, 150]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,136,"[137, 141]",overlap_structure_only_not_confirmed_lineage
+5,potential_split,,140,"[140, 141]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,11,,"[10, 11]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,13,,"[1, 14]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,22,,"[16, 27]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,42,,"[30, 46]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,97,,"[96, 97]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,99,,"[97, 98]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,102,,"[98, 102]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,106,,"[105, 113]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,109,,"[96, 116, 121]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,115,,"[97, 116, 117]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,124,,"[121, 129, 143]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,126,,"[124, 139]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,128,,"[114, 123, 131]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,130,,"[116, 129]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,140,,"[139, 140]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,141,,"[136, 140]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,149,,"[139, 146]",overlap_structure_only_not_confirmed_lineage
+5,potential_merge,150,,"[132, 148]",overlap_structure_only_not_confirmed_lineage
+5,birth,40,248,"[1, 23, 39]",no_accepted_match_not_proven_new_visibility
+5,birth,54,249,"[40, 43, 55, 61]",no_accepted_match_not_proven_new_visibility
+5,birth,141,250,"[124, 136, 140]",no_accepted_match_not_proven_new_visibility
+5,birth,143,251,"[131, 134, 141, 144]",no_accepted_match_not_proven_new_visibility
+5,retirement,,39,"[13, 24, 40]",no_accepted_successor_no_gap_reconnection
+5,retirement,,140,"[126, 140, 141]",no_accepted_successor_no_gap_reconnection
+5,retirement,,227,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,228,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,229,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,230,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,231,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,232,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,233,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,234,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,235,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,236,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,237,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,238,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,239,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,240,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,241,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,242,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,243,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,244,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,245,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,246,[],no_accepted_successor_no_gap_reconnection
+5,retirement,,247,[],no_accepted_successor_no_gap_reconnection
+6,birth,0,252,[],no_accepted_match_not_proven_new_visibility
+6,birth,1,253,[],no_accepted_match_not_proven_new_visibility
+6,birth,2,254,[],no_accepted_match_not_proven_new_visibility
+6,birth,3,255,[],no_accepted_match_not_proven_new_visibility
+6,birth,4,256,[],no_accepted_match_not_proven_new_visibility
+6,birth,5,257,[],no_accepted_match_not_proven_new_visibility
+6,birth,6,258,[],no_accepted_match_not_proven_new_visibility
+6,birth,7,259,[],no_accepted_match_not_proven_new_visibility
+6,birth,8,260,[],no_accepted_match_not_proven_new_visibility
+6,birth,9,261,[],no_accepted_match_not_proven_new_visibility
+6,birth,10,262,[],no_accepted_match_not_proven_new_visibility
+6,birth,11,263,[],no_accepted_match_not_proven_new_visibility
+6,birth,12,264,[],no_accepted_match_not_proven_new_visibility
+6,birth,13,265,[],no_accepted_match_not_proven_new_visibility
+6,birth,14,266,[],no_accepted_match_not_proven_new_visibility
+6,birth,15,267,[],no_accepted_match_not_proven_new_visibility
+6,birth,16,268,[],no_accepted_match_not_proven_new_visibility
+6,birth,17,269,[],no_accepted_match_not_proven_new_visibility
+6,birth,18,270,[],no_accepted_match_not_proven_new_visibility
+6,birth,19,271,[],no_accepted_match_not_proven_new_visibility
+6,birth,20,272,[],no_accepted_match_not_proven_new_visibility
+6,birth,21,273,[],no_accepted_match_not_proven_new_visibility
+6,birth,22,274,[],no_accepted_match_not_proven_new_visibility
+6,birth,33,275,[],no_accepted_match_not_proven_new_visibility
+6,birth,48,276,[],no_accepted_match_not_proven_new_visibility
+7,birth,0,277,[],no_accepted_match_not_proven_new_visibility
+7,birth,1,278,[],no_accepted_match_not_proven_new_visibility
+7,birth,2,279,[],no_accepted_match_not_proven_new_visibility
+7,birth,3,280,[],no_accepted_match_not_proven_new_visibility
+7,birth,4,281,[],no_accepted_match_not_proven_new_visibility
+7,birth,5,282,[],no_accepted_match_not_proven_new_visibility
+7,birth,6,283,[],no_accepted_match_not_proven_new_visibility
+7,birth,7,284,[],no_accepted_match_not_proven_new_visibility
+7,birth,8,285,[],no_accepted_match_not_proven_new_visibility
+7,birth,9,286,[],no_accepted_match_not_proven_new_visibility
+7,birth,10,287,[],no_accepted_match_not_proven_new_visibility
+7,birth,11,288,[],no_accepted_match_not_proven_new_visibility
+7,birth,12,289,[],no_accepted_match_not_proven_new_visibility
+7,birth,13,290,[],no_accepted_match_not_proven_new_visibility
+7,birth,14,291,[],no_accepted_match_not_proven_new_visibility
+7,birth,15,292,[],no_accepted_match_not_proven_new_visibility
+7,birth,16,293,[],no_accepted_match_not_proven_new_visibility
+7,birth,17,294,[],no_accepted_match_not_proven_new_visibility
+7,birth,18,295,[],no_accepted_match_not_proven_new_visibility
+7,birth,19,296,[],no_accepted_match_not_proven_new_visibility
+7,birth,20,297,[],no_accepted_match_not_proven_new_visibility
+7,birth,21,298,[],no_accepted_match_not_proven_new_visibility
+7,birth,22,299,[],no_accepted_match_not_proven_new_visibility
+7,birth,23,300,[],no_accepted_match_not_proven_new_visibility
+7,birth,24,301,[],no_accepted_match_not_proven_new_visibility
+7,birth,25,302,[],no_accepted_match_not_proven_new_visibility
+7,birth,26,303,[],no_accepted_match_not_proven_new_visibility
+7,birth,97,304,[],no_accepted_match_not_proven_new_visibility
+7,birth,148,305,[],no_accepted_match_not_proven_new_visibility
+7,birth,149,306,[],no_accepted_match_not_proven_new_visibility
+7,birth,150,307,[],no_accepted_match_not_proven_new_visibility
+7,birth,179,308,[],no_accepted_match_not_proven_new_visibility
+7,birth,180,309,[],no_accepted_match_not_proven_new_visibility
+7,retirement,,252,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,253,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,254,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,255,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,256,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,257,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,258,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,259,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,260,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,261,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,262,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,263,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,264,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,265,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,266,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,267,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,268,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,269,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,270,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,271,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,272,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,273,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,274,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,275,[],no_accepted_successor_no_gap_reconnection
+7,retirement,,276,[],no_accepted_successor_no_gap_reconnection
+8,birth,0,310,[],no_accepted_match_not_proven_new_visibility
+8,birth,1,311,[],no_accepted_match_not_proven_new_visibility
+8,birth,2,312,[],no_accepted_match_not_proven_new_visibility
+8,birth,3,313,[],no_accepted_match_not_proven_new_visibility
+8,birth,4,314,[],no_accepted_match_not_proven_new_visibility
+8,birth,5,315,[],no_accepted_match_not_proven_new_visibility
+8,birth,6,316,[],no_accepted_match_not_proven_new_visibility
+8,birth,7,317,[],no_accepted_match_not_proven_new_visibility
+8,birth,8,318,[],no_accepted_match_not_proven_new_visibility
+8,birth,9,319,[],no_accepted_match_not_proven_new_visibility
+8,birth,10,320,[],no_accepted_match_not_proven_new_visibility
+8,birth,11,321,[],no_accepted_match_not_proven_new_visibility
+8,birth,12,322,[],no_accepted_match_not_proven_new_visibility
+8,birth,13,323,[],no_accepted_match_not_proven_new_visibility
+8,birth,14,324,[],no_accepted_match_not_proven_new_visibility
+8,birth,15,325,[],no_accepted_match_not_proven_new_visibility
+8,birth,16,326,[],no_accepted_match_not_proven_new_visibility
+8,birth,17,327,[],no_accepted_match_not_proven_new_visibility
+8,birth,18,328,[],no_accepted_match_not_proven_new_visibility
+8,birth,19,329,[],no_accepted_match_not_proven_new_visibility
+8,birth,20,330,[],no_accepted_match_not_proven_new_visibility
+8,birth,21,331,[],no_accepted_match_not_proven_new_visibility
+8,birth,22,332,[],no_accepted_match_not_proven_new_visibility
+8,birth,23,333,[],no_accepted_match_not_proven_new_visibility
+8,birth,24,334,[],no_accepted_match_not_proven_new_visibility
+8,birth,25,335,[],no_accepted_match_not_proven_new_visibility
+8,birth,41,336,[],no_accepted_match_not_proven_new_visibility
+8,birth,42,337,[],no_accepted_match_not_proven_new_visibility
+8,retirement,,277,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,278,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,279,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,280,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,281,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,282,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,283,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,284,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,285,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,286,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,287,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,288,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,289,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,290,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,291,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,292,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,293,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,294,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,295,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,296,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,297,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,298,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,299,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,300,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,301,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,302,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,303,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,304,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,305,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,306,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,307,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,308,[],no_accepted_successor_no_gap_reconnection
+8,retirement,,309,[],no_accepted_successor_no_gap_reconnection
+9,birth,0,338,[],no_accepted_match_not_proven_new_visibility
+9,birth,1,339,[],no_accepted_match_not_proven_new_visibility
+9,birth,2,340,[],no_accepted_match_not_proven_new_visibility
+9,birth,3,341,[],no_accepted_match_not_proven_new_visibility
+9,birth,4,342,[],no_accepted_match_not_proven_new_visibility
+9,birth,5,343,[],no_accepted_match_not_proven_new_visibility
+9,birth,6,344,[],no_accepted_match_not_proven_new_visibility
+9,birth,7,345,[],no_accepted_match_not_proven_new_visibility
+9,birth,8,346,[],no_accepted_match_not_proven_new_visibility
+9,birth,9,347,[],no_accepted_match_not_proven_new_visibility
+9,birth,10,348,[],no_accepted_match_not_proven_new_visibility
+9,birth,11,349,[],no_accepted_match_not_proven_new_visibility
+9,birth,12,350,[],no_accepted_match_not_proven_new_visibility
+9,birth,13,351,[],no_accepted_match_not_proven_new_visibility
+9,birth,14,352,[],no_accepted_match_not_proven_new_visibility
+9,birth,15,353,[],no_accepted_match_not_proven_new_visibility
+9,birth,16,354,[],no_accepted_match_not_proven_new_visibility
+9,birth,17,355,[],no_accepted_match_not_proven_new_visibility
+9,birth,18,356,[],no_accepted_match_not_proven_new_visibility
+9,birth,19,357,[],no_accepted_match_not_proven_new_visibility
+9,birth,20,358,[],no_accepted_match_not_proven_new_visibility
+9,retirement,,310,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,311,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,312,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,313,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,314,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,315,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,316,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,317,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,318,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,319,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,320,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,321,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,322,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,323,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,324,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,325,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,326,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,327,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,328,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,329,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,330,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,331,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,332,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,333,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,334,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,335,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,336,[],no_accepted_successor_no_gap_reconnection
+9,retirement,,337,[],no_accepted_successor_no_gap_reconnection
+10,potential_split,,0,"[0, 25]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,23,"[0, 25]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,11,"[10, 11]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,12,"[11, 12]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,248,"[25, 52]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,29,"[31, 39]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,41,"[39, 46]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,40,"[40, 46]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,43,"[40, 50]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,53,"[55, 67]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,57,"[55, 58, 72]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,58,"[58, 59]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,61,"[63, 64]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,65,"[63, 66, 80]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,68,"[66, 68]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,80,"[66, 79]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,75,"[67, 72]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,76,"[72, 73]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,84,"[72, 84, 88]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,79,"[73, 75]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,77,"[79, 83]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,93,"[83, 91]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,86,"[84, 85]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,87,"[85, 87]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,82,"[88, 96]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,110,"[92, 115]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,108,"[94, 108]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,96,"[96, 109]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,97,"[96, 101]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,98,"[97, 101]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,99,"[103, 106]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,114,"[103, 120, 126]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,105,"[104, 111]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,111,"[106, 121]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,112,"[110, 125]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,118,"[110, 118]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,113,"[111, 116]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,125,"[115, 121, 139]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,122,"[116, 122]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,136,"[118, 135, 137]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,131,"[120, 132]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,133,"[122, 134]",overlap_structure_only_not_confirmed_lineage
+10,potential_split,,126,"[123, 136]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,0,,"[0, 23]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,10,,"[10, 11]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,11,,"[11, 12]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,25,,"[0, 23, 248]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,39,,"[29, 41, 66]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,40,,"[40, 43]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,46,,"[40, 41, 55, 249]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,55,,"[53, 57]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,58,,"[57, 58]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,59,,"[58, 60]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,63,,"[61, 65]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,66,,"[65, 68, 80]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,67,,"[53, 75]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,72,,"[57, 75, 76, 84]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,73,,"[76, 79]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,79,,"[77, 80]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,83,,"[77, 93]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,84,,"[84, 86]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,85,,"[86, 87]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,88,,"[82, 84]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,91,,"[88, 93]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,92,,"[91, 110]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,94,,"[92, 108]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,96,,"[82, 96, 97]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,97,,"[98, 102]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,101,,"[97, 98]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,103,,"[99, 114]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,106,,"[99, 111]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,108,,"[108, 109]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,110,,"[112, 118]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,111,,"[105, 113]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,115,,"[110, 125]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,116,,"[113, 122]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,118,,"[118, 136]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,120,,"[114, 123, 131]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,121,,"[111, 125]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,122,,"[122, 133]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,125,,"[112, 124]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,126,,"[114, 127]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,132,,"[131, 251]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,135,,"[136, 250]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,136,,"[126, 146]",overlap_structure_only_not_confirmed_lineage
+10,potential_merge,139,,"[125, 137]",overlap_structure_only_not_confirmed_lineage
+10,birth,39,359,"[26, 29, 40, 41, 51, 52, 54, 66, 67, 69, 83]",no_accepted_match_not_proven_new_visibility
+10,birth,46,360,"[40, 41, 52, 55, 61, 66, 67, 249]",no_accepted_match_not_proven_new_visibility
+10,birth,52,361,"[23, 70, 248]",no_accepted_match_not_proven_new_visibility
+10,birth,58,362,"[45, 57, 58, 76]",no_accepted_match_not_proven_new_visibility
+10,birth,63,363,"[55, 61, 65, 66, 67]",no_accepted_match_not_proven_new_visibility
+10,birth,66,364,"[65, 67, 68, 77, 80, 88]",no_accepted_match_not_proven_new_visibility
+10,birth,72,365,"[57, 75, 76, 84]",no_accepted_match_not_proven_new_visibility
+10,birth,80,366,[65],no_accepted_match_not_proven_new_visibility
+10,birth,91,367,"[80, 88, 92, 93, 95]",no_accepted_match_not_proven_new_visibility
+10,birth,115,368,"[110, 111, 125, 128, 137, 145]",no_accepted_match_not_proven_new_visibility
+10,birth,116,369,"[100, 113, 122]",no_accepted_match_not_proven_new_visibility
+10,birth,120,370,"[114, 123, 131, 134]",no_accepted_match_not_proven_new_visibility
+10,birth,123,371,"[113, 126, 132]",no_accepted_match_not_proven_new_visibility
+10,birth,132,372,"[131, 133, 141, 144, 251]",no_accepted_match_not_proven_new_visibility
+10,retirement,,41,"[31, 39, 40, 46, 53]",no_accepted_successor_no_gap_reconnection
+10,retirement,,55,"[46, 53, 63]",no_accepted_successor_no_gap_reconnection
+10,retirement,,57,"[42, 55, 58, 72]",no_accepted_successor_no_gap_reconnection
+10,retirement,,58,"[44, 47, 58, 59, 73]",no_accepted_successor_no_gap_reconnection
+10,retirement,,65,"[63, 64, 65, 66, 80]",no_accepted_successor_no_gap_reconnection
+10,retirement,,66,"[39, 46, 53, 63, 69, 82]",no_accepted_successor_no_gap_reconnection
+10,retirement,,88,"[64, 66, 81, 91, 94, 95]",no_accepted_successor_no_gap_reconnection
+10,retirement,,93,"[65, 79, 83, 91, 94, 107]",no_accepted_successor_no_gap_reconnection
+10,retirement,,99,"[82, 92, 94, 103, 106]",no_accepted_successor_no_gap_reconnection
+10,retirement,,108,"[94, 95, 108]",no_accepted_successor_no_gap_reconnection
+10,retirement,,110,"[92, 106, 113, 115]",no_accepted_successor_no_gap_reconnection
+10,retirement,,123,"[103, 108, 120, 122]",no_accepted_successor_no_gap_reconnection
+10,retirement,,126,"[111, 123, 125, 130, 136]",no_accepted_successor_no_gap_reconnection
+10,retirement,,131,"[120, 122, 131, 132, 134]",no_accepted_successor_no_gap_reconnection
+10,retirement,,248,"[14, 25, 52]",no_accepted_successor_no_gap_reconnection
+10,retirement,,249,"[40, 46, 50, 53, 64]",no_accepted_successor_no_gap_reconnection
+10,retirement,,251,"[131, 132, 141, 143]",no_accepted_successor_no_gap_reconnection
+10,retirement,,338,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,339,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,340,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,341,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,342,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,343,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,344,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,345,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,346,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,347,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,348,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,349,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,350,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,351,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,352,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,353,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,354,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,355,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,356,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,357,[],no_accepted_successor_no_gap_reconnection
+10,retirement,,358,[],no_accepted_successor_no_gap_reconnection
+11,birth,0,373,[],no_accepted_match_not_proven_new_visibility
+11,birth,1,374,[],no_accepted_match_not_proven_new_visibility
+11,birth,2,375,[],no_accepted_match_not_proven_new_visibility
+11,birth,3,376,[],no_accepted_match_not_proven_new_visibility
+11,birth,4,377,[],no_accepted_match_not_proven_new_visibility
+11,birth,5,378,[],no_accepted_match_not_proven_new_visibility
+11,birth,6,379,[],no_accepted_match_not_proven_new_visibility
+11,birth,7,380,[],no_accepted_match_not_proven_new_visibility
+11,birth,8,381,[],no_accepted_match_not_proven_new_visibility
+11,birth,9,382,[],no_accepted_match_not_proven_new_visibility
+11,birth,10,383,[],no_accepted_match_not_proven_new_visibility
+11,birth,11,384,[],no_accepted_match_not_proven_new_visibility
+11,birth,12,385,[],no_accepted_match_not_proven_new_visibility
+11,birth,13,386,[],no_accepted_match_not_proven_new_visibility
+11,birth,14,387,[],no_accepted_match_not_proven_new_visibility
+11,birth,15,388,[],no_accepted_match_not_proven_new_visibility
+11,birth,16,389,[],no_accepted_match_not_proven_new_visibility
+11,birth,17,390,[],no_accepted_match_not_proven_new_visibility
+11,birth,18,391,[],no_accepted_match_not_proven_new_visibility
+11,birth,19,392,[],no_accepted_match_not_proven_new_visibility
+11,birth,20,393,[],no_accepted_match_not_proven_new_visibility
+11,birth,21,394,[],no_accepted_match_not_proven_new_visibility
+11,birth,131,395,[],no_accepted_match_not_proven_new_visibility
+11,birth,132,396,[],no_accepted_match_not_proven_new_visibility
+12,birth,0,397,[],no_accepted_match_not_proven_new_visibility
+12,birth,1,398,[],no_accepted_match_not_proven_new_visibility
+12,birth,2,399,[],no_accepted_match_not_proven_new_visibility
+12,birth,3,400,[],no_accepted_match_not_proven_new_visibility
+12,birth,4,401,[],no_accepted_match_not_proven_new_visibility
+12,birth,5,402,[],no_accepted_match_not_proven_new_visibility
+12,birth,6,403,[],no_accepted_match_not_proven_new_visibility
+12,birth,7,404,[],no_accepted_match_not_proven_new_visibility
+12,birth,8,405,[],no_accepted_match_not_proven_new_visibility
+12,birth,9,406,[],no_accepted_match_not_proven_new_visibility
+12,birth,10,407,[],no_accepted_match_not_proven_new_visibility
+12,birth,11,408,[],no_accepted_match_not_proven_new_visibility
+12,birth,12,409,[],no_accepted_match_not_proven_new_visibility
+12,birth,13,410,[],no_accepted_match_not_proven_new_visibility
+12,birth,14,411,[],no_accepted_match_not_proven_new_visibility
+12,birth,15,412,[],no_accepted_match_not_proven_new_visibility
+12,birth,16,413,[],no_accepted_match_not_proven_new_visibility
+12,birth,17,414,[],no_accepted_match_not_proven_new_visibility
+12,birth,18,415,[],no_accepted_match_not_proven_new_visibility
+12,birth,19,416,[],no_accepted_match_not_proven_new_visibility
+12,birth,20,417,[],no_accepted_match_not_proven_new_visibility
+12,birth,21,418,[],no_accepted_match_not_proven_new_visibility
+12,birth,22,419,[],no_accepted_match_not_proven_new_visibility
+12,birth,23,420,[],no_accepted_match_not_proven_new_visibility
+12,birth,24,421,[],no_accepted_match_not_proven_new_visibility
+12,birth,25,422,[],no_accepted_match_not_proven_new_visibility
+12,birth,26,423,[],no_accepted_match_not_proven_new_visibility
+12,birth,27,424,[],no_accepted_match_not_proven_new_visibility
+12,birth,162,425,[],no_accepted_match_not_proven_new_visibility
+12,retirement,,373,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,374,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,375,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,376,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,377,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,378,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,379,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,380,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,381,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,382,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,383,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,384,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,385,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,386,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,387,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,388,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,389,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,390,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,391,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,392,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,393,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,394,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,395,[],no_accepted_successor_no_gap_reconnection
+12,retirement,,396,[],no_accepted_successor_no_gap_reconnection
+13,birth,0,426,[],no_accepted_match_not_proven_new_visibility
+13,birth,1,427,[],no_accepted_match_not_proven_new_visibility
+13,birth,2,428,[],no_accepted_match_not_proven_new_visibility
+13,birth,3,429,[],no_accepted_match_not_proven_new_visibility
+13,birth,4,430,[],no_accepted_match_not_proven_new_visibility
+13,birth,5,431,[],no_accepted_match_not_proven_new_visibility
+13,birth,6,432,[],no_accepted_match_not_proven_new_visibility
+13,birth,7,433,[],no_accepted_match_not_proven_new_visibility
+13,birth,8,434,[],no_accepted_match_not_proven_new_visibility
+13,birth,9,435,[],no_accepted_match_not_proven_new_visibility
+13,birth,10,436,[],no_accepted_match_not_proven_new_visibility
+13,birth,11,437,[],no_accepted_match_not_proven_new_visibility
+13,birth,12,438,[],no_accepted_match_not_proven_new_visibility
+13,birth,13,439,[],no_accepted_match_not_proven_new_visibility
+13,birth,14,440,[],no_accepted_match_not_proven_new_visibility
+13,birth,15,441,[],no_accepted_match_not_proven_new_visibility
+13,birth,16,442,[],no_accepted_match_not_proven_new_visibility
+13,birth,17,443,[],no_accepted_match_not_proven_new_visibility
+13,birth,18,444,[],no_accepted_match_not_proven_new_visibility
+13,birth,19,445,[],no_accepted_match_not_proven_new_visibility
+13,birth,20,446,[],no_accepted_match_not_proven_new_visibility
+13,birth,34,447,[],no_accepted_match_not_proven_new_visibility
+13,birth,158,448,[],no_accepted_match_not_proven_new_visibility
+13,retirement,,397,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,398,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,399,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,400,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,401,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,402,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,403,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,404,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,405,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,406,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,407,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,408,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,409,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,410,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,411,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,412,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,413,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,414,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,415,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,416,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,417,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,418,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,419,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,420,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,421,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,422,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,423,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,424,[],no_accepted_successor_no_gap_reconnection
+13,retirement,,425,[],no_accepted_successor_no_gap_reconnection
+14,birth,0,449,[],no_accepted_match_not_proven_new_visibility
+14,birth,1,450,[],no_accepted_match_not_proven_new_visibility
+14,birth,2,451,[],no_accepted_match_not_proven_new_visibility
+14,birth,3,452,[],no_accepted_match_not_proven_new_visibility
+14,birth,4,453,[],no_accepted_match_not_proven_new_visibility
+14,birth,5,454,[],no_accepted_match_not_proven_new_visibility
+14,birth,6,455,[],no_accepted_match_not_proven_new_visibility
+14,birth,7,456,[],no_accepted_match_not_proven_new_visibility
+14,birth,8,457,[],no_accepted_match_not_proven_new_visibility
+14,birth,9,458,[],no_accepted_match_not_proven_new_visibility
+14,birth,10,459,[],no_accepted_match_not_proven_new_visibility
+14,birth,11,460,[],no_accepted_match_not_proven_new_visibility
+14,birth,12,461,[],no_accepted_match_not_proven_new_visibility
+14,birth,89,462,[],no_accepted_match_not_proven_new_visibility
+14,retirement,,426,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,427,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,428,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,429,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,430,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,431,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,432,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,433,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,434,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,435,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,436,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,437,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,438,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,439,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,440,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,441,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,442,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,443,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,444,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,445,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,446,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,447,[],no_accepted_successor_no_gap_reconnection
+14,retirement,,448,[],no_accepted_successor_no_gap_reconnection
+15,potential_split,,11,"[10, 11]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,12,"[11, 12]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,14,"[13, 27]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,21,"[19, 20]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,37,"[25, 35]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,31,"[27, 31, 39]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,359,"[38, 65]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,51,"[50, 51]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,53,"[53, 56]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,75,"[53, 71]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,362,"[56, 57]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,365,"[56, 71, 74]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,60,"[57, 62]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,363,"[63, 64]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,364,"[64, 67, 78]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,80,"[67, 78]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,79,"[72, 77]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,76,"[74, 77]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,77,"[75, 90]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,367,"[87, 90]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,92,"[89, 105]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,91,"[92, 110]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,111,"[95, 108]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,114,"[95, 113]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,109,"[105, 106]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,125,"[108, 125]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,127,"[108, 113, 128]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,112,"[109, 116]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,368,"[110, 125]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,370,"[113, 120]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,122,"[121, 130]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,138,"[128, 138]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,133,"[130, 146]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,372,"[130, 141]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,148,"[131, 148]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,250,"[134, 139]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,146,"[135, 136]",overlap_structure_only_not_confirmed_lineage
+15,potential_split,,139,"[136, 139]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,10,,"[10, 11]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,11,,"[11, 12]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,12,,"[12, 13]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,20,,"[21, 22]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,24,,"[23, 70]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,25,,"[26, 37]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,27,,"[14, 31]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,31,,"[31, 33]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,39,,"[31, 44]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,53,,"[53, 75]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,56,,"[53, 362, 365]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,57,,"[60, 362]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,63,,"[61, 363]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,64,,"[363, 364, 366]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,67,,"[68, 80, 364]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,71,,"[75, 365]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,72,,"[71, 79]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,74,,"[76, 365]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,77,,"[76, 79]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,78,,"[80, 364]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,90,,"[77, 367]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,95,,"[111, 114]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,105,,"[92, 109]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,108,,"[111, 125, 127]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,110,,"[91, 368]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,113,,"[114, 127, 370]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,116,,"[112, 118]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,125,,"[125, 368]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,128,,"[127, 138]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,130,,"[122, 133, 372]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,131,,"[132, 148]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,134,,"[136, 250]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,136,,"[139, 146]",overlap_structure_only_not_confirmed_lineage
+15,potential_merge,139,,"[139, 250]",overlap_structure_only_not_confirmed_lineage
+15,birth,24,463,"[0, 14, 23, 70, 75, 82, 96, 361]",no_accepted_match_not_proven_new_visibility
+15,birth,51,464,"[38, 51, 54]",no_accepted_match_not_proven_new_visibility
+15,birth,56,465,"[44, 53, 362, 365]",no_accepted_match_not_proven_new_visibility
+15,birth,64,466,"[61, 67, 363, 364, 366]",no_accepted_match_not_proven_new_visibility
+15,birth,65,467,"[52, 69, 83, 359, 360, 363]",no_accepted_match_not_proven_new_visibility
+15,birth,75,468,"[67, 68, 77, 80]",no_accepted_match_not_proven_new_visibility
+15,birth,90,469,"[67, 77, 80, 92, 107, 367]",no_accepted_match_not_proven_new_visibility
+15,birth,95,470,"[83, 91, 92, 111, 114]",no_accepted_match_not_proven_new_visibility
+15,birth,105,471,"[92, 95, 109, 114]",no_accepted_match_not_proven_new_visibility
+15,birth,128,472,"[125, 127, 134, 138, 142]",no_accepted_match_not_proven_new_visibility
+15,birth,130,473,"[122, 133, 144, 370, 372]",no_accepted_match_not_proven_new_visibility
+15,birth,141,474,"[134, 141, 144, 372]",no_accepted_match_not_proven_new_visibility
+15,birth,146,475,"[133, 144]",no_accepted_match_not_proven_new_visibility
+15,retirement,,12,"[11, 12]",no_accepted_successor_no_gap_reconnection
+15,retirement,,23,"[0, 24]",no_accepted_successor_no_gap_reconnection
+15,retirement,,70,"[24, 71]",no_accepted_successor_no_gap_reconnection
+15,retirement,,77,"[66, 67, 75, 78, 90, 104]",no_accepted_successor_no_gap_reconnection
+15,retirement,,127,"[108, 113, 125, 128, 132]",no_accepted_successor_no_gap_reconnection
+15,retirement,,133,"[121, 130, 131, 144, 146, 148]",no_accepted_successor_no_gap_reconnection
+15,retirement,,361,"[24, 53]",no_accepted_successor_no_gap_reconnection
+15,retirement,,363,"[46, 63, 64, 65, 66]",no_accepted_successor_no_gap_reconnection
+15,retirement,,364,"[64, 66, 67, 78, 87]",no_accepted_successor_no_gap_reconnection
+15,retirement,,365,"[56, 71, 74, 82]",no_accepted_successor_no_gap_reconnection
+15,retirement,,366,[64],no_accepted_successor_no_gap_reconnection
+15,retirement,,372,"[120, 130, 132, 141, 144]",no_accepted_successor_no_gap_reconnection
+15,retirement,,449,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,450,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,451,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,452,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,453,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,454,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,455,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,456,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,457,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,458,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,459,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,460,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,461,[],no_accepted_successor_no_gap_reconnection
+15,retirement,,462,[],no_accepted_successor_no_gap_reconnection
+16,birth,0,476,[],no_accepted_match_not_proven_new_visibility
+16,birth,1,477,[],no_accepted_match_not_proven_new_visibility
+16,birth,2,478,[],no_accepted_match_not_proven_new_visibility
+16,birth,3,479,[],no_accepted_match_not_proven_new_visibility
+16,birth,4,480,[],no_accepted_match_not_proven_new_visibility
+16,birth,5,481,[],no_accepted_match_not_proven_new_visibility
+16,birth,6,482,[],no_accepted_match_not_proven_new_visibility
+16,birth,7,483,[],no_accepted_match_not_proven_new_visibility
+16,birth,8,484,[],no_accepted_match_not_proven_new_visibility
+16,birth,9,485,[],no_accepted_match_not_proven_new_visibility
+16,birth,10,486,[],no_accepted_match_not_proven_new_visibility
+16,birth,11,487,[],no_accepted_match_not_proven_new_visibility
+16,birth,12,488,[],no_accepted_match_not_proven_new_visibility
+16,birth,13,489,[],no_accepted_match_not_proven_new_visibility
+16,birth,14,490,[],no_accepted_match_not_proven_new_visibility
+16,birth,26,491,[],no_accepted_match_not_proven_new_visibility
+16,birth,28,492,[],no_accepted_match_not_proven_new_visibility
+17,birth,0,493,[],no_accepted_match_not_proven_new_visibility
+17,birth,1,494,[],no_accepted_match_not_proven_new_visibility
+17,birth,2,495,[],no_accepted_match_not_proven_new_visibility
+17,birth,3,496,[],no_accepted_match_not_proven_new_visibility
+17,birth,4,497,[],no_accepted_match_not_proven_new_visibility
+17,birth,5,498,[],no_accepted_match_not_proven_new_visibility
+17,birth,6,499,[],no_accepted_match_not_proven_new_visibility
+17,birth,7,500,[],no_accepted_match_not_proven_new_visibility
+17,birth,8,501,[],no_accepted_match_not_proven_new_visibility
+17,birth,9,502,[],no_accepted_match_not_proven_new_visibility
+17,birth,10,503,[],no_accepted_match_not_proven_new_visibility
+17,birth,11,504,[],no_accepted_match_not_proven_new_visibility
+17,birth,12,505,[],no_accepted_match_not_proven_new_visibility
+17,birth,13,506,[],no_accepted_match_not_proven_new_visibility
+17,birth,14,507,[],no_accepted_match_not_proven_new_visibility
+17,birth,15,508,[],no_accepted_match_not_proven_new_visibility
+17,birth,16,509,[],no_accepted_match_not_proven_new_visibility
+17,birth,17,510,[],no_accepted_match_not_proven_new_visibility
+17,birth,18,511,[],no_accepted_match_not_proven_new_visibility
+17,birth,19,512,[],no_accepted_match_not_proven_new_visibility
+17,birth,20,513,[],no_accepted_match_not_proven_new_visibility
+17,birth,21,514,[],no_accepted_match_not_proven_new_visibility
+17,birth,22,515,[],no_accepted_match_not_proven_new_visibility
+17,birth,23,516,[],no_accepted_match_not_proven_new_visibility
+17,retirement,,476,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,477,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,478,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,479,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,480,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,481,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,482,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,483,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,484,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,485,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,486,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,487,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,488,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,489,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,490,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,491,[],no_accepted_successor_no_gap_reconnection
+17,retirement,,492,[],no_accepted_successor_no_gap_reconnection
+18,birth,0,517,[],no_accepted_match_not_proven_new_visibility
+18,birth,1,518,[],no_accepted_match_not_proven_new_visibility
+18,birth,2,519,[],no_accepted_match_not_proven_new_visibility
+18,birth,3,520,[],no_accepted_match_not_proven_new_visibility
+18,birth,4,521,[],no_accepted_match_not_proven_new_visibility
+18,birth,5,522,[],no_accepted_match_not_proven_new_visibility
+18,birth,6,523,[],no_accepted_match_not_proven_new_visibility
+18,birth,7,524,[],no_accepted_match_not_proven_new_visibility
+18,birth,8,525,[],no_accepted_match_not_proven_new_visibility
+18,birth,9,526,[],no_accepted_match_not_proven_new_visibility
+18,birth,10,527,[],no_accepted_match_not_proven_new_visibility
+18,birth,11,528,[],no_accepted_match_not_proven_new_visibility
+18,birth,12,529,[],no_accepted_match_not_proven_new_visibility
+18,birth,13,530,[],no_accepted_match_not_proven_new_visibility
+18,birth,14,531,[],no_accepted_match_not_proven_new_visibility
+18,birth,15,532,[],no_accepted_match_not_proven_new_visibility
+18,birth,16,533,[],no_accepted_match_not_proven_new_visibility
+18,birth,17,534,[],no_accepted_match_not_proven_new_visibility
+18,birth,18,535,[],no_accepted_match_not_proven_new_visibility
+18,birth,19,536,[],no_accepted_match_not_proven_new_visibility
+18,birth,20,537,[],no_accepted_match_not_proven_new_visibility
+18,birth,27,538,[],no_accepted_match_not_proven_new_visibility
+18,birth,127,539,[],no_accepted_match_not_proven_new_visibility
+18,birth,128,540,[],no_accepted_match_not_proven_new_visibility
+18,retirement,,493,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,494,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,495,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,496,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,497,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,498,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,499,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,500,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,501,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,502,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,503,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,504,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,505,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,506,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,507,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,508,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,509,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,510,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,511,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,512,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,513,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,514,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,515,[],no_accepted_successor_no_gap_reconnection
+18,retirement,,516,[],no_accepted_successor_no_gap_reconnection
+19,birth,0,541,[],no_accepted_match_not_proven_new_visibility
+19,birth,1,542,[],no_accepted_match_not_proven_new_visibility
+19,birth,2,543,[],no_accepted_match_not_proven_new_visibility
+19,birth,3,544,[],no_accepted_match_not_proven_new_visibility
+19,birth,4,545,[],no_accepted_match_not_proven_new_visibility
+19,birth,5,546,[],no_accepted_match_not_proven_new_visibility
+19,birth,6,547,[],no_accepted_match_not_proven_new_visibility
+19,birth,7,548,[],no_accepted_match_not_proven_new_visibility
+19,birth,8,549,[],no_accepted_match_not_proven_new_visibility
+19,birth,9,550,[],no_accepted_match_not_proven_new_visibility
+19,birth,10,551,[],no_accepted_match_not_proven_new_visibility
+19,birth,11,552,[],no_accepted_match_not_proven_new_visibility
+19,birth,12,553,[],no_accepted_match_not_proven_new_visibility
+19,birth,13,554,[],no_accepted_match_not_proven_new_visibility
+19,retirement,,517,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,518,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,519,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,520,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,521,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,522,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,523,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,524,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,525,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,526,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,527,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,528,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,529,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,530,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,531,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,532,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,533,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,534,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,535,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,536,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,537,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,538,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,539,[],no_accepted_successor_no_gap_reconnection
+19,retirement,,540,[],no_accepted_successor_no_gap_reconnection
+20,potential_split,,2,"[2, 3]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,14,"[2, 19]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,3,"[3, 4]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,10,"[11, 12]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,11,"[12, 13]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,13,"[13, 15]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,17,"[17, 19]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,19,"[17, 20]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,463,"[27, 44]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,43,"[42, 53]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,61,"[65, 67]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,466,"[67, 68]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,112,"[113, 120]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,139,"[128, 139, 141]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,132,"[134, 151]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,136,"[137, 142]",overlap_structure_only_not_confirmed_lineage
+20,potential_split,,250,"[137, 141]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,2,,"[2, 14]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,3,,"[2, 3]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,12,,"[10, 11]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,13,,"[11, 13]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,17,,"[17, 19]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,19,,"[14, 17]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,42,,"[40, 43]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,52,,"[51, 464]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,67,,"[61, 466]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,120,,"[112, 118]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,128,,"[124, 139]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,137,,"[136, 250]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,139,,"[139, 146]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,141,,"[139, 250]",overlap_structure_only_not_confirmed_lineage
+20,potential_merge,151,,"[132, 148]",overlap_structure_only_not_confirmed_lineage
+20,birth,2,555,"[1, 2, 14]",no_accepted_match_not_proven_new_visibility
+20,birth,13,556,"[11, 13]",no_accepted_match_not_proven_new_visibility
+20,birth,27,557,"[0, 31, 463]",no_accepted_match_not_proven_new_visibility
+20,birth,44,558,"[53, 75, 463]",no_accepted_match_not_proven_new_visibility
+20,birth,67,559,"[61, 67, 360, 466, 467]",no_accepted_match_not_proven_new_visibility
+20,retirement,,463,"[0, 1, 27, 44, 83, 109]",no_accepted_successor_no_gap_reconnection
+20,retirement,,464,"[39, 52, 56]",no_accepted_successor_no_gap_reconnection
+20,retirement,,541,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,542,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,543,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,544,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,545,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,546,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,547,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,548,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,549,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,550,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,551,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,552,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,553,[],no_accepted_successor_no_gap_reconnection
+20,retirement,,554,[],no_accepted_successor_no_gap_reconnection
+21,birth,0,560,[],no_accepted_match_not_proven_new_visibility
+21,birth,1,561,[],no_accepted_match_not_proven_new_visibility
+21,birth,2,562,[],no_accepted_match_not_proven_new_visibility
+21,birth,3,563,[],no_accepted_match_not_proven_new_visibility
+21,birth,4,564,[],no_accepted_match_not_proven_new_visibility
+21,birth,5,565,[],no_accepted_match_not_proven_new_visibility
+21,birth,6,566,[],no_accepted_match_not_proven_new_visibility
+21,birth,7,567,[],no_accepted_match_not_proven_new_visibility
+21,birth,8,568,[],no_accepted_match_not_proven_new_visibility
+21,birth,9,569,[],no_accepted_match_not_proven_new_visibility
+21,birth,10,570,[],no_accepted_match_not_proven_new_visibility
+21,birth,11,571,[],no_accepted_match_not_proven_new_visibility
+21,birth,12,572,[],no_accepted_match_not_proven_new_visibility
+21,birth,13,573,[],no_accepted_match_not_proven_new_visibility
+21,birth,14,574,[],no_accepted_match_not_proven_new_visibility
+21,birth,15,575,[],no_accepted_match_not_proven_new_visibility
+21,birth,16,576,[],no_accepted_match_not_proven_new_visibility
+21,birth,17,577,[],no_accepted_match_not_proven_new_visibility
+21,birth,18,578,[],no_accepted_match_not_proven_new_visibility
+21,birth,91,579,[],no_accepted_match_not_proven_new_visibility
+21,birth,147,580,[],no_accepted_match_not_proven_new_visibility
+21,birth,171,581,[],no_accepted_match_not_proven_new_visibility
+21,birth,172,582,[],no_accepted_match_not_proven_new_visibility
+21,birth,173,583,[],no_accepted_match_not_proven_new_visibility
+22,birth,0,584,[],no_accepted_match_not_proven_new_visibility
+22,birth,1,585,[],no_accepted_match_not_proven_new_visibility
+22,birth,2,586,[],no_accepted_match_not_proven_new_visibility
+22,birth,3,587,[],no_accepted_match_not_proven_new_visibility
+22,birth,4,588,[],no_accepted_match_not_proven_new_visibility
+22,birth,5,589,[],no_accepted_match_not_proven_new_visibility
+22,birth,6,590,[],no_accepted_match_not_proven_new_visibility
+22,birth,7,591,[],no_accepted_match_not_proven_new_visibility
+22,birth,8,592,[],no_accepted_match_not_proven_new_visibility
+22,birth,9,593,[],no_accepted_match_not_proven_new_visibility
+22,birth,10,594,[],no_accepted_match_not_proven_new_visibility
+22,birth,11,595,[],no_accepted_match_not_proven_new_visibility
+22,birth,12,596,[],no_accepted_match_not_proven_new_visibility
+22,birth,13,597,[],no_accepted_match_not_proven_new_visibility
+22,birth,14,598,[],no_accepted_match_not_proven_new_visibility
+22,birth,15,599,[],no_accepted_match_not_proven_new_visibility
+22,birth,16,600,[],no_accepted_match_not_proven_new_visibility
+22,birth,17,601,[],no_accepted_match_not_proven_new_visibility
+22,birth,18,602,[],no_accepted_match_not_proven_new_visibility
+22,birth,19,603,[],no_accepted_match_not_proven_new_visibility
+22,birth,20,604,[],no_accepted_match_not_proven_new_visibility
+22,birth,21,605,[],no_accepted_match_not_proven_new_visibility
+22,birth,22,606,[],no_accepted_match_not_proven_new_visibility
+22,birth,23,607,[],no_accepted_match_not_proven_new_visibility
+22,birth,24,608,[],no_accepted_match_not_proven_new_visibility
+22,birth,25,609,[],no_accepted_match_not_proven_new_visibility
+22,birth,26,610,[],no_accepted_match_not_proven_new_visibility
+22,birth,27,611,[],no_accepted_match_not_proven_new_visibility
+22,birth,28,612,[],no_accepted_match_not_proven_new_visibility
+22,birth,29,613,[],no_accepted_match_not_proven_new_visibility
+22,birth,30,614,[],no_accepted_match_not_proven_new_visibility
+22,birth,39,615,[],no_accepted_match_not_proven_new_visibility
+22,birth,137,616,[],no_accepted_match_not_proven_new_visibility
+22,retirement,,560,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,561,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,562,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,563,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,564,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,565,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,566,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,567,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,568,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,569,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,570,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,571,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,572,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,573,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,574,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,575,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,576,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,577,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,578,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,579,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,580,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,581,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,582,[],no_accepted_successor_no_gap_reconnection
+22,retirement,,583,[],no_accepted_successor_no_gap_reconnection
+23,birth,0,617,[],no_accepted_match_not_proven_new_visibility
+23,birth,1,618,[],no_accepted_match_not_proven_new_visibility
+23,birth,2,619,[],no_accepted_match_not_proven_new_visibility
+23,birth,3,620,[],no_accepted_match_not_proven_new_visibility
+23,birth,4,621,[],no_accepted_match_not_proven_new_visibility
+23,birth,5,622,[],no_accepted_match_not_proven_new_visibility
+23,birth,6,623,[],no_accepted_match_not_proven_new_visibility
+23,birth,7,624,[],no_accepted_match_not_proven_new_visibility
+23,birth,8,625,[],no_accepted_match_not_proven_new_visibility
+23,birth,9,626,[],no_accepted_match_not_proven_new_visibility
+23,birth,10,627,[],no_accepted_match_not_proven_new_visibility
+23,birth,11,628,[],no_accepted_match_not_proven_new_visibility
+23,birth,12,629,[],no_accepted_match_not_proven_new_visibility
+23,birth,13,630,[],no_accepted_match_not_proven_new_visibility
+23,birth,14,631,[],no_accepted_match_not_proven_new_visibility
+23,birth,15,632,[],no_accepted_match_not_proven_new_visibility
+23,birth,16,633,[],no_accepted_match_not_proven_new_visibility
+23,birth,17,634,[],no_accepted_match_not_proven_new_visibility
+23,birth,18,635,[],no_accepted_match_not_proven_new_visibility
+23,birth,19,636,[],no_accepted_match_not_proven_new_visibility
+23,birth,20,637,[],no_accepted_match_not_proven_new_visibility
+23,birth,21,638,[],no_accepted_match_not_proven_new_visibility
+23,birth,22,639,[],no_accepted_match_not_proven_new_visibility
+23,birth,23,640,[],no_accepted_match_not_proven_new_visibility
+23,birth,24,641,[],no_accepted_match_not_proven_new_visibility
+23,birth,25,642,[],no_accepted_match_not_proven_new_visibility
+23,birth,26,643,[],no_accepted_match_not_proven_new_visibility
+23,birth,27,644,[],no_accepted_match_not_proven_new_visibility
+23,birth,28,645,[],no_accepted_match_not_proven_new_visibility
+23,birth,29,646,[],no_accepted_match_not_proven_new_visibility
+23,retirement,,584,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,585,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,586,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,587,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,588,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,589,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,590,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,591,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,592,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,593,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,594,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,595,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,596,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,597,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,598,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,599,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,600,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,601,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,602,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,603,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,604,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,605,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,606,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,607,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,608,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,609,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,610,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,611,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,612,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,613,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,614,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,615,[],no_accepted_successor_no_gap_reconnection
+23,retirement,,616,[],no_accepted_successor_no_gap_reconnection
+24,birth,0,647,[],no_accepted_match_not_proven_new_visibility
+24,birth,1,648,[],no_accepted_match_not_proven_new_visibility
+24,birth,2,649,[],no_accepted_match_not_proven_new_visibility
+24,birth,3,650,[],no_accepted_match_not_proven_new_visibility
+24,birth,4,651,[],no_accepted_match_not_proven_new_visibility
+24,birth,5,652,[],no_accepted_match_not_proven_new_visibility
+24,birth,6,653,[],no_accepted_match_not_proven_new_visibility
+24,birth,7,654,[],no_accepted_match_not_proven_new_visibility
+24,birth,8,655,[],no_accepted_match_not_proven_new_visibility
+24,birth,9,656,[],no_accepted_match_not_proven_new_visibility
+24,birth,10,657,[],no_accepted_match_not_proven_new_visibility
+24,birth,11,658,[],no_accepted_match_not_proven_new_visibility
+24,birth,12,659,[],no_accepted_match_not_proven_new_visibility
+24,birth,13,660,[],no_accepted_match_not_proven_new_visibility
+24,birth,14,661,[],no_accepted_match_not_proven_new_visibility
+24,birth,15,662,[],no_accepted_match_not_proven_new_visibility
+24,birth,16,663,[],no_accepted_match_not_proven_new_visibility
+24,birth,17,664,[],no_accepted_match_not_proven_new_visibility
+24,birth,18,665,[],no_accepted_match_not_proven_new_visibility
+24,birth,19,666,[],no_accepted_match_not_proven_new_visibility
+24,birth,20,667,[],no_accepted_match_not_proven_new_visibility
+24,birth,21,668,[],no_accepted_match_not_proven_new_visibility
+24,birth,127,669,[],no_accepted_match_not_proven_new_visibility
+24,retirement,,617,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,618,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,619,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,620,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,621,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,622,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,623,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,624,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,625,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,626,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,627,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,628,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,629,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,630,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,631,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,632,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,633,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,634,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,635,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,636,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,637,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,638,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,639,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,640,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,641,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,642,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,643,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,644,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,645,[],no_accepted_successor_no_gap_reconnection
+24,retirement,,646,[],no_accepted_successor_no_gap_reconnection
+25,potential_split,,31,"[1, 30]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,2,"[2, 3]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,555,"[2, 14]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,556,"[12, 13]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,14,"[14, 17, 30]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,17,"[17, 19]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,33,"[30, 32]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,558,"[39, 70]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,40,"[41, 42]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,43,"[42, 52]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,61,"[52, 66]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,68,"[69, 79]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,112,"[112, 124]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,118,"[112, 125]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,473,"[122, 134]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,124,"[124, 137]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,148,"[132, 149]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,250,"[136, 142]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,139,"[137, 142]",overlap_structure_only_not_confirmed_lineage
+25,potential_split,,146,"[137, 141]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,1,,"[1, 31]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,2,,"[2, 555]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,3,,"[2, 3]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,13,,"[13, 556]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,14,,"[14, 555]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,17,,"[14, 17]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,19,,"[17, 19]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,30,,"[14, 31, 33]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,41,,"[40, 360]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,42,,"[40, 43]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,52,,"[43, 61]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,79,,"[68, 468]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,91,,"[95, 367]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,112,,"[112, 118]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,122,,"[370, 473]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,124,,"[112, 124]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,132,,"[132, 148]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,134,,"[473, 475]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,136,,"[136, 250]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,137,,"[124, 139, 146]",overlap_structure_only_not_confirmed_lineage
+25,potential_merge,142,,"[139, 250]",overlap_structure_only_not_confirmed_lineage
+25,birth,39,670,"[557, 558]",no_accepted_match_not_proven_new_visibility
+25,birth,52,671,"[40, 43, 49, 61, 360, 559]",no_accepted_match_not_proven_new_visibility
+25,birth,142,672,"[124, 139, 250]",no_accepted_match_not_proven_new_visibility
+25,retirement,,43,"[26, 42, 52]",no_accepted_successor_no_gap_reconnection
+25,retirement,,136,"[125, 135, 136]",no_accepted_successor_no_gap_reconnection
+25,retirement,,367,"[66, 67, 81, 82, 91, 94]",no_accepted_successor_no_gap_reconnection
+25,retirement,,475,"[134, 148]",no_accepted_successor_no_gap_reconnection
+25,retirement,,555,"[1, 2, 14]",no_accepted_successor_no_gap_reconnection
+25,retirement,,647,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,648,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,649,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,650,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,651,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,652,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,653,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,654,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,655,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,656,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,657,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,658,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,659,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,660,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,661,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,662,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,663,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,664,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,665,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,666,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,667,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,668,[],no_accepted_successor_no_gap_reconnection
+25,retirement,,669,[],no_accepted_successor_no_gap_reconnection
+26,birth,0,673,[],no_accepted_match_not_proven_new_visibility
+26,birth,1,674,[],no_accepted_match_not_proven_new_visibility
+26,birth,2,675,[],no_accepted_match_not_proven_new_visibility
+26,birth,3,676,[],no_accepted_match_not_proven_new_visibility
+26,birth,4,677,[],no_accepted_match_not_proven_new_visibility
+26,birth,5,678,[],no_accepted_match_not_proven_new_visibility
+26,birth,6,679,[],no_accepted_match_not_proven_new_visibility
+26,birth,7,680,[],no_accepted_match_not_proven_new_visibility
+26,birth,8,681,[],no_accepted_match_not_proven_new_visibility
+26,birth,9,682,[],no_accepted_match_not_proven_new_visibility
+26,birth,10,683,[],no_accepted_match_not_proven_new_visibility
+26,birth,11,684,[],no_accepted_match_not_proven_new_visibility
+26,birth,12,685,[],no_accepted_match_not_proven_new_visibility
+26,birth,13,686,[],no_accepted_match_not_proven_new_visibility
+26,birth,14,687,[],no_accepted_match_not_proven_new_visibility
+26,birth,15,688,[],no_accepted_match_not_proven_new_visibility
+26,birth,16,689,[],no_accepted_match_not_proven_new_visibility
+26,birth,17,690,[],no_accepted_match_not_proven_new_visibility
+26,birth,18,691,[],no_accepted_match_not_proven_new_visibility
+26,birth,19,692,[],no_accepted_match_not_proven_new_visibility
+26,birth,20,693,[],no_accepted_match_not_proven_new_visibility
+26,birth,21,694,[],no_accepted_match_not_proven_new_visibility
+26,birth,22,695,[],no_accepted_match_not_proven_new_visibility
+26,birth,23,696,[],no_accepted_match_not_proven_new_visibility
+26,birth,24,697,[],no_accepted_match_not_proven_new_visibility
+26,birth,25,698,[],no_accepted_match_not_proven_new_visibility
+26,birth,26,699,[],no_accepted_match_not_proven_new_visibility
+26,birth,131,700,[],no_accepted_match_not_proven_new_visibility
+26,birth,132,701,[],no_accepted_match_not_proven_new_visibility
+26,birth,145,702,[],no_accepted_match_not_proven_new_visibility
+26,birth,175,703,[],no_accepted_match_not_proven_new_visibility
+26,birth,176,704,[],no_accepted_match_not_proven_new_visibility
+27,birth,0,705,[],no_accepted_match_not_proven_new_visibility
+27,birth,1,706,[],no_accepted_match_not_proven_new_visibility
+27,birth,2,707,[],no_accepted_match_not_proven_new_visibility
+27,birth,3,708,[],no_accepted_match_not_proven_new_visibility
+27,birth,4,709,[],no_accepted_match_not_proven_new_visibility
+27,birth,5,710,[],no_accepted_match_not_proven_new_visibility
+27,birth,6,711,[],no_accepted_match_not_proven_new_visibility
+27,birth,7,712,[],no_accepted_match_not_proven_new_visibility
+27,birth,8,713,[],no_accepted_match_not_proven_new_visibility
+27,birth,9,714,[],no_accepted_match_not_proven_new_visibility
+27,birth,10,715,[],no_accepted_match_not_proven_new_visibility
+27,birth,11,716,[],no_accepted_match_not_proven_new_visibility
+27,birth,12,717,[],no_accepted_match_not_proven_new_visibility
+27,birth,13,718,[],no_accepted_match_not_proven_new_visibility
+27,birth,14,719,[],no_accepted_match_not_proven_new_visibility
+27,birth,15,720,[],no_accepted_match_not_proven_new_visibility
+27,birth,16,721,[],no_accepted_match_not_proven_new_visibility
+27,birth,17,722,[],no_accepted_match_not_proven_new_visibility
+27,birth,18,723,[],no_accepted_match_not_proven_new_visibility
+27,birth,19,724,[],no_accepted_match_not_proven_new_visibility
+27,birth,20,725,[],no_accepted_match_not_proven_new_visibility
+27,birth,21,726,[],no_accepted_match_not_proven_new_visibility
+27,birth,22,727,[],no_accepted_match_not_proven_new_visibility
+27,birth,23,728,[],no_accepted_match_not_proven_new_visibility
+27,birth,24,729,[],no_accepted_match_not_proven_new_visibility
+27,birth,25,730,[],no_accepted_match_not_proven_new_visibility
+27,retirement,,673,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,674,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,675,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,676,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,677,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,678,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,679,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,680,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,681,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,682,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,683,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,684,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,685,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,686,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,687,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,688,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,689,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,690,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,691,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,692,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,693,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,694,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,695,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,696,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,697,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,698,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,699,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,700,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,701,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,702,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,703,[],no_accepted_successor_no_gap_reconnection
+27,retirement,,704,[],no_accepted_successor_no_gap_reconnection
+28,birth,0,731,[],no_accepted_match_not_proven_new_visibility
+28,birth,1,732,[],no_accepted_match_not_proven_new_visibility
+28,birth,2,733,[],no_accepted_match_not_proven_new_visibility
+28,birth,3,734,[],no_accepted_match_not_proven_new_visibility
+28,birth,4,735,[],no_accepted_match_not_proven_new_visibility
+28,birth,5,736,[],no_accepted_match_not_proven_new_visibility
+28,birth,6,737,[],no_accepted_match_not_proven_new_visibility
+28,birth,7,738,[],no_accepted_match_not_proven_new_visibility
+28,birth,8,739,[],no_accepted_match_not_proven_new_visibility
+28,birth,9,740,[],no_accepted_match_not_proven_new_visibility
+28,birth,10,741,[],no_accepted_match_not_proven_new_visibility
+28,birth,11,742,[],no_accepted_match_not_proven_new_visibility
+28,birth,12,743,[],no_accepted_match_not_proven_new_visibility
+28,birth,13,744,[],no_accepted_match_not_proven_new_visibility
+28,birth,14,745,[],no_accepted_match_not_proven_new_visibility
+28,birth,15,746,[],no_accepted_match_not_proven_new_visibility
+28,birth,16,747,[],no_accepted_match_not_proven_new_visibility
+28,birth,17,748,[],no_accepted_match_not_proven_new_visibility
+28,birth,18,749,[],no_accepted_match_not_proven_new_visibility
+28,birth,19,750,[],no_accepted_match_not_proven_new_visibility
+28,birth,20,751,[],no_accepted_match_not_proven_new_visibility
+28,birth,21,752,[],no_accepted_match_not_proven_new_visibility
+28,birth,22,753,[],no_accepted_match_not_proven_new_visibility
+28,birth,23,754,[],no_accepted_match_not_proven_new_visibility
+28,birth,24,755,[],no_accepted_match_not_proven_new_visibility
+28,retirement,,705,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,706,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,707,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,708,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,709,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,710,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,711,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,712,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,713,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,714,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,715,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,716,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,717,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,718,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,719,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,720,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,721,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,722,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,723,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,724,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,725,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,726,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,727,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,728,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,729,[],no_accepted_successor_no_gap_reconnection
+28,retirement,,730,[],no_accepted_successor_no_gap_reconnection
+29,birth,0,756,[],no_accepted_match_not_proven_new_visibility
+29,birth,1,757,[],no_accepted_match_not_proven_new_visibility
+29,birth,2,758,[],no_accepted_match_not_proven_new_visibility
+29,birth,3,759,[],no_accepted_match_not_proven_new_visibility
+29,birth,4,760,[],no_accepted_match_not_proven_new_visibility
+29,birth,5,761,[],no_accepted_match_not_proven_new_visibility
+29,birth,6,762,[],no_accepted_match_not_proven_new_visibility
+29,birth,7,763,[],no_accepted_match_not_proven_new_visibility
+29,birth,8,764,[],no_accepted_match_not_proven_new_visibility
+29,birth,9,765,[],no_accepted_match_not_proven_new_visibility
+29,birth,10,766,[],no_accepted_match_not_proven_new_visibility
+29,birth,11,767,[],no_accepted_match_not_proven_new_visibility
+29,birth,12,768,[],no_accepted_match_not_proven_new_visibility
+29,birth,13,769,[],no_accepted_match_not_proven_new_visibility
+29,birth,14,770,[],no_accepted_match_not_proven_new_visibility
+29,birth,15,771,[],no_accepted_match_not_proven_new_visibility
+29,birth,16,772,[],no_accepted_match_not_proven_new_visibility
+29,birth,17,773,[],no_accepted_match_not_proven_new_visibility
+29,retirement,,731,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,732,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,733,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,734,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,735,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,736,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,737,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,738,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,739,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,740,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,741,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,742,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,743,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,744,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,745,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,746,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,747,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,748,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,749,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,750,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,751,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,752,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,753,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,754,[],no_accepted_successor_no_gap_reconnection
+29,retirement,,755,[],no_accepted_successor_no_gap_reconnection

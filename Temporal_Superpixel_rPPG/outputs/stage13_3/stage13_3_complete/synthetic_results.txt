@@ -1,0 +1,11 @@
+test_adjacent_mixed_patches_dilute_and_cancel (test_spatial_pooling.SpatialPoolingTests.test_adjacent_mixed_patches_dilute_and_cancel) ... ok
+test_distinct_ranked_peak_grid_and_half_support (test_spatial_pooling.SpatialPoolingTests.test_distinct_ranked_peak_grid_and_half_support) ... ok
+test_edges_persistence_order_deduplication_and_missing_neighbors (test_spatial_pooling.SpatialPoolingTests.test_edges_persistence_order_deduplication_and_missing_neighbors) ... ok
+test_fixed_weight_rgb_and_full_exclusion (test_spatial_pooling.SpatialPoolingTests.test_fixed_weight_rgb_and_full_exclusion) ... ok
+test_gap_context_matching_and_hann_phase (test_spatial_pooling.SpatialPoolingTests.test_gap_context_matching_and_hann_phase) ... ok
+test_independent_noise_vs_coherent_nuisance (test_spatial_pooling.SpatialPoolingTests.test_independent_noise_vs_coherent_nuisance) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.833s
+
+OK

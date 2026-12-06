@@ -1,6 +1,4 @@
 __pycache__/
 *.py[cod]
 .venv/
-dataset/**/vid.avi
-dataset/**/ground_truth.txt
-outputs/
+dataset/

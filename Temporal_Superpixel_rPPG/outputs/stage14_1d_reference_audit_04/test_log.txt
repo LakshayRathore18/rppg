@@ -1,0 +1,8 @@
+PASS malformed schema, row permutation and millisecond cadence flags
+PASS constant, ramp, outside-support, missing-gap, nonfinite and duplicate fixtures
+PASS 90 BPM waveform tone and timestamp dropout
+PASS reordered exact join, missing and duplicate keys, conflicting values
+PASS ten exact target windows against archived evaluator and all frozen rows, aggregates and contrasts
+PASS genuine cache pixel hashes, crop coordinates and RGB means
+PASS input seals and digests before and after audit
+PASS required deliverables, CSV row counts, and 27 plot headers and dimensions

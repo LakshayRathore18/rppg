@@ -1,0 +1,291 @@
+{
+  "stage": 9,
+  "command": "..\\.venv-cuda\\Scripts\\python.exe stage9.py --test-results C:\\Users\\Lakshay\\AppData\\Local\\Temp\\rppg_stage9_regression_and_smoke.txt",
+  "fps": 29.609362,
+  "source": {
+    "source": "stage4",
+    "run": "original_cpu_stage3",
+    "stream": "full_region"
+  },
+  "source_counts": {
+    "observations": 204781,
+    "ids": 12270,
+    "frames": 1368,
+    "candidate_coverage": {
+      "pos": 150644,
+      "chrom": 146940,
+      "joint": 146940
+    }
+  },
+  "configuration": {
+    "version": "stage9-dominant-native-bin-v1",
+    "spectral_config": {
+      "fps": 29.609362,
+      "window_seconds": 20.0,
+      "stride_seconds": 10.0,
+      "low_hz": 0.7,
+      "high_hz": 3.5,
+      "peak_radius_hz": 0.1,
+      "peer_radius_hz": 0.1,
+      "harmonic_power_fraction": 0.2,
+      "lag_fraction": 0.1,
+      "std_floor": 1e-12,
+      "band_power_floor": 1e-24,
+      "band_fraction_floor": 1e-08,
+      "ratio_fraction_floor": 1e-12
+    },
+    "estimator": "linear detrend; periodic Hann; one-sided periodogram PSD density; NFFT=N",
+    "peak_policy": "unique in-band maximum, interior local peak; reject edge, ties and low power",
+    "dominant_power_tie_rtol": 1e-12,
+    "dominant_power_tie_atol": 0,
+    "harmonic_policy": "Stage 6 ambiguity rule; report the observed peak and flag confidence",
+    "snr_proxy": "Stage 6 local_ratio_db from neighborhood versus remaining band power",
+    "bpm": "60 times the original peak bin in Hz; no interpolation",
+    "inputs": "Only frozen Stage 8 primary window values; timeline checked for integrity",
+    "comparison": "POS and CHROM independently; paired populations for planned common windows",
+    "windows": [
+      {
+        "index": 0,
+        "start": 0.0,
+        "end": 20.0,
+        "first_frame": 0,
+        "stop_frame": 593
+      },
+      {
+        "index": 1,
+        "start": 10.0,
+        "end": 30.0,
+        "first_frame": 297,
+        "stop_frame": 889
+      },
+      {
+        "index": 2,
+        "start": 20.0,
+        "end": 40.0,
+        "first_frame": 593,
+        "stop_frame": 1185
+      }
+    ],
+    "common_window_indices": [
+      1,
+      2
+    ]
+  },
+  "stage8_rows": {
+    "summary_rows": 12,
+    "signals_rows": 7108,
+    "timeline_rows": 5472
+  },
+  "stage8_input_names": {
+    "stage8_config.json": "stage8_config.json",
+    "fusion_window_summary.csv": "fusion_window_summary.csv",
+    "fused_window_signals.csv.gz": "fused_window_signals.csv.gz",
+    "fused_timeline.csv": "fused_timeline.csv",
+    "window_spectral_metrics.csv": "window_spectral_metrics.csv"
+  },
+  "input_sha256": {
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/stage8_config.json": "58862c9b9d1445ab873513a895464ba7e6255b5c2a51a99b01372dda1b87ce60",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/fusion_window_summary.csv": "0ec99e19d8081a764a383199f0576432902b6f7ce47b4c75f42e1df865b73e4d",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/fused_window_signals.csv.gz": "a2cf1cf9e7a661ba963a7ea463b14064cf7852e06f91bf1e30497447a77ea30e",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/fused_timeline.csv": "e8700704ba416bab6270472bed15ad36768ac8012e2995524cb058ac9226eb13",
+    "C:/CODING/rppg_btp/Temporal_Superpixel_rPPG/outputs/stage8/window_spectral_metrics.csv": "e12140330a84cb736580ff4abee34367b970ad905bd8af34ed563a1172e559a5",
+    "outputs/stage8/stage8_summary.json": "d885a663e59571551eed827ffb0814a054c3ea7de94ebdb283f081224b74ffe5"
+  },
+  "primary_freeze_sha256": {
+    "heart_rate_paired_comparison.csv": "fdbc037f0dc8a5ab141546f8f2700bc3c76955aefd23fc79b5504c9fbfeb9376",
+    "heart_rate_windows.csv": "9448c915b6ee53f17aed078dda1089f2b47ae3df097c963408fec6512ac85c1a",
+    "spectral_peaks.csv": "a7d02a96f0c031eb69bfce9b9a16643f2e77a84a622e9ad6297ab2e2629d36ab",
+    "stage9_config.json": "d7063d2cd0660e00a237410f30e71845b7707814f511ab56aeb5747c76a47bc7"
+  },
+  "window_statuses": {
+    "window_rows": 12,
+    "paired_rows": 2,
+    "resolved_rows": 5
+  },
+  "coverage": {
+    "pos/native": {
+      "planned": 3,
+      "algorithmically_available": 3,
+      "eligible_fused": 2,
+      "resolved": 2,
+      "common_planned": 2,
+      "common_eligible_fused": 1,
+      "common_resolved": 1
+    },
+    "pos/paired": {
+      "planned": 3,
+      "algorithmically_available": 2,
+      "eligible_fused": 1,
+      "resolved": 1,
+      "common_planned": 2,
+      "common_eligible_fused": 1,
+      "common_resolved": 1
+    },
+    "chrom/native": {
+      "planned": 3,
+      "algorithmically_available": 2,
+      "eligible_fused": 1,
+      "resolved": 1,
+      "common_planned": 2,
+      "common_eligible_fused": 1,
+      "common_resolved": 1
+    },
+    "chrom/paired": {
+      "planned": 3,
+      "algorithmically_available": 2,
+      "eligible_fused": 1,
+      "resolved": 1,
+      "common_planned": 2,
+      "common_eligible_fused": 1,
+      "common_resolved": 1
+    }
+  },
+  "paired_comparison": [
+    {
+      "window_index": 1,
+      "start_seconds": 10.0,
+      "end_seconds": 30.0,
+      "population": "paired",
+      "expected_samples": 592,
+      "common_valid_waveform_samples": 0,
+      "pos_status": "selection_rejected",
+      "chrom_status": "selection_rejected",
+      "pos_valid_samples": 0,
+      "chrom_valid_samples": 0,
+      "pos_candidate_bpm": null,
+      "chrom_candidate_bpm": null,
+      "absolute_bpm_difference": null
+    },
+    {
+      "window_index": 2,
+      "start_seconds": 20.0,
+      "end_seconds": 40.0,
+      "population": "paired",
+      "expected_samples": 592,
+      "common_valid_waveform_samples": 592,
+      "pos_status": "valid_estimate",
+      "chrom_status": "valid_estimate",
+      "pos_valid_samples": 592,
+      "chrom_valid_samples": 592,
+      "pos_candidate_bpm": 111.03510750000001,
+      "chrom_candidate_bpm": 75.02372128378379,
+      "absolute_bpm_difference": 36.01138621621622
+    }
+  ],
+  "common_valid_waveform_count": 1,
+  "common_resolved_count": 1,
+  "identical_native_paired": [
+    {
+      "index": 2,
+      "method": "pos"
+    },
+    {
+      "index": 2,
+      "method": "chrom"
+    }
+  ],
+  "independent_spectral_checks": [
+    {
+      "window_index": 0,
+      "method": "pos",
+      "population": "native",
+      "verified_psd_bins": 297
+    },
+    {
+      "window_index": 2,
+      "method": "pos",
+      "population": "native",
+      "verified_psd_bins": 297
+    },
+    {
+      "window_index": 2,
+      "method": "pos",
+      "population": "paired",
+      "verified_psd_bins": 297
+    },
+    {
+      "window_index": 2,
+      "method": "chrom",
+      "population": "native",
+      "verified_psd_bins": 297
+    },
+    {
+      "window_index": 2,
+      "method": "chrom",
+      "population": "paired",
+      "verified_psd_bins": 297
+    }
+  ],
+  "trailing_video": {
+    "first_frame": 1185,
+    "last_frame": 1367,
+    "frames": 183
+  },
+  "dropped_windows": [
+    {
+      "index": 3,
+      "start_seconds": 30.0,
+      "end_seconds": 50.0,
+      "reason": "incomplete_timeline"
+    },
+    {
+      "index": 4,
+      "start_seconds": 40.0,
+      "end_seconds": 60.0,
+      "reason": "incomplete_timeline"
+    }
+  ],
+  "clock_checks": {
+    "decoder": {
+      "first_seconds": 0.0,
+      "last_seconds": 46.1678303,
+      "measured_fps": 29.60936199767655,
+      "max_period_error_fraction": 2.904698575889597e-06,
+      "max_absolute_drift_seconds": 4.996415725599945e-08
+    },
+    "nominal": {
+      "first_seconds": 0.0,
+      "last_seconds": 46.167830296377204,
+      "measured_fps": 29.609362,
+      "max_period_error_fraction": 1.1590728377086634e-13,
+      "max_absolute_drift_seconds": 0.0
+    }
+  },
+  "tests": {
+    "regression_count": 110,
+    "regression_seconds": 15.412,
+    "smoke_seconds": 0.041
+  },
+  "runtime_seconds": {
+    "loading_and_exact_handoff_validation": 1.183573599992087,
+    "estimation": 0.047988599981181324,
+    "export_and_saved_weight_diagnostic": 0.12453000000095926,
+    "plotting": 4.730204699997557,
+    "validation_and_reloads": 0.05148379999445751,
+    "overall_before_reports": 6.14118919998873
+  },
+  "reference_access": "Guarded; no reference input used",
+  "limitations": [
+    "One video and limited paired coverage",
+    "Candidate peaks are unvalidated",
+    "Post-hoc background association for CHROM and uncertain tracking",
+    "Reference synchronization remains unresolved"
+  ],
+  "output_sha256": {
+    "heart_rate_paired_comparison.csv": "fdbc037f0dc8a5ab141546f8f2700bc3c76955aefd23fc79b5504c9fbfeb9376",
+    "heart_rate_windows.csv": "9448c915b6ee53f17aed078dda1089f2b47ae3df097c963408fec6512ac85c1a",
+    "plots/candidate_bpm.png": "3dd8228e64e3ac255974c7ad93f4acee41f68b697ad39be8ff5a5f2df2d6d674",
+    "plots/saved_uniform_diagnostic.png": "edc59e8331a37c4c323280fa956531d39aa7c4d77adaab9c0b83fcdff294bc3e",
+    "plots/waveforms.png": "fb4a7a570d94b2b61d16c4dec31c019efc2b846f55eb4e6fb6f6bd88f1782208",
+    "plots/window_psd.png": "d7cb0d603d9736faae6dd5562ae72514cf9ada1205688542e5d8c258cbb48983",
+    "saved_uniform_diagnostic.csv": "cf3df5c356613f0f4ceac845f8614bf0ce431b5368c21d4309ab68204eacd53b",
+    "spectral_peaks.csv": "a7d02a96f0c031eb69bfce9b9a16643f2e77a84a622e9ad6297ab2e2629d36ab",
+    "stage9_config.json": "d7063d2cd0660e00a237410f30e71845b7707814f511ab56aeb5747c76a47bc7",
+    "stage9_verification_report.md": "abb72710c6c4cbadfc427d6a5bbb4f8022d5edf12ddaf75b657ad1c4e7d1bfcf",
+    "test_results.txt": "1949999c5e47e18d065e893a39e5f9979bc3fcf731c929dbb11407ad96134a61"
+  },
+  "independent_persisted_fft_audit": {
+    "algorithm": "NumPy linear fit, explicit periodic Hann, rFFT",
+    "verified_resolved_rows": 5
+  }
+}

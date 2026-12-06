@@ -1,0 +1,91 @@
+{
+  "status": "complete",
+  "scenario": "exploratory_first_timestamp_rebased_nominal_zero",
+  "strict_available": false,
+  "independent_subject_validation": false,
+  "pilot_exact_windows": 10,
+  "pilot_diagnostic_fields": 28,
+  "planned_by_recording": {
+    "subject_04_placeholder": 180,
+    "original_recording": 102,
+    "recording_02": 340
+  },
+  "resolved_by_recording": {
+    "subject_04_placeholder": 156,
+    "original_recording": 97,
+    "recording_02": 326
+  },
+  "reference_metadata": {
+    "subject_04_placeholder": {
+      "contact_origin_seconds": 0.0,
+      "contact_last_raw_seconds": 68.329,
+      "decoder_origin_seconds": 0.0,
+      "reference_samples": 2016,
+      "duplicate_timestamp_groups": 0,
+      "duplicate_excess_samples": 0,
+      "nonfinite_waveform_samples": 0,
+      "nonfinite_reported_hr_samples": 0,
+      "global_median_contact_interval_seconds": 0.03300000000000125
+    },
+    "original_recording": {
+      "contact_origin_seconds": 0.0,
+      "contact_last_raw_seconds": 46.234,
+      "decoder_origin_seconds": 0.0,
+      "reference_samples": 1368,
+      "duplicate_timestamp_groups": 1,
+      "duplicate_excess_samples": 1,
+      "nonfinite_waveform_samples": 0,
+      "nonfinite_reported_hr_samples": 0,
+      "global_median_contact_interval_seconds": 0.03500000000000014
+    },
+    "recording_02": {
+      "contact_origin_seconds": 0.0,
+      "contact_last_raw_seconds": 68.501,
+      "decoder_origin_seconds": 0.0,
+      "reference_samples": 2050,
+      "duplicate_timestamp_groups": 0,
+      "duplicate_excess_samples": 0,
+      "nonfinite_waveform_samples": 0,
+      "nonfinite_reported_hr_samples": 0,
+      "global_median_contact_interval_seconds": 0.03299999999999992
+    }
+  },
+  "low_frequency_rates": [
+    {
+      "recording": "original_recording",
+      "grid": "primary",
+      "below_90": 38,
+      "resolved": 87
+    },
+    {
+      "recording": "recording_02",
+      "grid": "primary",
+      "below_90": 124,
+      "resolved": 144
+    },
+    {
+      "recording": "recording_02",
+      "grid": "secondary",
+      "below_90": 121,
+      "resolved": 144
+    },
+    {
+      "recording": "subject_04_placeholder",
+      "grid": "primary",
+      "below_90": 47,
+      "resolved": 71
+    },
+    {
+      "recording": "subject_04_placeholder",
+      "grid": "secondary",
+      "below_90": 49,
+      "resolved": 72
+    }
+  ],
+  "replay_seconds": 29.691695700006676,
+  "total_seconds": 77.34876380000787,
+  "regression_seconds": 47.29345630000171,
+  "peak_working_set_bytes": 484409344,
+  "video_decodes": 0,
+  "prediction_reruns": 0
+}

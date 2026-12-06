@@ -1,0 +1,5 @@
+{
+  "run_motion_segment": true,
+  "source_frames": [700, 849],
+  "reason": "Area-jump rate and warped-support membership change fell while supported coverage and eligible RGB observations rose. Initially matched forehead and cheek regions both retained full prefix lifetimes with fewer abrupt area changes. Spatial-only churn remains substantially above SLIC. A second short matched segment is warranted to test the net benefit under motion."
+}

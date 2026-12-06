@@ -1,0 +1,62 @@
+{
+  "version": "stage14.1e.contact.v1",
+  "scenario": "exploratory_first_timestamp_rebased_nominal_zero",
+  "strict_status": "unavailable_physical_synchronization",
+  "row_order": [
+    "contact waveform",
+    "candidate reported HR",
+    "timestamp seconds"
+  ],
+  "alignment": "Subtract each clock's first timestamp independently. Preserve archived decoder membership. Assume nominal zero.",
+  "timestamp_policy": "Reject backward or nonfinite clocks. Average equal-time waveform and reported HR separately with fsum. Any nonfinite group is unsupported.",
+  "maximum_bracket_gap_seconds": 0.25,
+  "resampling": "Linear, half-open, global median positive contact interval, no extrapolation",
+  "spectral": {
+    "band_hz": [
+      0.7,
+      3.5
+    ],
+    "detrend": "linear",
+    "taper": "Hann",
+    "fft": "unpadded",
+    "sub_bin_fit": false,
+    "peak_separation_native_bins": 2,
+    "minimum_band_power_fraction": 0.1,
+    "competing_power_ratio_at_least": 0.75,
+    "accepted_status": "diagnostic_peak"
+  },
+  "beats": {
+    "filter": "third-order Butterworth band-pass SOS forward/backward on detrended samples",
+    "band_hz": [
+      0.7,
+      3.5
+    ],
+    "both_polarities": true,
+    "prominence_filtered_sd": 0.5,
+    "spacing_samples": "ceil(fs/3.5)",
+    "excluded_edge_seconds": 1,
+    "plausible_interval_seconds": "at most 1/0.7; lower bound enforced by peak spacing",
+    "minimum_plausible_intervals_each": 3,
+    "maximum_polarity_difference_bpm": 6,
+    "maximum_interval_cv": 0.2,
+    "minimum_plausible_fraction": 0.8,
+    "cv_ddof": 0
+  },
+  "agreement_maximum_spectral_to_either_beat_bpm": 6,
+  "primary_target": "spectral",
+  "exported_targets": [
+    "spectral",
+    "positive_beat",
+    "negative_beat",
+    "spectral_agreement",
+    "archived_reported_hr"
+  ],
+  "low_peak_descriptive_threshold_bpm_exclusive": 90,
+  "representative_windows": "First two windows in each grid by archived window index, including unsupported positions.",
+  "matching": "Exact recording, grid, index, decoder bounds and frame endpoints. T-new contrasts also require same method, duration and weighting. Face ROI comparisons match method and evaluation window.",
+  "within_thresholds_bpm": [
+    3,
+    5,
+    10
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "status": "complete_bounded_segment",
+  "variant": "baseline",
+  "backend": "cuda",
+  "fallback_reason": null,
+  "device": {
+    "cuda_index": 0,
+    "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "pci_bus_id": "00000000:01:00.0",
+    "compute_capability": [
+      8,
+      6
+    ]
+  },
+  "diagnostics": "minimal",
+  "refresh_interval": 5,
+  "frames": 10,
+  "source_start_frame": 0,
+  "phase_seconds": {
+    "decoding_seconds": 0.8865581000136444,
+    "initialization_seconds": 0.11980259999108966,
+    "io_diagnostics_seconds": 2.0084263000026112,
+    "grayscale_seconds": 0.0024604999780422077,
+    "upload_seconds": 0.003981999965617433,
+    "synchronized_compute_seconds": 0.5578128999623004,
+    "download_seconds": 0.03400529998179991,
+    "total_seconds": 0.6059416000061901,
+    "flow_and_warp_seconds": 2.44183049997082,
+    "segmentation_refinement_seconds": 3.769029800008866,
+    "association_and_anchor_seconds": 2.2167126999702305
+  },
+  "warmup_seconds_excluded": 0.0782896000018809,
+  "processing_wall_seconds": 11.622839699994074,
+  "processing_cpu_seconds_including_warmup": 13.453125,
+  "processing_fps": 0.8603749391816097,
+  "validation_seconds": 1.2580563000083202,
+  "end_to_end_seconds_excluding_warmup_and_prefix_decode": 15.160898799993447,
+  "validation": {
+    "passed": true,
+    "frames_checked": 10,
+    "observations_checked": 1488,
+    "tracks_checked": 240,
+    "disconnected_label_observations": 0,
+    "all_map_hashes_and_chunk_indices_verified": true,
+    "all_geometries_ages_and_lifecycles_consistent": true
+  },
+  "quantitative_review": {
+    "active_regions": {
+      "count": 10,
+      "mean": 148.8,
+      "minimum": 147.0,
+      "p05": 147.45,
+      "p25": 148.0,
+      "median": 149.0,
+      "p75": 149.0,
+      "p95": 150.55,
+      "p99": 150.91,
+      "maximum": 151.0
+    },
+    "distinct_ids": 240,
+    "initial_ids": 149,
+    "births_including_initial": 240,
+    "births_after_initialization": 91,
+    "retired_ids": 92,
+    "end_censored_ids": 148,
+    "initial_ids_active_at_final_frame": 114,
+    "transition_count": 9,
+    "retention_per_transition": {
+      "count": 9,
+      "mean": 0.9312961884512367,
+      "minimum": 0.8657718120805369,
+      "p05": 0.8845637583892617,
+      "p25": 0.9251700680272109,
+      "median": 0.9261744966442953,
+      "p75": 0.9527027027027027,
+      "p95": 0.9679985777145651,
+      "p99": 0.972123205475799,
+      "maximum": 0.9731543624161074
+    },
+    "inherited_fraction_of_current_regions": {
+      "count": 9,
+      "mean": 0.9321608262181493,
+      "minimum": 0.8657718120805369,
+      "p05": 0.8797279879105738,
+      "p25": 0.9066666666666666,
+      "median": 0.9387755102040817,
+      "p75": 0.9527027027027027,
+      "p95": 0.9770995828042808,
+      "p99": 0.9792037003446399,
+      "maximum": 0.9797297297297297
+    },
+    "pooled_retention_inherited_over_previous": 0.9313432835820895,
+    "accepted_inherited_observations": 1248,
+    "unmatched_current_observations": 91,
+    "unmatched_previous_observations": 92,
+    "current_observation_opportunities_excluding_frame_zero": 1339,
+    "frames_with_no_inherited_ids_excluding_zero": 0,
+    "accepted_match_distributions": {
+      "iou": {
+        "count": 1248,
+        "mean": 0.8156616724570853,
+        "minimum": 0.35224438902743144,
+        "p05": 0.5078420224614091,
+        "p25": 0.750931069523245,
+        "median": 0.872185294920276,
+        "p75": 0.9188690216244596,
+        "p95": 0.9537702244764251,
+        "p99": 0.9739721723828858,
+        "maximum": 0.9979518689196109
+      },
+      "current_support": {
+        "count": 1248,
+        "mean": 0.8931769492040069,
+        "minimum": 0.5016380016380017,
+        "p05": 0.653813437335875,
+        "p25": 0.862963311085958,
+        "median": 0.9352712164559218,
+        "p75": 0.9623995347271551,
+        "p95": 0.9838145486389713,
+        "p99": 0.9982427780318669,
+        "maximum": 1.0
+      },
+      "previous_support": {
+        "count": 1248,
+        "mean": 0.8949005817376153,
+        "minimum": 0.501980198019802,
+        "p05": 0.6447870112891632,
+        "p25": 0.8641953464111094,
+        "median": 0.9381641621780232,
+        "p75": 0.9653818403818404,
+        "p95": 0.9873937571162629,
+        "p99": 0.9986927484067667,
+        "maximum": 1.0
+      },
+      "motion_median_pixels": {
+        "count": 1248,
+        "mean": 0.02752896817480341,
+        "minimum": 0.00023783974756952375,
+        "p05": 0.0005822108199936338,
+        "p25": 0.0016233780479524285,
+        "median": 0.0029856174951419234,
+        "p75": 0.04115861468017101,
+        "p95": 0.103404326736927,
+        "p99": 0.23698214992880806,
+        "maximum": 0.602348804473877
+      },
+      "fb_error_mean_pixels": {
+        "count": 1248,
+        "mean": 0.008472998868116676,
+        "minimum": 1.2340723658533976e-07,
+        "p05": 5.065049824575485e-07,
+        "p25": 1.8351741655317508e-06,
+        "median": 0.0015451751342900545,
+        "p75": 0.006949174593967223,
+        "p95": 0.0273054795980147,
+        "p99": 0.11925839817392485,
+        "maximum": 0.43288797501515824
+      },
+      "fb_error_median_pixels": {
+        "count": 1248,
+        "mean": 0.0034715781034442253,
+        "minimum": 3.8138860958270016e-08,
+        "p05": 2.158222915937813e-07,
+        "p25": 9.800862557085566e-07,
+        "median": 1.0892533509831992e-05,
+        "p75": 0.0022977628686930984,
+        "p95": 0.012558949668891676,
+        "p99": 0.04714319827035068,
+        "maximum": 0.25596529245376587
+      },
+      "tracking_confidence": {
+        "count": 1248,
+        "mean": 0.7382151083683264,
+        "minimum": 0.1789449068093321,
+        "p05": 0.3336315666090624,
+        "p25": 0.6387200560613344,
+        "median": 0.8105169689715765,
+        "p75": 0.8760733845371578,
+        "p95": 0.9292754900822421,
+        "p99": 0.9642344676325838,
+        "maximum": 0.9969288531646958
+      },
+      "valid_flow_coverage": {
+        "count": 1248,
+        "mean": 0.9950043548266161,
+        "minimum": 0.7145593869731801,
+        "p05": 0.9806442096175046,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "maximum": 1.0
+      }
+    },
+    "all_pixel_valid_flow_fraction_per_transition": {
+      "count": 9,
+      "mean": 0.996591796875,
+      "minimum": 0.9961653645833334,
+      "p05": 0.9962096354166666,
+      "p25": 0.9963444010416667,
+      "median": 0.99658203125,
+      "p75": 0.996591796875,
+      "p95": 0.997162109375,
+      "p99": 0.997268359375,
+      "maximum": 0.997294921875
+    },
+    "lifetime_consecutive_observations": {
+      "count": 240,
+      "mean": 6.2,
+      "minimum": 1.0,
+      "p05": 1.0,
+      "p25": 2.0,
+      "median": 7.5,
+      "p75": 10.0,
+      "p95": 10.0,
+      "p99": 10.0,
+      "maximum": 10.0
+    },
+    "lifetime_nominal_span_seconds": {
+      "count": 240,
+      "mean": 0.17562012987648976,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.03377310189932495,
+      "median": 0.21952516234561217,
+      "p75": 0.30395791709392456,
+      "p95": 0.30395791709392456,
+      "p99": 0.30395791709392456,
+      "maximum": 0.30395791709392456
+    },
+    "lifetime_decoder_span_seconds": {
+      "count": 240,
+      "mean": 0.17562012,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p25": 0.0337731,
+      "median": 0.21952515,
+      "p75": 0.3039579,
+      "p95": 0.3039579,
+      "p99": 0.3039579,
+      "maximum": 0.3039579
+    },
+    "event_counts": {
+      "birth": 240,
+      "potential_split": 325,
+      "potential_merge": 316,
+      "retirement": 92
+    },
+    "candidate_decision_counts": {
+      "accepted_mutual_best": 1248,
+      "iou;current_support;previous_support": 5152,
+      "iou;previous_support": 35,
+      "iou;current_support": 39,
+      "current_support": 26,
+      "previous_support": 15
+    },
+    "denominators": "Retention excludes frame zero; unweighted frame-transition distributions plus pooled ratio. Accepted metrics are per accepted region-pair observation, not all regions/pixels. Lifetime distributions include every ID and right-censored tracks. Motion distribution is median pixel motion for each accepted pair, not velocity.",
+    "tracks_at_least_seconds": {
+      "5": {
+        "nominal_count": 0,
+        "nominal_percentage_all_ids": 0.0,
+        "decoder_count": 0,
+        "decoder_percentage_all_ids": 0.0
+      },
+      "10": {
+        "nominal_count": 0,
+        "nominal_percentage_all_ids": 0.0,
+        "decoder_count": 0,
+        "decoder_percentage_all_ids": 0.0
+      },
+      "20": {
+        "nominal_count": 0,
+        "nominal_percentage_all_ids": 0.0,
+        "decoder_count": 0,
+        "decoder_percentage_all_ids": 0.0
+      }
+    },
+    "twenty_second_windows_50_percent_overlap": [],
+    "window_definition": "Full 20-second windows starting at 0,10,20,... seconds on nominal timeline; continuous observed tracks must cover both endpoints; incomplete tail excluded. No physiological signal evaluation.",
+    "pixel_fraction_in_tracks_observed_at_least_20_nominal_seconds": {
+      "definition": "Retrospective fraction of each frame's pixels belonging to IDs whose complete observed nominal span is >=20s; not proof of true tissue correspondence.",
+      "distribution_over_frames": {
+        "count": 10,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      },
+      "per_frame": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "research_ready_for_stage4": "not_established_by_geometric_metrics",
+    "readiness_rule": "Assess all-ID lifetimes, full-window coverage, churn and visual correspondence together. No arbitrary ID-count or retention cutoff certifies physiological readiness. Stable background IDs and accepted-only IoU cannot establish useful tissue correspondence; high churn or drift warrants refinement before Stage 4.",
+    "duration_observable_seconds": 0.30395791709392456,
+    "unobservable_persistence_thresholds_seconds": [
+      5,
+      10,
+      20
+    ]
+  },
+  "refresh_count_excluding_initial": 9,
+  "refresh_reasons": {
+    "baseline_every_frame": 9
+  },
+  "tracking_valid_pixel_fraction_excluding_initial": {
+    "count": 9,
+    "mean": 0.8428381799768518,
+    "minimum": 0.7804134114583333,
+    "p05": 0.796814453125,
+    "p25": 0.8275813802083334,
+    "median": 0.8384733072916667,
+    "p75": 0.8631998697916666,
+    "p95": 0.8889186197916668,
+    "p99": 0.8931717447916667,
+    "maximum": 0.8942350260416667
+  },
+  "validity_definition": "0/1 native int32 maps; 1 only for accepted predecessor-equal, valid-flow pixels; propagation additionally rejects appearance/area/anchor changes; initial observations have no temporal validity",
+  "software": {
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "threads": 4
+  },
+  "ground_truth_opened": false,
+  "video_sha256": "cbe1743bed513aa31c5177f73101dbee223beafa08255e406a44634d95a08a14"
+}

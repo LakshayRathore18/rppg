@@ -1,0 +1,82 @@
+{
+  "stage": "3.1",
+  "status": "cuda_toolchain_kernel_verified_opencv_build_in_progress",
+  "completed": [
+    "environment diagnostics",
+    "CUDA upload failure evidence",
+    "device identity verification",
+    "regression tests",
+    "preservation verification"
+  ],
+  "gpu_kernel_verified": true,
+  "benchmarks_executed": false,
+  "tracking_algorithm_modified": false,
+  "tests": {
+    "passed": 51,
+    "existing": 38,
+    "new": 13,
+    "seconds": 3.684,
+    "environment": "original CPU environment"
+  },
+  "preservation": {
+    "checks": 112,
+    "all_passed": true
+  },
+  "opencl_probe": {
+    "status": "unverified UMat candidate, not a benchmark or kernel proof",
+    "synthetic_shape": [
+      480,
+      640
+    ],
+    "translation_pixels": [
+      3,
+      2
+    ],
+    "median_interior_flow": [
+      2.999776840209961,
+      1.999851107597351
+    ],
+    "finite": true,
+    "wall_seconds_including_initialization_and_download": 3.312526400000934
+  },
+  "pending": [
+    "CUDA setup approval",
+    "actual GPU Farneback kernel smoke test",
+    "backend selection implementation",
+    "adaptive refinement implementation",
+    "matched short benchmarks and quality validation"
+  ],
+  "full_video_run_executed": false,
+  "ground_truth_opened": false,
+  "setup_processing_timings": {
+    "diagnostics_seconds": 3.7399974999989354,
+    "installation_seconds": null,
+    "compilation_seconds": null,
+    "tracking_seconds": null
+  },
+  "setup_approval_received": true,
+  "setup_installed": {
+    "toolkit": "CUDA 13.0.2 via official NVIDIA Conda channel in .cuda-build/toolkit",
+    "nvcc": "13.0.88",
+    "msvc": "19.39.33523",
+    "sdk": "10.0.22621.0",
+    "python": "isolated .venv-cuda 3.13.13"
+  },
+  "compile_status": "Genuine Microsoft support scripts restored to workspace compiler; fresh explicit MSVC C/C++/ASM configuration in progress after finding MinGW assembler contamination",
+  "pending_windows_action": null,
+  "new_implementation": {
+    "flow_backend": "CPU equivalence and explicit failure behavior tested; CUDA execution pending",
+    "adaptive_refinement": "5 synthetic tests pass; 5-frame CPU development run passed structural verification",
+    "benchmark_runner": "written, not executed"
+  },
+  "actual_gpu_acceleration_verified": false,
+  "cuda_toolchain_kernel": {
+    "passed": true,
+    "selected_model": "RTX 3050",
+    "selected_cuda_index": 0,
+    "expected_result": 42,
+    "observed_result": 42,
+    "evidence": "setup/toolchain_probe_result.log"
+  },
+  "cuda_farneback_verified": false
+}

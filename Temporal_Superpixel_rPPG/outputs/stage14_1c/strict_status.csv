@@ -1,0 +1,37 @@
+grid,method,branch,weighting,duration,planned,resolved,strict_reference_supported,strictly_evaluable,mae_bpm,rmse_bpm,bias_bpm,status
+primary,chrom,Face ROI,historical,20,5,3,0,0,,,,unavailable_physical_synchronization
+primary,chrom,T-all,bounded,8,5,5,0,0,,,,unavailable_physical_synchronization
+primary,chrom,T-all,equal,8,5,5,0,0,,,,unavailable_physical_synchronization
+primary,chrom,T-long,bounded,8,5,5,0,0,,,,unavailable_physical_synchronization
+primary,chrom,T-long,equal,8,5,5,0,0,,,,unavailable_physical_synchronization
+primary,chrom,T-new,bounded,8,5,5,0,0,,,,unavailable_physical_synchronization
+primary,chrom,T-new,equal,8,5,5,0,0,,,,unavailable_physical_synchronization
+primary,chrom,T20,equal,20,5,5,0,0,,,,unavailable_physical_synchronization
+primary,chrom,V1,historical,20,5,1,0,0,,,,unavailable_physical_synchronization
+primary,pos,Face ROI,historical,20,5,4,0,0,,,,unavailable_physical_synchronization
+primary,pos,T-all,bounded,8,5,5,0,0,,,,unavailable_physical_synchronization
+primary,pos,T-all,equal,8,5,5,0,0,,,,unavailable_physical_synchronization
+primary,pos,T-long,bounded,8,5,5,0,0,,,,unavailable_physical_synchronization
+primary,pos,T-long,equal,8,5,5,0,0,,,,unavailable_physical_synchronization
+primary,pos,T-new,bounded,8,5,5,0,0,,,,unavailable_physical_synchronization
+primary,pos,T-new,equal,8,5,5,0,0,,,,unavailable_physical_synchronization
+primary,pos,T20,equal,20,5,5,0,0,,,,unavailable_physical_synchronization
+primary,pos,V1,historical,20,5,0,0,0,,,,unavailable_physical_synchronization
+secondary,chrom,Face ROI,historical,20,5,3,0,0,,,,unavailable_physical_synchronization
+secondary,chrom,T-all,bounded,8,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,chrom,T-all,equal,8,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,chrom,T-long,bounded,8,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,chrom,T-long,equal,8,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,chrom,T-new,bounded,8,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,chrom,T-new,equal,8,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,chrom,T20,equal,20,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,chrom,V1,historical,20,5,2,0,0,,,,unavailable_physical_synchronization
+secondary,pos,Face ROI,historical,20,5,3,0,0,,,,unavailable_physical_synchronization
+secondary,pos,T-all,bounded,8,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,pos,T-all,equal,8,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,pos,T-long,bounded,8,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,pos,T-long,equal,8,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,pos,T-new,bounded,8,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,pos,T-new,equal,8,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,pos,T20,equal,20,5,5,0,0,,,,unavailable_physical_synchronization
+secondary,pos,V1,historical,20,5,0,0,0,,,,unavailable_physical_synchronization

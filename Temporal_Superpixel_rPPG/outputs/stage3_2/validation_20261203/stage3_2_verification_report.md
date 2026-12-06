@@ -1,0 +1,97 @@
+# Stage 3.2 tracking-stability verification
+
+**Recommendation.** Keep every-frame SLIC as the default. Repair merits a separately approved validation of at least 20 seconds with more meaningful motion. It reduced abrupt area and support changes in both short segments, but produced more spatial-only churn than SLIC and retained a widening forehead footprint. Scope ended after the 30-frame smoke and the two matched 150-frame segments. [Benchmark CSV](stage3_2_benchmark.csv), [structured summary](stage3_2_summary.json), and [later-window decision](motion_decision.json).
+
+## Prefix result and decision
+
+On source frames 0–149 the repaired variant reduced >25% area jumps from 1,194/20,993 inherited transitions (5.69%) to 256/22,037 (1.16%). The p95 motion-compensated support membership change fell from 0.449 to 0.247, with mean support coverage rising from 85.81% to 96.53%. Eligible supported observations rose from 20,461 to 21,940. Both runs had 100% spatial coverage and the same 99.65% raw flow coverage.
+
+Repair kept 2,325 local hole fills covering 17,948 pixel observations. It produced 877 births under 25 pixels, versus 4,626 in the prior interval-5 propagation run (81% fewer) and zero in the matched every-frame SLIC control. There were 3,453 post-initialization births versus 1,311 for SLIC. Of the repair births, 3,177 were explicitly spatial-only. The all-ID median lifetime fell from two observations to one even as the number of 1.6-second tracks rose from 125 to 147. Continuous eligible 1.6-second traces increased from 102 to 138, and their retrospective support coverage rose from 59.63% to 81.01% of frame pixels.
+
+The frame-zero regions containing (350, 217), (380, 280), and (155, 210) matched across configurations by initial overlap (IoU 1.0). The overlays at frames 0, 75, and 149 show the forehead and cheek footprints remaining near their initial anatomical locations and the wall probe staying on the wall. The forehead dropped from nine large area jumps to one and the cheek from ten to four. The SLIC cheek had one raw RGB step over 10 levels near the end, with zero such steps in the supported trace. Repair had zero on that probe in both traces. The wall had zero large RGB steps in either run, despite support dropping to 64.8% in the repair run at the frame-75 refresh, compared with 96.2% in the SLIC run. Its repair ID lasted the full clip and averaged 0.949 accepted IoU. This is a case where lifetime, mean color, and average accepted IoU hide a change in pixel support. [Frame 0](prefix_location_overlay_0000.png), [frame 75](prefix_location_overlay_0075.png), [frame 149](prefix_location_overlay_0149.png), and [RGB traces](prefix_diagnostic_rgb.png).
+
+The reduction in shape and support changes held at both subject probes while total supported coverage increased. This qualified the experiment for the prescribed second matched segment around frames 700–849. Retaining more spatial-only births than SLIC remained the main trade-off. [Prefix decision](prefix_decision.json), [fragmentation](prefix_fragmentation.png), and [support stability](prefix_stability.png).
+
+The prefix recorded 0.639 FPS for SLIC and 0.812 FPS for repair, compared with 0.860 FPS for the historical SLIC run using the Stage 3.1 diagnostics. A 13-second follow-up synthetic regression run overlapped part of the prefix SLIC subprocess. The recorded prefix wall time and whole-device telemetry include that contention, and the historical run used a different diagnostics protocol.
+
+## Later window and paired results
+
+Both workers decoded sequentially from source frame 0 to frame 700 and built the same fresh SLIC partition at frame 700. Each matched pair passed exact equality checks for all 150 decoded BGR frame hashes and the initial label file hash. The frame-700 initial labels differ from the Stage 2 frame-zero labels. Lifetimes and support histories restart at each segment. Each clip spans 5.032 decoder seconds. The table lists SLIC first in each pair.
+
+| Metric | Frames 0–149, SLIC → repair | Frames 700–849, SLIC → repair |
+| --- | ---: | ---: |
+| Births including initialization | 1,460 → 3,602 | 1,413 → 3,639 |
+| Births after initialization / retirements | 1,311 / 1,307 → 3,453 / 3,429 | 1,263 / 1,264 → 3,489 / 3,472 |
+| Unmatched candidate pairs | 87,456 → 17,050 | 87,781 → 17,257 |
+| Tiny invalid-hole births / spatial-only births | 0 / 0 → 877 / 3,177 | 0 / 0 → 864 / 3,160 |
+| Mean active regions / median area (px) | 149.69 / 2,180 → 170.93 / 2,097 | 149.44 / 2,180 → 170.00 / 2,110 |
+| Mean / median all-ID lifetime (frames) | 15.38 / 2 → 7.12 / 1 | 15.86 / 3 → 7.01 / 1 |
+| Right-censored IDs | 153 → 173 | 149 → 167 |
+| Mean accepted IoU / confidence-available observations | 0.821 / 20,993 → 0.965 / 22,037 | 0.825 / 21,003 → 0.966 / 21,861 |
+| Full spatial coverage | 100% → 100% | 100% → 100% |
+| Mean raw forward/backward coverage | 99.65% → 99.65% | 99.63% → 99.63% |
+| Mean diagnostic support coverage | 85.81% → 96.53% | 85.88% → 96.32% |
+| Eligible supported RGB observations | 20,461 → 21,940 | 20,448 → 21,741 |
+| Area changes >25% per inherited transition | 1,194/20,993 → 256/22,037 | 1,216/21,003 → 285/21,861 |
+| p95 centroid step / compensated residual (px) | 14.76 / 14.76 → 5.11 / 5.11 | 14.67 / 14.67 → 5.01 / 5.01 |
+| p95 relative perimeter change | 0.296 → 0.092 | 0.300 → 0.101 |
+| p95 warped spatial / support Jaccard change | 0.479 / 0.449 → 0.235 / 0.247 | 0.479 / 0.457 → 0.232 / 0.261 |
+| p95 support-fraction step | 0.372 → 0.255 | 0.376 → 0.270 |
+| Raw RGB steps >10 per inherited transition | 620/20,993 → 118/22,037 | 548/21,003 → 123/21,861 |
+| Supported RGB steps >10 per eligible pair | 176/19,226 → 100/21,420 | 143/19,168 → 97/21,142 |
+| Raw RGB steps >10 on those same eligible pairs | 423/19,226 → 103/21,420 | 387/19,168 → 107/21,142 |
+| IDs spanning ≥1.6 s / their full spatial coverage | 125 / 75.69% → 147 / 87.62% | 120 / 77.35% → 132 / 83.93% |
+| IDs with ≥1.6 s eligible run / its supported coverage | 102 / 59.63% → 138 / 81.01% | 108 / 63.66% → 124 / 76.76% |
+| Synchronized CUDA flow compute (s) | 13.18 → 13.73 | 12.22 → 13.46 |
+| Pipeline / validation wall (s) | 234.70 / 33.09 → 184.69 / 24.95 | 202.62 / 28.29 → 178.06 / 24.52 |
+| Pipeline FPS / sampled whole-device peak (MiB) | 0.639 / 658 → 0.812 / 604 | 0.740 / 641 → 0.842 / 621 |
+
+The later segment reproduced the lower abrupt-change rate (5.79% → 1.30%) and smaller support membership changes while retaining more usable support. The repair worker kept 2,432 fills covering 19,370 pixel observations. Each repair run used 29 interval-5 refreshes and the adaptive thresholds recorded no additional refresh. Candidate failures count rejected potential pairs, which depend on each variant's gated candidate graph. Unmatched current observations equal births after initialization. The summary contains full distributions and counts for observed spans of 0.5, 1, 1.6, 3, and 5 seconds. [Fragmentation comparison](motion_fragmentation.png) and [stability comparison](motion_stability.png).
+
+At the same three image locations, fresh SLIC regions matched by initial overlap (IoU 1.0) and lasted the entire later clip. Forehead jumps fell from 33 to 5 and cheek jumps from 15 to 7. The forehead region initially included a narrow strip down the bridge of the nose. Its outline widened around the brow and nose at frames 775 and 849 in both runs. In the repair run, the region grew from 2,243 to 3,776 pixels, a 68% increase, despite mean accepted IoU of 0.970 and full support at frame 849. This is visible drift in the tracked footprint even as frame-to-frame changes became less frequent. The cheek outline also shifted across the under-eye boundary, and the wall remained stable in RGB while its support changed. [Frame 700](motion_location_overlay_0700.png), [frame 775](motion_location_overlay_0775.png), [frame 849](motion_location_overlay_0849.png), and [RGB traces](motion_diagnostic_rgb.png).
+
+## Implementation
+
+Stage 3.1's [non-refresh partition builder](../../../src/adaptive_refinement.py#L118) gives each connected invalid hole its own local spatial label. Explicit component splitting also gives separated pieces distinct local labels. The [one-to-one tracker](../../../src/region_tracker.py#L225) assigns a new persistent ID to every unmatched local component, including small holes. Stage 3.1 preserves separate validity maps, so those births can dominate ID statistics even when their areas are tiny. Stage 4's [verification report](../../stage4/stage4_verification_report.md) illustrates a separate problem. Full-region RGB at retrospective forehead and cheek locations can include changing physical support despite long lifetimes and high accepted confidence.
+
+- [stage3_2.py](../../../stage3_2.py) selects independent every-frame SLIC or interval-5 propagation with repair. Both use the RTX 3050 6 GB, explicit CUDA Farneback, native 640 × 480 MSMF frames, four OpenCV CPU threads, the same Stage 2 initial partition, and the existing association thresholds. CUDA flow uses synchronized forward and backward execution and two excluded warm-up pairs. Later segments would initialize both configurations with a new SLIC partition at their shared first frame, decoded sequentially.
+- [temporal_propagation.py](../../../src/temporal_propagation.py#L61) shares the existing backward pullback with forward/backward consistency (1.5 px) and can expose its rounded source indices for the new experiment. Labels use direct int32 indexing. The existing [adaptive refinement](../../../src/adaptive_refinement.py#L68) retains its Lab appearance (30), anchor drift (35), supported-area ratio (0.5 to 2), and periodic/adaptive refresh thresholds. Geometry association still uses the original mutual-best gate and ambiguity logic. The control uses raw geometric association and applies the shared appearance check to its diagnostic support afterward. It skips per-frame anchor updates because control association does not use anchors.
+- [tracking_repair.py](../../../src/tracking_repair.py#L46) retains the largest 4-connected predecessor core, breaking equal-area ties by the first component label. A hole strictly smaller than 25 pixels can attach only to one compatible retained core. This requires at least two shared boundary edges, at least 65% of the contacts to retained cores, and Lab distance at most 18 from every hole pixel to the contacted core's mean boundary color. Any second compatible candidate blocks repair. Contacts come from the original cores, so repairs cannot chain. Large, detached, incompatible, or ambiguous components retain separate spatial labels with no eligible predecessor. A non-refresh partition with more than 5% unresolved pixels is discarded in favor of adaptive SLIC refresh.
+- [stage32_diagnostics.py](../../../src/stage32_diagnostics.py#L73) writes the spatial partition and a separate support indicator. The support indicator requires an accepted, matching predecessor, forward/backward consistency, the shared appearance check, and an eligible source pixel. Previously repaired and unresolved locations are ineligible sources on the next pair. The experimental partition additionally applies its area/anchor gates and keeps only the retained core on propagation frames. SLIC refresh supplies a new spatial partition, with correspondence still gated. Initial and birth observations have no support. IDs are consecutive and retired IDs cannot reconnect.
+- [stage31_runner.py](../../../src/stage31_runner.py) shares bounded decoding, tracking, and validation with the old CLI. Stage 3.2 adds its columns and flags only through the optional experiment. [benchmark_stage32.py](../../../benchmark_stage32.py) samples NVIDIA telemetry and checks prior artifact preservation. [review_stage32.py](../../../review_stage32.py) produces the paired tables, plots, and image-location diagnostics. No new dependency was installed.
+
+The previously saved CUDA SLIC control lacked matching Lab/source diagnostics, per-region RGB, and motion-compensated membership measures. The control was rerun for those comparisons. Stage 3.1 interval-5 artifacts serve only as a historical reference for all tiny births. Their metadata cannot isolate which tiny births were caused by invalid holes.
+
+## Validation and commands
+
+Run these commands in PowerShell from `C:/CODING/rppg_btp/Temporal_Superpixel_rPPG` with the existing CUDA interpreter.
+
+```powershell
+& ../.venv-cuda/Scripts/python.exe -B -m unittest discover -s tests -v
+& ../.venv-cuda/Scripts/python.exe -B benchmark_stage32.py smoke --output-dir outputs/stage3_2/validation_20261203
+& ../.venv-cuda/Scripts/python.exe -B benchmark_stage32.py prefix --output-dir outputs/stage3_2/validation_20261203
+& ../.venv-cuda/Scripts/python.exe -B review_stage32.py prefix --output-dir outputs/stage3_2/validation_20261203
+& ../.venv-cuda/Scripts/python.exe -B benchmark_stage32.py motion --output-dir outputs/stage3_2/validation_20261203
+& ../.venv-cuda/Scripts/python.exe -B review_stage32.py motion --output-dir outputs/stage3_2/validation_20261203
+```
+
+The full suite passed 69 tests, including the 63 existing tests and six Stage 3.2 cases. New cases cover stationary and translated labels with large int32 IDs, compatible and ambiguous holes, appearance mismatch, large disocclusion, splitting and retirement, and exact flag/RGB metadata roundtrip. In the controlled moving texture, the known red-channel means were 91.5, 93.5, 95.5, 93.5 and 91.5. Forward/backward-consistent supported means recovered them exactly. Adding a variable bright strip changed the full means to 96.94, 107.79, 95.50, 111.60 and 96.94. The synthetic flow deliberately encodes the unreliable strip. This tests the mask and RGB reduction under known correspondence. [Actual test log](test_log.txt).
+
+The 30-frame smoke validated 5,081 observations and 774 distinct IDs, with zero disconnected label observations. It kept 512 repairs and wrote 4,289 eligible supported RGB observations. It ran on explicit CUDA with no fallback. Per-case execution logs contain the resolved worker commands. [Smoke result](smoke_repair_result.json) and [execution log](smoke_repair_execution.txt).
+
+All four benchmark workers resolved CUDA to the RTX 3050 6 GB and logged `fallback=None`. Connectivity, complete spatial coverage, consecutive lifecycle, matching masks, and exact Stage 3.2 metadata roundtrip passed after storage in every run. Preservation checks matched sizes and modification times for 632 prior Stage 1–4 artifacts and SHA-256 for 17 selected inputs and outputs. The Stage 1 video hash matched before and after each worker. [Preservation before](prior_artifacts_before.json), [after smoke](prior_artifacts_after_smoke.json), [after prefix](prior_artifacts_after_prefix.json), and [after later window](prior_artifacts_after_motion.json).
+
+## Data and metric definitions
+
+- Within each run, `label_maps/`, `validity_maps/`, and `support_flags/` are aligned chunked native-resolution int32 arrays. The segment-relative index starts at zero. Absolute source index and decoder/nominal seconds are persisted in the tables. Maps are packed with NumPy, with SHA-256 hashes per chunk and per frame in each manifest. They reload pixel-exactly. The validity map stores 1 for supported pixels and 0 elsewhere.
+- `support_flags/` is a bitfield. Bit values are 1 for raw forward/backward validity, 2 for flow-valid Lab appearance compatibility, 4 for a flow-valid eligible previous spatial source, 8 for repaired spatial pixels, 16 for unresolved spatial components, 32 for diagnostic temporal support, and 64 for pixels agreeing with an accepted tracker match under that configuration's association gates. Bits 8 and 16 never imply 32. A frame-zero flag map is all zeros. In sample overlays white marks spatial boundaries, green supported pixels, red flow-invalid pixels, magenta unresolved components, and yellow repairs. Other unsupported pixels retain their decoded colors. Original PNGs are supplied separately.
+- `region_tracking_metadata.csv` adds support counts/fractions, eligibility, repaired/unresolved counts, a spatial-only flag, perimeter edges, RGB means, and transition metrics to the existing geometry and lifecycle columns. One row represents an observed ID at a frame. RGB means are channel-reordered from original uint8 BGR and calculated in float64. All spatial means are saved. Supported means are blank below either 100 pixels or 60% coverage. RGB steps use maximum absolute channel change. Supported steps require two adjacent eligible rows. Raw steps over the same eligible subset are included as a comparison denominator.
+- Area jumps use the previous spatial area as the denominator. Perimeter change uses the previous 4-neighbour grid perimeter including image edges. Centroid residual subtracts the mean integer pullback displacement of the supported pixels from the full-region centroid displacement. Spatial and support membership changes are 1 minus the Jaccard overlap against the motion-compensated predecessor. The prior support mask is advected with integer pullback and filtered by current raw flow validity. Support membership changes omit the initial unavailable comparison and empty unions. Area, boundary, and centroid statistics use accepted consecutive IDs. Failures are counted separately.
+- Persistence uses first-to-last decoder timestamp, with right censoring at the end of each segment. The accompanying coverage counts retrospective full areas and support areas across the observed segment. A distinct metric counts tracks with a consecutive, threshold-eligible RGB run spanning the same duration. Accepted confidence is available only for inherited observations and summarizes geometric evidence.
+- Timed pipeline processing excludes CUDA warm-up and any sequential decode before the target segment. It includes native decode, flow, SLIC/propagation, matching, benchmark diagnostics, and map writes. Validation reloads geometry and lifecycle records, support flags, and the checksummed experiment metadata. NVIDIA samples cover the whole device across the subprocess lifetime and can include other activity. They measure sampled device memory. Supported RGB stays a tracking diagnostic. The experiment uses no pulse extraction, reference signal, or physiological accuracy metric.
+
+## Limitations
+
+Nearest-integer transport can leave label support unchanged during subpixel motion, and the prefix RGB plot shows steps aligned with periodic SLIC refreshes. Zero median change therefore describes the discrete maps. Area, topology, appearance and overlap gates can reject poor support, but smooth connected deformation and errors in low-texture areas can still pass. The repair variant's accepted IoU is conditioned on stricter gated support, so the raw-flow partition and support membership measures are also needed. The support mask itself can change the distribution of pixels contributing to RGB.
+
+The later segment had slightly greater accepted-region motion, but the SLIC control's p95 of per-region median motion was only 0.153 px per frame, compared with 0.130 px on the prefix. The original frames at 700, 775, and 849 show similar poses. Each segment spans about five seconds in one video. The measured support and duration characterize this experiment's discrete observations and leave large-motion performance, 20-second stability, and physical tissue correspondence unresolved.

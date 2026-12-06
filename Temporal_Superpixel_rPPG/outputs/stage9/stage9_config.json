@@ -1,0 +1,54 @@
+{
+  "version": "stage9-dominant-native-bin-v1",
+  "spectral_config": {
+    "fps": 29.609362,
+    "window_seconds": 20.0,
+    "stride_seconds": 10.0,
+    "low_hz": 0.7,
+    "high_hz": 3.5,
+    "peak_radius_hz": 0.1,
+    "peer_radius_hz": 0.1,
+    "harmonic_power_fraction": 0.2,
+    "lag_fraction": 0.1,
+    "std_floor": 1e-12,
+    "band_power_floor": 1e-24,
+    "band_fraction_floor": 1e-08,
+    "ratio_fraction_floor": 1e-12
+  },
+  "estimator": "linear detrend; periodic Hann; one-sided periodogram PSD density; NFFT=N",
+  "peak_policy": "unique in-band maximum, interior local peak; reject edge, ties and low power",
+  "dominant_power_tie_rtol": 1e-12,
+  "dominant_power_tie_atol": 0,
+  "harmonic_policy": "Stage 6 ambiguity rule; report the observed peak and flag confidence",
+  "snr_proxy": "Stage 6 local_ratio_db from neighborhood versus remaining band power",
+  "bpm": "60 times the original peak bin in Hz; no interpolation",
+  "inputs": "Only frozen Stage 8 primary window values; timeline checked for integrity",
+  "comparison": "POS and CHROM independently; paired populations for planned common windows",
+  "windows": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 20.0,
+      "first_frame": 0,
+      "stop_frame": 593
+    },
+    {
+      "index": 1,
+      "start": 10.0,
+      "end": 30.0,
+      "first_frame": 297,
+      "stop_frame": 889
+    },
+    {
+      "index": 2,
+      "start": 20.0,
+      "end": 40.0,
+      "first_frame": 593,
+      "stop_frame": 1185
+    }
+  ],
+  "common_window_indices": [
+    1,
+    2
+  ]
+}
