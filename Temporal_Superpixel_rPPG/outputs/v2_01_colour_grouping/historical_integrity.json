@@ -1,0 +1,30 @@
+{
+  "stage13_6_prediction": {
+    "expected": 21,
+    "statuses": {
+      "matched": 21
+    },
+    "problems": []
+  },
+  "stage14_1b_prediction": {
+    "expected": 63,
+    "statuses": {
+      "matched": 63
+    },
+    "problems": []
+  },
+  "stage14_1b_extraction": {
+    "expected": 70,
+    "statuses": {
+      "matched": 70
+    },
+    "problems": []
+  },
+  "stage12b_extraction": {
+    "expected": 70,
+    "statuses": {
+      "matched": 70
+    },
+    "problems": []
+  }
+}

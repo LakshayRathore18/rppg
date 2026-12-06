@@ -1,6 +1,24 @@
 # Latest results
 
-**Checkpoint: Stage 14.1E, waveform-derived reference replay.** The team kept the rates and matched windows frozen and compared them against two estimates from the contact waveform. The first-timestamp-rebased nominal-zero clock is exploratory. Physical synchrony, provider pairing, and performance across independent subjects remain unverified.
+## V2.01 · Cache-only colour grouping
+
+The primary G2 bounded variant passed the prospective screen against T20 equal on 3/3 CHROM and 2/3 POS primary recording sets. Both variants resolved every primary window. The 13 primary windows per method are drawn from three provisional recordings and share observations within each recording.
+
+| Primary recording | CHROM G2 bounded / T20 equal MAE (BPM) | POS G2 bounded / T20 equal MAE (BPM) | Joint windows per method |
+| --- | ---: | ---: | ---: |
+| Original | 14.24 / 23.09 | 27.09 / 19.76 | 3/3 |
+| `recording_02` | 0.17 / 35.47 | 0.17 / 44.71 | 5/5 |
+| `subject_04_placeholder` | 3.04 / 46.72 | 18.56 / 59.92 | 5/5 |
+
+Equal-weight G2 also had lower matched MAE than pooling-matched T20 equal in five of the six primary recording/method comparisons. Full-frame G0 had lower primary error than G2 bounded for both methods on the original recording. Frozen V1 overlap was sparse, including zero joint POS windows on the two other recordings. The tables retain all 23 windows, both grids, five grouping variants, and frozen control rates. The waveform FFT comparison uses the exploratory Stage 14.1E clock. Strict synchronization and independent-subject validation remain unavailable.
+
+- [V2.01 verification report](Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/v2_01_verification_report.md)
+- [Matched metrics](Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/matched_metrics.csv)
+- [Primary error and coverage plot](Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/plots/primary_comparison.png)
+
+## Stage 14.1E · Waveform-derived reference replay
+
+The replay kept the rates and matched windows frozen and compared them against two estimates from the contact waveform. The first-timestamp-rebased nominal-zero clock is exploratory. Physical synchrony, provider pairing, and performance across independent subjects remain unverified.
 
 ## Contact reference findings
 
@@ -23,9 +41,9 @@ Across the two methods and overlapping grids, 10/13 jointly evaluable rows were 
 
 Against the contact FFT, short-only T-new had lower matched MAE in 4/16 configurations on the original primary grid, 16/16 on each grid of `recording_02`, and 7/8 on each provisional-pilot grid. The remaining pilot secondary comparison tied. Comparisons are matched within recordings, methods, durations, and weights. Configuration counts share windows and are descriptive. Low-frequency superpixel predictions remain a recurring failure mode.
 
-The archive supports preserving the conventional face control and continuing to investigate short-tracklet evidence and background nuisance. Branch promotion requires stronger paired evidence with suitable, synchronized reference data. The proposed colour-grouping direction awaits review.
+The archive supports preserving the conventional face control and continuing to investigate short-tracklet evidence and background nuisance. Branch promotion requires stronger paired evidence with suitable, synchronized reference data.
 
 - [Stage 14.1E verification report](Temporal_Superpixel_rPPG/outputs/stage14_1e_04/stage14_1e_verification_report.md)
 - [Stage 14.1D reference integrity and face audit](Temporal_Superpixel_rPPG/outputs/stage14_1d_reference_audit_04/stage14_1d_verification_report.md)
 - [Stage 14.1C frozen reported-HR evaluation](Temporal_Superpixel_rPPG/outputs/stage14_1c/stage14_1c_verification_report.md)
-- [Current review and proposed design](CURRENT_TASK.md)
+- [Current review](CURRENT_TASK.md)

@@ -1,5 +1,11 @@
 # Representative PNG images reviewed for this private archive.
 # Add exact paths for newly reviewed images.
+!/v2_01_colour_grouping/plots/group_colours.png
+!/v2_01_colour_grouping/plots/original_recording_signals.png
+!/v2_01_colour_grouping/plots/primary_comparison.png
+!/v2_01_colour_grouping/plots/recording_02_signals.png
+!/v2_01_colour_grouping/plots/subject_04_placeholder_signals.png
+/v2_01_colour_grouping/matched_windows.csv
 !/progress_visual_summary/01_conventional_face_roi.png
 !/progress_visual_summary/02_full_frame_superpixels.png
 !/progress_visual_summary/03_temporal_superpixel_tracking.png

@@ -1,0 +1,28 @@
+{
+  "seconds": 149.97780940000666,
+  "recordings": {
+    "original_recording": {
+      "frames": 1368,
+      "fps": 29.609362,
+      "calibration_frames": 60,
+      "prototypes": 8,
+      "seconds": 25.29801579998457
+    },
+    "recording_02": {
+      "frames": 2050,
+      "fps": 29.91989,
+      "calibration_frames": 60,
+      "prototypes": 8,
+      "seconds": 33.82223980000708
+    },
+    "subject_04_placeholder": {
+      "frames": 2016,
+      "fps": 29.505479,
+      "calibration_frames": 60,
+      "prototypes": 8,
+      "seconds": 57.36893929998041
+    }
+  },
+  "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+  "numpy": "2.5.5"
+}
