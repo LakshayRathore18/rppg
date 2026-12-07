@@ -1,11 +1,11 @@
 # Current research task
 
-V2.06 is complete and awaits review. Retain frozen V2.03 G2 bounded P1 as the POS development method. CHROM remains a frozen comparator.
+V2.07 final reporting is complete and algorithm development is paused for professor review. Retain V2.03 G2 bounded P1, also known as V2.06 T0, as the POS development candidate. CHROM remains a frozen comparator. V2.04 S1/S2 and V2.06 T1 remain experimental.
 
-The cache-only temporal selector lowered primary matched MAE from 5.40 to 4.67 BPM on 21 jointly supported windows and improved three of five recordings. Both selectors predicted all 43 planned windows. The within-5 primary count fell from 15/23 to 14/23, so T1 failed its predeclared development screen despite reaching the 5 BPM MAE goal.
+P1 reached 5.40 BPM versus P0?s 14.54 BPM on 21/23 primary windows. T1 reached 4.67 BPM on those same windows and reduced the within-5 count from 15/23 to 14/23 planned, failing the preservation criterion. V2.05?s prospective transfer failed its 5 BPM ceiling at 6.15 BPM. Synchronization and subject independence remain unverified.
 
-Sustained nuisance still locked the synthetic sequence onto the wrong rate. The historical coherent pulse-free fixture still resolved at 67.8 BPM. These five recordings are known development data with overlapping windows, unverified physical synchronization and unverified subject independence. Review the sealed changes and matched tables before authorizing another experiment.
-
-- [V2.06 stage prompt](stagesV2/V2_06_POS_temporal_consistency.md)
-- [V2.06 verification report](Temporal_Superpixel_rPPG/outputs/v2_06_pos_temporal_consistency/v2_06_verification_report.md)
-- [Latest results](LATEST_RESULTS.md)
+- [Professor review summary](Temporal_Superpixel_rPPG/outputs/v2_07_final_reporting/final_research_summary.md)
+- [V2.07 verification](Temporal_Superpixel_rPPG/outputs/v2_07_final_reporting/final_verification_report.md)
+- [Seven-slide speaking outline](Temporal_Superpixel_rPPG/outputs/v2_07_final_reporting/presentation_outline.md)
+- [V2.07 stage prompt](stagesV2/V2_07_final_freeze_and_reporting.md)
+- [Latest results and archived decisions](LATEST_RESULTS.md)

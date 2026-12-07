@@ -34,3 +34,5 @@ The private archive contains selected participant images and derived plots. Reco
 | [V2.04 first-primary-window candidate scores](Temporal_Superpixel_rPPG/outputs/v2_04_pos_peak_selection/evaluation/first_primary_candidates.png) | Frozen candidate scores and selected rates for the first primary window of each recording, with the contact FFT marked at evaluation. |
 | [V2.04 primary error and coverage](Temporal_Superpixel_rPPG/outputs/v2_04_pos_peak_selection/evaluation/primary_error_and_coverage.png) | Exact aligned per-window absolute errors and planned, resolved, contact-supported and joint counts. Grayed columns indicate unavailable contact targets. |
 | [Progress montage](Temporal_Superpixel_rPPG/outputs/progress_visual_summary/progress_visual_montage.png) | Consolidated earlier progress overview with segmentation, tracking, pulsatility, selection, and failure examples. |
+
+[V2.07 figure index](Temporal_Superpixel_rPPG/outputs/v2_07_final_reporting/visual_evidence_index.md) links the professor-review package and records the provenance and local-use status of earlier overlays.

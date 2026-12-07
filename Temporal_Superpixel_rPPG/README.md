@@ -8,6 +8,10 @@ Stage 4 exports raw superpixel RGB and Stage 5 extracts diagnostic POS and
 CHROM candidates from the saved observations.
 Stage 6 computes reference-free spectral and tracking diagnostics on those candidates.
 
+## V2 development freeze
+
+G2 bounded P1 (V2.06 T0) is frozen for professor review. The review package includes the method schematic, archived comparisons and stage-specific reproduction links. [Final research summary](outputs/v2_07_final_reporting/final_research_summary.md) ? [Verification and runnable entry points](outputs/v2_07_final_reporting/final_verification_report.md)
+
 ## Actual input layout
 
 The supplied originals were found at `C:\CODING\rppg_btp\vid.avi` and

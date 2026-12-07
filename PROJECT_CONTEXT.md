@@ -2,6 +2,8 @@
 
 The research question is whether video-only temporal superpixels can preserve enough spatially local pulsatile evidence to estimate heart rate, while reducing reliance on a conventional face crop. A secondary question is where the method loses evidence or follows coherent background motion, illumination, or other nuisance signals. The current archive documents a working pipeline and several negative or mixed development results.
 
+Professor review is the current milestone. V2.07 freezes G2 bounded P1/T0 for offline development HR estimation. On the V2 tracking-free path, SLIC provides per-frame spatial regions and colour groups provide temporal RGB series. Physical synchronization and independent-subject validation remain open. [Professor review summary](Temporal_Superpixel_rPPG/outputs/v2_07_final_reporting/final_research_summary.md)
+
 ## Pipeline
 
 | Layer | Implementation and measurements |

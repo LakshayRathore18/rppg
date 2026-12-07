@@ -1,0 +1,43 @@
+# V2.07 verification · Final development freeze
+
+**Retain V2.03 G2 bounded P1 (V2.06 T0).** CHROM remains the frozen G2 comparator. S1, S2 and T1 remain experimental. V2.05 failed its prospective 5 BPM ceiling and V2.06 T1 failed primary within-5 preservation. Algorithm development is paused for professor review. [Stage prompt](../../../stagesV2/V2_07_final_freeze_and_reporting.md)
+
+## Frozen settings and entry points
+
+The source snapshot for this report is `41d3a8a42af8e32f1bd68c2a1e5c3f6220a98f1e`. The V2.03 registration records pre-stage source commit `8068102595940c29639afda9f19a440e3bb398a1` and hashes the registered P1 implementation. P1 was archived by `c8cb0cd4192656fc1bab0793a26eeb59d28f7b71`. S0 is its V2.04 replay and T0 is its V2.06 replay. Historical V1 T0 is a different selector. P0 is standard colour-grouped POS with frozen F1. [V2.03 registration](../v2_03_pos_analysis/registration.json) · [V2.06 registration](../v2_06_pos_temporal_consistency/registration.json) · [Source and evaluated artifact digests](source_receipt.json)
+
+| Component | Frozen settings |
+| --- | --- |
+| Extraction | Native full-frame Lab SLIC. Target 150, region size 45 px at the archived geometry, ruler 10, 10 iterations, 25% minimum element size and four-connected split. Use recording-native sampling and exact saved frame/time bounds. V2.03 uses archived spatial caches. The approved later adapter extracts per-frame SLIC and RGB/area without tracking, flow or face information. |
+| G2 grouping | Area-weighted deterministic Lloyd on RGB divided by its channel sum, first 2 native seconds, 8 centres, 50 iterations, tolerance 1e-8, soft sigma 0.025. Calibration frames stay in prediction. Frame/group area floors are 0.99/0.005. |
+| P1 projections | Normalize pooled RGB by channel means in 1.6 s blocks. Use G−B and −2R+G+B. Bandpass both with the inherited third-order 0.7–3.5 Hz Butterworth SOS filter and odd zero-phase padding. Alpha is the ratio of filtered standard deviations. Intensity/projection floors are 1e-8/1e-10. Center and overlap-add the combined signal. |
+| F1 and support | Second-order zero-phase 0.7–3.5 Hz filter, odd padding of 15 samples, minimum run of 45, edge diagnostic of 30. The primary mask intersects the P0 POS/CHROM shared interior with finite P1 F1 interior. CHROM rates supply no POS ranking evidence. Full RGB anchor, 80% observed interior, 60% target exposure, 15-sample edge trim and at least two contributing colour groups. |
+| Spectra and rate | 20 s windows and 10 s stride. Secondary starts are shifted by 1 s where planned. Normalize spectra and use bounded group weights proportional to 1 plus concentration. Search 0.7–3.5 Hz on the archived 0.01 Hz grid. The configuration records additional peak/peer, harmonic, power and tolerance constants. |
+
+[V2.02 extraction settings](../v2_02_tracking_free_transfer/frozen_config.json) · [V2.03 exact settings](../v2_03_pos_analysis/frozen_config.json) · [V2.03 frame and window plan](../v2_03_pos_analysis/planned_windows.json) · [V2.05 exact settings](../v2_05_frozen_pos_transfer/frozen_config.json) · [V2.05 frame and window plan](../v2_05_frozen_pos_transfer/planned_windows.json)
+
+The runnable historical entry points are [V2.03](../../v2_03.py) for cache-only P0/P1, [V2.05](../../v2_05.py) for the authorized supplementary run and [V2.06](../../v2_06.py) for cache-only temporal evaluation. Their reports give prediction and evaluation commands, prerequisites, fresh directories and access constraints. These are research stage runners. The archived V2.05 extraction reports Python 3.13.13, OpenCV 5.1.0 with 12 threads, NumPy 2.5.5, SciPy 1.18.1 and one BLAS/OpenMP thread, with a separate single-threaded Haar worker. Reporting used Python 3.13.13, NumPy 2.5.5, SciPy 1.18.1 and Matplotlib 3.11.2. [V2.03 commands](../v2_03_pos_analysis/v2_03_verification_report.md) · [V2.05 commands and runtime](../v2_05_frozen_pos_transfer/v2_05_verification_report.md) · [V2.06 commands](../v2_06_pos_temporal_consistency/v2_06_verification_report.md)
+
+## Input integrity and report replay
+
+The reporting script verified the archive’s consumed predictions and evaluation tables against applicable SHA-256 seals and compared consumed Git text against the source snapshot under CRLF/LF normalization. It recorded exact local bytes and Git blob digests independently. V2.01 registered and executed evaluator digests differ because of the archived newline-check fix. The executed evaluator matches the receipt. The optional local V2.05 derived contact target JSON matched its exact seal and is absent from Git. No local prediction seal member enumerated by the reporting script was missing in this workspace. Dense caches and participant imagery were outside the reporting read set. The local V2.01 overlay paths are indexed under their original local-use scope. [Source receipt](source_receipt.json) · [Visual index](visual_evidence_index.md)
+
+A fresh reporting replay reproduced the tables, source receipt and three data plots byte for byte. The final schematic was rendered and inspected from that replay.
+
+The [reporting script](build_reporting.py) can recreate numeric tables, figures and the source receipt from the repository root with a fresh output directory:
+
+```powershell
+.\.venv-cuda\Scripts\python.exe -B Temporal_Superpixel_rPPG/outputs/v2_07_final_reporting/build_reporting.py --output Temporal_Superpixel_rPPG/outputs/v2_07_reporting_replay
+```
+
+The CSVs give original 1-based data row numbers with the header at row 1. Pair keys include recording, grid, window index, start/end and first/last frame. Joint error metrics use finite prediction and contact target values and signed error is prediction minus contact FFT. Within-5 uses absolute error at most 5 BPM. Blank numerics indicate unavailable values. An evaluated method with no joint windows is distinct from a method with no test. The coverage table also retains prediction abstentions and unavailable reference counts. [Coverage provenance](final_coverage.csv) · [Matched provenance](final_matched_comparisons.csv) · [Historical arithmetic](historical_p0_p1_checks.csv)
+
+## Checks and remaining limits
+
+- Recomputed all available V2.06 native counts, MAE, RMSE and signed bias, both grids’ pooled matched comparisons and 22 changed-window keys and rates. Cross-checked all 43 P1/T0 rows against V2.03 and V2.05. V1 POS was recomputed from the historical V1 selector rates and Stage 14.1E spectral targets. Videos 4 and 5 have no comparable V1 test.
+- Primary pooled P0, P1/T0, T1 and CHROM were 14.54, 5.40, 4.67 and 8.41 BPM on 21/23 common windows. P1 and T1 predicted all 23, with 15 and 14 within 5 BPM. Face POS reached 1.68 BPM on 19 paired windows, compared with 5.62 for T0 and 4.16 for T1. Secondary T0/T1 were 6.86/2.97 BPM on 18/20 joint windows. The five-recording P0-to-P1 improvement was 62.8539%, and the earlier four-recording improvement was 68.5462%.
+- V2.05’s prospective primary comparison was 8.49 to 6.15 BPM with five targets and 0.14 BPM Face ROI POS. The later 3.69 BPM result for Video 5 belongs to retrospective T1. Both historical decisions retain their original criteria.
+- All four rendered figures were visually inspected for legibility, clipping, units, scales, duplicate labels and correct support in each panel. The trace figure uses gaps and marks unsupported contact targets at 30 s and 40 s centers on Video 4. The face panel uses exact matches. [Figure index](visual_evidence_index.md)
+- Both grids contain overlapping 20 s windows, and the grids overlap each other. Five recordings cannot establish subject independence. Under first-timestamp-rebased nominal-zero alignment, physical synchronization remains unverified. No fitted shift was applied. Video 4’s archived 0.878 s gap left two windows per grid unsupported. Native spacing is about 3 BPM, and interpolation at 0.6 BPM does not improve resolution.
+- The coherent pulse-free nuisance returned 67.8 BPM. T1 also followed sustained nuisance and can use future windows. A near-contact candidate does not establish physiological origin. The evidence is limited to offline development HR estimates. Independent validation, waveform recovery, clinical use and real-time deployment remain unvalidated.
+- V2.07 read archived derived data only and made no new physiological data access, prediction rerun, reference reprocessing, video decode, SLIC extraction, held-out access or new experiment. Reporting SHA-256 seals are in [SHA256SUMS.txt](SHA256SUMS.txt). The GitHub destination reported public visibility, which blocks upload under the repository’s private-research rule.

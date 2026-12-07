@@ -1,0 +1,4 @@
+scope,matched,p0_mae_bpm,p1_mae_bpm,reduction_pct,source,p0_rows,p1_rows
+V2.03 development four,16,16.43312295200605,5.1688369702782975,68.54622833788682,Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/evaluation/per_window_errors.csv,"232,282,332,1132,1182,1232,1282,1332,3632,3682,3832,2382,2432,2482,2532,2582","242,292,342,1142,1192,1242,1292,1342,3642,3692,3842,2392,2442,2492,2542,2592"
+V2.05 prospective recording,5,8.492143178073304,6.147856821926695,27.605355997759812,Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/evaluation/per_window_errors.csv,"757,807,857,907,957","767,817,867,917,967"
+V2.06 five recordings,21,14.542413482022065,5.401936934956487,62.85391732510848,Temporal_Superpixel_rPPG/outputs/v2_06_pos_temporal_consistency/evaluation/per_window_errors.csv,"4,9,14,19,24,29,34,39,69,74,89,119,124,129,134,139,169,174,179,184,189","2,7,12,17,22,27,32,37,67,72,87,117,122,127,132,137,167,172,177,182,187"

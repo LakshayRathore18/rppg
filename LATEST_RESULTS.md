@@ -1,5 +1,15 @@
 # Latest results
 
+## V2.07 ? Final research freeze
+
+V2.03 G2 bounded P1 (V2.06 T0) is frozen for professor review. In the five-recording archive, matched primary MAE was 14.54 BPM for P0 and 5.40 BPM for P1 on 21/23 windows. P1 and T1 both predicted 23/23, with 15/23 and 14/23 within 5 BPM. T1?s 4.67 BPM MAE did not override its failed preservation screen. Face ROI POS was 1.68 BPM versus P1?s 5.62 BPM on 19 exact matches.
+
+The V2.05 prospective transfer decision remains a failed screen. This reporting stage reused sealed derived rows and added no experiment or raw-data access. Algorithm development is paused.
+
+- [Professor review summary](Temporal_Superpixel_rPPG/outputs/v2_07_final_reporting/final_research_summary.md)
+- [Primary and secondary exact matches](Temporal_Superpixel_rPPG/outputs/v2_07_final_reporting/final_matched_comparisons.csv)
+- [V2.07 verification](Temporal_Superpixel_rPPG/outputs/v2_07_final_reporting/final_verification_report.md)
+
 ## V2.06 · POS temporal frequency consistency
 
 Offline T1 lowered matched primary MAE from **5.40 to 4.67 BPM** on 21 contact-supported windows and improved three of five recordings. Both selectors resolved all 23 primary and 20 secondary windows. The **development screen failed** because the primary within-5 count fell from **15/23 to 14/23** planned. Retain frozen P1 (T0). The previously declared V2.05 prospective decision remains a failed transfer screen.
