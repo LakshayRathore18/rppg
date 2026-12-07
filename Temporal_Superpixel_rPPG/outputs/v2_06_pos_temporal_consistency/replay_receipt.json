@@ -1,0 +1,45 @@
+{
+  "recordings": [
+    {
+      "recording": "original_recording",
+      "windows": 3,
+      "eligible_group_spectra": 23,
+      "max_aggregate_reconstruction_delta": 0.0,
+      "spectrum_archive": "original_recording_spectra.npz"
+    },
+    {
+      "recording": "recording_02",
+      "windows": 10,
+      "eligible_group_spectra": 80,
+      "max_aggregate_reconstruction_delta": 0.0,
+      "spectrum_archive": "recording_02_spectra.npz"
+    },
+    {
+      "recording": "subject_01_placeholder",
+      "windows": 10,
+      "eligible_group_spectra": 80,
+      "max_aggregate_reconstruction_delta": 0.0,
+      "spectrum_archive": "subject_01_placeholder_spectra.npz"
+    },
+    {
+      "recording": "subject_04_placeholder",
+      "windows": 10,
+      "eligible_group_spectra": 80,
+      "max_aggregate_reconstruction_delta": 0.0,
+      "spectrum_archive": "subject_04_placeholder_spectra.npz"
+    },
+    {
+      "recording": "subject_02_placeholder",
+      "windows": 10,
+      "eligible_group_spectra": 80,
+      "max_aggregate_reconstruction_delta": 0.0,
+      "spectrum_archive": "candidate_spectra.npz"
+    }
+  ],
+  "planned": {
+    "primary": 23,
+    "secondary": 20
+  },
+  "exact_cache_reconstruction": true,
+  "aggregate_and_group_mass_identical": true
+}

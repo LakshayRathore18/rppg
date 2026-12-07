@@ -1,11 +1,11 @@
 # Current research task
 
-V2.05 is complete and awaits review. V2.03 P1 remains the POS development candidate. CHROM remains a frozen comparator.
+V2.06 is complete and awaits review. Retain frozen V2.03 G2 bounded P1 as the POS development method. CHROM remains a frozen comparator.
 
-The frozen transfer processed 2,046 frames from the authorized `subject_02_placeholder` pair and sealed 270 video-only rates before contact evaluation. P1 lowered primary matched MAE from 8.49 to 6.15 BPM on all five contact-supported windows. Both variants resolved 5/5 and achieved 3/5 within 5 BPM. The stage failed its preregistered 5 BPM MAE ceiling.
+The cache-only temporal selector lowered primary matched MAE from 5.40 to 4.67 BPM on 21 jointly supported windows and improved three of five recordings. Both selectors predicted all 43 planned windows. The within-5 primary count fell from 15/23 to 14/23, so T1 failed its predeclared development screen despite reaching the 5 BPM MAE goal.
 
-Both primary P1 misses had a reference-near individual group candidate. The coherent pulse-free fixture still resolved at 67.8 BPM. Physical synchronization and subject independence remain unverified. Review the sealed candidate and matched tables before authorizing another experiment.
+Sustained nuisance still locked the synthetic sequence onto the wrong rate. The historical coherent pulse-free fixture still resolved at 67.8 BPM. These five recordings are known development data with overlapping windows, unverified physical synchronization and unverified subject independence. Review the sealed changes and matched tables before authorizing another experiment.
 
-- [V2.05 stage prompt](stagesV2/V2_05_frozen_POS_transfer.md)
-- [V2.05 verification report](Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/v2_05_verification_report.md)
+- [V2.06 stage prompt](stagesV2/V2_06_POS_temporal_consistency.md)
+- [V2.06 verification report](Temporal_Superpixel_rPPG/outputs/v2_06_pos_temporal_consistency/v2_06_verification_report.md)
 - [Latest results](LATEST_RESULTS.md)

@@ -1,0 +1,14 @@
+{
+  "prompt": "stagesV2/V2_06_POS_temporal_consistency.md",
+  "reference_access": false,
+  "code": {
+    "stagesV2/V2_06_POS_temporal_consistency.md": "106a27e5053a57d75de6df6b4f062a87c7b83cc79cd2910cc823a9aee310074b",
+    "Temporal_Superpixel_rPPG/src/v2_06_evaluate.py": "651302355f2cd72deaa1458e6e668e188af54089049af21e493f7bf21664a027",
+    "Temporal_Superpixel_rPPG/src/v2_06_synthetic.py": "0b01459aa66eabad80e010e39ba7826757385582ea9b89928c4f1955dad5acfb",
+    "Temporal_Superpixel_rPPG/src/v2_06_temporal.py": "74c703b6cafdf4255d9350630f32789c2f2a437275841cd4f4f31777cd06a963",
+    "Temporal_Superpixel_rPPG/tests/test_v2_06_temporal.py": "47fb2624c034ad6be5438872d680e8abf6c5d43e643ccc9264f061ba0ce8b5ba",
+    "Temporal_Superpixel_rPPG/v2_06.py": "169d09565895f89a7eb2c9e762d965d9d68a81e2c4812dc6c708eceefb2616d0"
+  },
+  "config_sha256": "e4313100297f2a21d39a05908c49bd0260b0bf485d622918e04cddc71dac3a92",
+  "inputs_sha256": "de878d5527f2d27bce430305c2e77e4b2e441409cf4daf80b8974e36680f2375"
+}

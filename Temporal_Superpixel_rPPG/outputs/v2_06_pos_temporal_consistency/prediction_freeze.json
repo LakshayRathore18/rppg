@@ -1,0 +1,22 @@
+{
+  "state": "complete",
+  "planned": {
+    "primary": 23,
+    "secondary": 20
+  },
+  "reference_values_accessed": false,
+  "files": {
+    "candidates.csv": "9594c98e269f8981fae70d4d8097ca3070a4daa26ae9bee9c4d67d4d67beecd7",
+    "frozen_config.json": "e4313100297f2a21d39a05908c49bd0260b0bf485d622918e04cddc71dac3a92",
+    "input_receipt.json": "de878d5527f2d27bce430305c2e77e4b2e441409cf4daf80b8974e36680f2375",
+    "paths.csv": "54b63bde04c998b6d5245d98bd98be2becc8a8c12166bf8f43fe632be5e16b95",
+    "planned_windows.json": "d0a181f3bc0050d72039978c7e215985d83509e0ade06b8dd37cef4ca9978a6e",
+    "prediction_access_receipt.json": "721dfa237e61d2baad1e7ba6d1d3d9be2de2f28eb048ce4ad05349af43ae0a66",
+    "predictions.csv": "750405e369d36492ad30289951e9aa59cf90a79e195207fc1d330e59bb96764a",
+    "registration.json": "a2f435a9d4c9bb6aa8b8f1a87f00b80ba302dd04857c2059c154f9b492384665",
+    "regression_results.txt": "68c4119978e1548d037be84488647bd6065b4777ace96d098349ee5b358c8999",
+    "replay_receipt.json": "426d112161fc096f4775b1967901a459502c090cd4222984c7a3a5e09ae97478",
+    "synthetic_outcomes.csv": "00454975dcc62523a934334eb2bd685d38316d91dca087a958856e69a0b448ca",
+    "synthetic_summary.json": "9baf8954c8154f67ebfa7186f7279b3565c803d2116fe30724a00df7311a2001"
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "band_hz": [
+    0.7,
+    3.5
+  ],
+  "grid_step_hz": 0.01,
+  "window_seconds": 20,
+  "stride_seconds": 10,
+  "local_band_radius_hz": 0.1,
+  "emission_floor": 1e-12,
+  "emission": "log(max(A / max(A), 1e-12))",
+  "group_mass": "diagnostic only; algebraically identical to aggregate",
+  "transition": "-min(0.5 * ((f_curr_bpm-f_prev_bpm)/(15*delta_start_seconds/10))**2, 2)",
+  "ties": "within 1e-12 of global maximum; most T0 choices, then lowest index path",
+  "coordinate_ties": "absolute 1e-12 Hz proximity tolerance; smaller index wins",
+  "isolated": "exact T0",
+  "abstentions": "preserve T0 and split at gaps",
+  "offline": true,
+  "planned": {
+    "primary": 23,
+    "secondary": 20
+  },
+  "synthetic_sequences": {
+    "gaussian_width_bpm": 2.4,
+    "nuisance_bpm": 102.0,
+    "window_stride_seconds": 10,
+    "criteria": {
+      "within_bpm": 5,
+      "abrupt_and_ramp": "each preserves within-5 count",
+      "pulse_free": "no added false-resolved cases",
+      "historical": "preserve within-5 count; isolated windows return exact T0"
+    },
+    "sequences": [
+      {
+        "name": "transient",
+        "pulse": [
+          78,
+          78,
+          78,
+          78,
+          78
+        ],
+        "nuisance": [
+          0.1,
+          0.1,
+          1.2,
+          0.1,
+          0.1
+        ]
+      },
+      {
+        "name": "steady_low",
+        "pulse": [
+          54,
+          54,
+          54,
+          54,
+          54
+        ],
+        "nuisance": [
+          0.7,
+          0.8,
+          1.05,
+          0.8,
+          0.7
+        ]
+      },
+      {
+        "name": "sustained_nuisance",
+        "pulse": [
+          78,
+          78,
+          78,
+          78,
+          78
+        ],
+        "nuisance": [
+          1.3,
+          1.3,
+          1.3,
+          1.3,
+          1.3
+        ]
+      },
+      {
+        "name": "abrupt",
+        "pulse": [
+          66,
+          66,
+          90,
+          90,
+          90
+        ],
+        "nuisance": [
+          0.45,
+          0.45,
+          0.45,
+          0.45,
+          0.45
+        ]
+      },
+      {
+        "name": "ramp",
+        "pulse": [
+          60,
+          66,
+          72,
+          78,
+          84
+        ],
+        "nuisance": [
+          0.6,
+          0.6,
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      {
+        "name": "missing_support",
+        "pulse": [
+          78,
+          78,
+          78,
+          78,
+          78
+        ],
+        "nuisance": [
+          1.2,
+          0.1,
+          null,
+          0.1,
+          1.2
+        ]
+      },
+      {
+        "name": "pulse_free",
+        "pulse": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "nuisance": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "historical": {
+      "seed": 703,
+      "noise_std": 0.015,
+      "nuisance_phase_radians": 0.37,
+      "pulse_rgb": [
+        0.17,
+        0.75,
+        -0.18
+      ],
+      "nuisance_rgb": [
+        3.5,
+        -0.6,
+        2.6
+      ],
+      "fixtures": [
+        {
+          "suite": "v2_01",
+          "fixture": "distinct_background",
+          "pulse_hz": 1.83,
+          "nuisance_hz": 1.12
+        },
+        {
+          "suite": "v2_01",
+          "fixture": "same_colour_dilution",
+          "pulse_hz": 1.83,
+          "nuisance_hz": null
+        },
+        {
+          "suite": "v2_01",
+          "fixture": "illumination_shift",
+          "pulse_hz": 1.83,
+          "nuisance_hz": 1.12
+        },
+        {
+          "suite": "v2_01",
+          "fixture": "pulse_free_nuisance",
+          "pulse_hz": null,
+          "nuisance_hz": 1.12
+        },
+        {
+          "suite": "v2_01",
+          "fixture": "flat_rgb",
+          "pulse_hz": null,
+          "nuisance_hz": null
+        },
+        {
+          "suite": "v2_01",
+          "fixture": "absent_groups",
+          "pulse_hz": null,
+          "nuisance_hz": null
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "v2_02_background_only",
+          "pulse_hz": null,
+          "nuisance_hz": 1.12,
+          "nuisance_strength": 1.0
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "v2_02_coherent",
+          "pulse_hz": null,
+          "nuisance_hz": 1.12,
+          "nuisance_strength": 1.0
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "constant",
+          "pulse_hz": null,
+          "nuisance_hz": null,
+          "nuisance_strength": 0.0
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "missing",
+          "pulse_hz": null,
+          "nuisance_hz": null,
+          "nuisance_strength": 0.0
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "clean",
+          "pulse_hz": 1.5,
+          "nuisance_hz": null,
+          "nuisance_strength": 0.0
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "achromatic_brightness",
+          "pulse_hz": null,
+          "nuisance_hz": 1.25,
+          "nuisance_strength": 0.12
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "near_harmonic",
+          "pulse_hz": 1.25,
+          "nuisance_hz": 2.47,
+          "nuisance_strength": 0.5
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "changing_mixture",
+          "pulse_hz": 2.0,
+          "nuisance_hz": 1.12,
+          "nuisance_strength": 0.5
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "factorial_1_0.85_0.06",
+          "pulse_hz": 1.0,
+          "nuisance_hz": 0.85,
+          "nuisance_strength": 0.06
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "factorial_1_0.85_0.7",
+          "pulse_hz": 1.0,
+          "nuisance_hz": 0.85,
+          "nuisance_strength": 0.7
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "factorial_1_2.65_0.06",
+          "pulse_hz": 1.0,
+          "nuisance_hz": 2.65,
+          "nuisance_strength": 0.06
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "factorial_1_2.65_0.7",
+          "pulse_hz": 1.0,
+          "nuisance_hz": 2.65,
+          "nuisance_strength": 0.7
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "factorial_1.5_0.85_0.06",
+          "pulse_hz": 1.5,
+          "nuisance_hz": 0.85,
+          "nuisance_strength": 0.06
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "factorial_1.5_0.85_0.7",
+          "pulse_hz": 1.5,
+          "nuisance_hz": 0.85,
+          "nuisance_strength": 0.7
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "factorial_1.5_2.65_0.06",
+          "pulse_hz": 1.5,
+          "nuisance_hz": 2.65,
+          "nuisance_strength": 0.06
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "factorial_1.5_2.65_0.7",
+          "pulse_hz": 1.5,
+          "nuisance_hz": 2.65,
+          "nuisance_strength": 0.7
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "factorial_2_0.85_0.06",
+          "pulse_hz": 2.0,
+          "nuisance_hz": 0.85,
+          "nuisance_strength": 0.06
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "factorial_2_0.85_0.7",
+          "pulse_hz": 2.0,
+          "nuisance_hz": 0.85,
+          "nuisance_strength": 0.7
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "factorial_2_2.65_0.06",
+          "pulse_hz": 2.0,
+          "nuisance_hz": 2.65,
+          "nuisance_strength": 0.06
+        },
+        {
+          "suite": "v2_03",
+          "fixture": "factorial_2_2.65_0.7",
+          "pulse_hz": 2.0,
+          "nuisance_hz": 2.65,
+          "nuisance_strength": 0.7
+        },
+        {
+          "suite": "v2_04",
+          "fixture": "low_pulse",
+          "pulse_hz": 0.83,
+          "nuisance_hz": null,
+          "nuisance_strength": 0.0,
+          "area_transfer": 0.0
+        },
+        {
+          "suite": "v2_04",
+          "fixture": "pulse_and_area_at_pulse",
+          "pulse_hz": 1.5,
+          "nuisance_hz": 1.5,
+          "nuisance_strength": 0.0,
+          "area_transfer": 8.0
+        },
+        {
+          "suite": "v2_04",
+          "fixture": "low_pulse_weak_area_nuisance",
+          "pulse_hz": 1.0,
+          "nuisance_hz": 1.7,
+          "nuisance_strength": 0.12,
+          "area_transfer": 8.0
+        },
+        {
+          "suite": "v2_04",
+          "fixture": "low_pulse_strong_area_nuisance",
+          "pulse_hz": 1.0,
+          "nuisance_hz": 1.7,
+          "nuisance_strength": 0.55,
+          "area_transfer": 8.0
+        }
+      ]
+    }
+  },
+  "screen": [
+    "lower pooled primary matched MAE",
+    "lower primary MAE on >=3 recordings",
+    "preserve prediction coverage by recording",
+    "preserve primary within-5/planned",
+    "no new false resolutions and preserve historical pulse-present within-5 count",
+    "preserve within-5 on abrupt change and ramp"
+  ],
+  "goal_mae_bpm": 5
+}

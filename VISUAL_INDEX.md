@@ -4,6 +4,9 @@ The private archive contains selected participant images and derived plots. Reco
 
 | Visual | Description |
 | --- | --- |
+| [V2.06 primary rates](Temporal_Superpixel_rPPG/outputs/v2_06_pos_temporal_consistency/evaluation/primary_rates.png) | T0, T1 and archived contact FFT on each recording's primary grid, with gaps where contact support was unavailable. |
+| [V2.06 candidate paths](Temporal_Superpixel_rPPG/outputs/v2_06_pos_temporal_consistency/evaluation/candidate_paths.png) | Selected T1 paths and peak candidates on both grids. Secondary points are offset by 0.55 s for readability. |
+| [V2.06 accuracy and coverage](Temporal_Superpixel_rPPG/outputs/v2_06_pos_temporal_consistency/evaluation/accuracy_coverage.png) | Native joint MAE and jointly supported counts on both grids. The exact matched CSV retains the same-window comparator results. |
 | [V2.05 primary rates and coverage](Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/evaluation/primary_rates_and_coverage.png) | The five planned primary windows with their contact FFT and the sealed P0, P1, Face POS, frozen CHROM, and G0 P1 rates. |
 | [V2.05 first primary POS spectra](Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/evaluation/first_primary_pos_spectra.png) | G2 bounded P0 and P1 aggregate spectra for [0, 20) s, with selected and contact FFT rates marked after sealing. |
 | [Original frame](Temporal_Superpixel_rPPG/outputs/stage1/frame_01.png) | Representative native frame saved during initial inspection. |

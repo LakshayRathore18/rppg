@@ -1,5 +1,17 @@
 # Latest results
 
+## V2.06 · POS temporal frequency consistency
+
+Offline T1 lowered matched primary MAE from **5.40 to 4.67 BPM** on 21 contact-supported windows and improved three of five recordings. Both selectors resolved all 23 primary and 20 secondary windows. The **development screen failed** because the primary within-5 count fell from **15/23 to 14/23** planned. Retain frozen P1 (T0). The previously declared V2.05 prospective decision remains a failed transfer screen.
+
+Primary matched MAE went from 5.17 to 4.97 BPM on the development four and from 6.15 to 3.69 BPM on the former transfer recording. Face ROI POS reached 1.68 BPM versus T1's 4.16 BPM on their 19 exact primary matches. The overlapping secondary grid improved from 6.86 to 2.97 BPM on 18 matches. All five recordings are known development data. Synchronization and independent-subject performance remain unverified.
+
+T1 corrected a transient competing peak in the synthetic sequence, but both selectors followed sustained nuisance and falsely resolved all five pulse-free sequence windows. Both returned 67.8 BPM for the archived single-window coherent nuisance fixture. All 214 regression tests passed, and a separate cache-only replay reproduced the sealed predictions, paths and candidates byte for byte.
+
+- [V2.06 verification](Temporal_Superpixel_rPPG/outputs/v2_06_pos_temporal_consistency/v2_06_verification_report.md)
+- [Matched metrics](Temporal_Superpixel_rPPG/outputs/v2_06_pos_temporal_consistency/evaluation/matched_metrics.csv)
+- [Changed windows](Temporal_Superpixel_rPPG/outputs/v2_06_pos_temporal_consistency/evaluation/candidate_transitions.csv)
+
 ## V2.05 · Frozen POS transfer
 
 G2 bounded P1 lowered matched primary MAE from **8.49 to 6.15 BPM** on five contact-supported windows on `subject_02_placeholder`. Both variants resolved 5/5 planned windows, with 3/5 within 5 BPM. The **transfer screen failed** because P1 exceeded the preregistered 5 BPM ceiling. On the same five windows, Face ROI POS reached 0.14 BPM, G0 P1 reached 10.24 BPM, and frozen G2 bounded CHROM reached 9.57 BPM.

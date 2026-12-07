@@ -1,0 +1,6 @@
+# V2.06 receipts hash exact bytes. Preserve the sealed line endings in Git.
+/Temporal_Superpixel_rPPG/outputs/v2_06_pos_temporal_consistency/** -text
+/Temporal_Superpixel_rPPG/v2_06.py -text
+/Temporal_Superpixel_rPPG/src/v2_06_*.py -text
+/Temporal_Superpixel_rPPG/tests/test_v2_06_temporal.py -text
+/stagesV2/V2_06_POS_temporal_consistency.md -text

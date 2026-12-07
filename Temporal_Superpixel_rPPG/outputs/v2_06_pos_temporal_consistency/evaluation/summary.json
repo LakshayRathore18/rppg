@@ -1,0 +1,21 @@
+{
+  "passed": false,
+  "criteria": {
+    "lower_pooled_primary_mae": true,
+    "at_least_three_recordings_improved": true,
+    "preserve_prediction_coverage": true,
+    "preserve_primary_within_5_planned": false,
+    "synthetic_false_resolutions_and_historical_accuracy": true,
+    "preserve_abrupt_and_ramp_within_5": true
+  },
+  "improved_recordings": [
+    "original_recording",
+    "subject_01_placeholder",
+    "subject_02_placeholder"
+  ],
+  "five_bpm_goal_met": true,
+  "contact_supported": {
+    "primary": 21,
+    "secondary": 18
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "historical": {
+    "T0": {
+      "abstained": 8,
+      "within_5": 8,
+      "wrong_resolved": 9,
+      "false_resolved": 1
+    },
+    "T1": {
+      "abstained": 8,
+      "within_5": 8,
+      "wrong_resolved": 9,
+      "false_resolved": 1
+    }
+  },
+  "transient": {
+    "T0": {
+      "within_5": 4,
+      "wrong_resolved": 1
+    },
+    "T1": {
+      "within_5": 5
+    }
+  },
+  "steady_low": {
+    "T0": {
+      "within_5": 4,
+      "wrong_resolved": 1
+    },
+    "T1": {
+      "within_5": 5
+    }
+  },
+  "sustained_nuisance": {
+    "T0": {
+      "wrong_resolved": 5
+    },
+    "T1": {
+      "wrong_resolved": 5
+    }
+  },
+  "abrupt": {
+    "T0": {
+      "within_5": 5
+    },
+    "T1": {
+      "within_5": 5
+    }
+  },
+  "ramp": {
+    "T0": {
+      "within_5": 5
+    },
+    "T1": {
+      "within_5": 5
+    }
+  },
+  "missing_support": {
+    "T0": {
+      "wrong_resolved": 2,
+      "within_5": 2,
+      "abstained": 1
+    },
+    "T1": {
+      "within_5": 4,
+      "abstained": 1
+    }
+  },
+  "pulse_free": {
+    "T0": {
+      "false_resolved": 5
+    },
+    "T1": {
+      "false_resolved": 5
+    }
+  }
+}

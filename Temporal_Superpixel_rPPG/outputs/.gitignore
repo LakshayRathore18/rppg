@@ -2,6 +2,9 @@
 # Add exact paths for newly reviewed images.
 !/v2_05_frozen_pos_transfer/evaluation/first_primary_pos_spectra.png
 !/v2_05_frozen_pos_transfer/evaluation/primary_rates_and_coverage.png
+!/v2_06_pos_temporal_consistency/evaluation/accuracy_coverage.png
+!/v2_06_pos_temporal_consistency/evaluation/candidate_paths.png
+!/v2_06_pos_temporal_consistency/evaluation/primary_rates.png
 /v2_05_frozen_pos_transfer_initial/
 /v2_05_frozen_pos_transfer/contributions.csv
 /v2_05_frozen_pos_transfer/dependence.csv
