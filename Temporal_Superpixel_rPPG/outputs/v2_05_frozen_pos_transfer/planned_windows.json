@@ -1,0 +1,180 @@
+{
+  "windows": [
+    {
+      "recording": "subject_02_placeholder",
+      "grid": "primary",
+      "window_index": 0,
+      "start_seconds": 0.0,
+      "end_seconds": 20.0,
+      "first_frame": 0,
+      "last_frame": 598,
+      "fps": 29.932847,
+      "first_decoder_seconds": 0.0,
+      "last_decoder_seconds": 19.978052899999998,
+      "decoder_origin_seconds": 0.0
+    },
+    {
+      "recording": "subject_02_placeholder",
+      "grid": "primary",
+      "window_index": 1,
+      "start_seconds": 10.0,
+      "end_seconds": 30.0,
+      "first_frame": 300,
+      "last_frame": 897,
+      "fps": 29.932847,
+      "first_decoder_seconds": 10.0224346,
+      "last_decoder_seconds": 29.9670793,
+      "decoder_origin_seconds": 0.0
+    },
+    {
+      "recording": "subject_02_placeholder",
+      "grid": "primary",
+      "window_index": 2,
+      "start_seconds": 20.0,
+      "end_seconds": 40.0,
+      "first_frame": 599,
+      "last_frame": 1197,
+      "fps": 29.932847,
+      "first_decoder_seconds": 20.011461,
+      "last_decoder_seconds": 39.9895139,
+      "decoder_origin_seconds": 0.0
+    },
+    {
+      "recording": "subject_02_placeholder",
+      "grid": "primary",
+      "window_index": 3,
+      "start_seconds": 30.0,
+      "end_seconds": 50.0,
+      "first_frame": 898,
+      "last_frame": 1496,
+      "fps": 29.932847,
+      "first_decoder_seconds": 30.0004874,
+      "last_decoder_seconds": 49.9785403,
+      "decoder_origin_seconds": 0.0
+    },
+    {
+      "recording": "subject_02_placeholder",
+      "grid": "primary",
+      "window_index": 4,
+      "start_seconds": 40.0,
+      "end_seconds": 60.0,
+      "first_frame": 1198,
+      "last_frame": 1795,
+      "fps": 29.932847,
+      "first_decoder_seconds": 40.022922,
+      "last_decoder_seconds": 59.967566700000006,
+      "decoder_origin_seconds": 0.0
+    },
+    {
+      "recording": "subject_02_placeholder",
+      "grid": "secondary",
+      "window_index": 0,
+      "start_seconds": 1.0,
+      "end_seconds": 21.0,
+      "first_frame": 30,
+      "last_frame": 628,
+      "fps": 29.932847,
+      "first_decoder_seconds": 1.0022435,
+      "last_decoder_seconds": 20.980296300000003,
+      "decoder_origin_seconds": 0.0
+    },
+    {
+      "recording": "subject_02_placeholder",
+      "grid": "secondary",
+      "window_index": 1,
+      "start_seconds": 11.0,
+      "end_seconds": 31.0,
+      "first_frame": 330,
+      "last_frame": 927,
+      "fps": 29.932847,
+      "first_decoder_seconds": 11.024678,
+      "last_decoder_seconds": 30.9693228,
+      "decoder_origin_seconds": 0.0
+    },
+    {
+      "recording": "subject_02_placeholder",
+      "grid": "secondary",
+      "window_index": 2,
+      "start_seconds": 21.0,
+      "end_seconds": 41.0,
+      "first_frame": 629,
+      "last_frame": 1227,
+      "fps": 29.932847,
+      "first_decoder_seconds": 21.013704399999998,
+      "last_decoder_seconds": 40.991757299999996,
+      "decoder_origin_seconds": 0.0
+    },
+    {
+      "recording": "subject_02_placeholder",
+      "grid": "secondary",
+      "window_index": 3,
+      "start_seconds": 31.0,
+      "end_seconds": 51.0,
+      "first_frame": 928,
+      "last_frame": 1526,
+      "fps": 29.932847,
+      "first_decoder_seconds": 31.0027309,
+      "last_decoder_seconds": 50.9807838,
+      "decoder_origin_seconds": 0.0
+    },
+    {
+      "recording": "subject_02_placeholder",
+      "grid": "secondary",
+      "window_index": 4,
+      "start_seconds": 41.0,
+      "end_seconds": 61.0,
+      "first_frame": 1228,
+      "last_frame": 1825,
+      "fps": 29.932847,
+      "first_decoder_seconds": 41.0251654,
+      "last_decoder_seconds": 60.9698102,
+      "decoder_origin_seconds": 0.0
+    }
+  ],
+  "excluded_tails": {
+    "primary": [
+      {
+        "index": 5,
+        "start_seconds": 50.0,
+        "end_seconds": 70.0,
+        "reason": "incomplete_timeline"
+      },
+      {
+        "index": 6,
+        "start_seconds": 60.0,
+        "end_seconds": 80.0,
+        "reason": "incomplete_timeline"
+      }
+    ],
+    "secondary": [
+      {
+        "index": 5,
+        "start_seconds": 51.0,
+        "end_seconds": 71.0,
+        "reason": "incomplete_timeline"
+      },
+      {
+        "index": 6,
+        "start_seconds": 61.0,
+        "end_seconds": 81.0,
+        "reason": "incomplete_timeline"
+      }
+    ]
+  },
+  "clock": {
+    "decoder": {
+      "first_seconds": 0.0,
+      "last_seconds": 68.31959549999999,
+      "measured_fps": 29.932847011660076,
+      "max_period_error_fraction": 2.539145725677372e-06,
+      "max_absolute_drift_seconds": 4.9973451154983195e-08
+    },
+    "nominal": {
+      "first_seconds": 0.0,
+      "last_seconds": 68.3195955266133,
+      "measured_fps": 29.932846999999995,
+      "max_period_error_fraction": 4.070077608275824e-13,
+      "max_absolute_drift_seconds": 0.0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "state": "complete",
+  "frame_count": 2046,
+  "geometry": [
+    480,
+    640
+  ],
+  "input_sha256": "4a16d40549305bf497e6401e1dd8e783e4570a41183590d35d1ab1108a690405",
+  "config_sha256": "fc0dde9211e9837e9e5fc9973a0b734603a454bea493008288ab9f8ab61f0658",
+  "clock_sha256": "62827838c320ff309ae9e24d626045bffcbd6c1aac6a46a69ae6a7102417f499",
+  "files": {
+    "spatial_cache.npz": "e624c278742c17d54484dafef083a1e184ef6afefe9b17daf18830e8af3f827a",
+    "face_cache.npz": "900e31c9598638d4b800bbc4daf3a01fe88c08935aaf560b32c9033e47b508ff",
+    "input_provenance.json": "7727f259c54e3ef18d9f8e8326fc176d2773d91f04fdf007605a2e0ea9f69ec0"
+  },
+  "resume_policy": "Only exact complete checkpoints are eligible; partial extraction is never resumed"
+}

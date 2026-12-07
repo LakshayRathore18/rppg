@@ -1,0 +1,32 @@
+{
+  "prediction_freeze_sha256": "aea676faf3f4a648b9c2f626f9d59b6af43f2ef5cc654b5bc6e465a28c0a532b",
+  "reference_worker": [
+    "C:\\CODING\\rppg_btp\\.venv-cuda\\Scripts\\python.exe",
+    "-B",
+    "C:\\CODING\\rppg_btp\\Temporal_Superpixel_rPPG\\v2_05.py",
+    "reference-worker"
+  ],
+  "reads": {
+    "Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/planned_windows.json": 1,
+    "Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/predictions.csv": 1,
+    "Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/groups.csv": 1,
+    "Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/synthetic_receipt.json": 1
+  },
+  "denied": {
+    "datasets/UBFC_new/subject_02_placeholder/ground_truth.txt": 1
+  },
+  "physical_synchronization": "unverified",
+  "runtime_seconds": 8.894202499999665,
+  "files": {
+    "candidate_proximity.csv": "93c7234da03d490eedd4a96afe7c8b814985566a189f34a94fbc783794f69806",
+    "contact_targets.json": "893ccf82d26c4f6e3f9b7e1761c0749ec2375a6725482ed5b665075cb04b6505",
+    "matched_metrics.csv": "ae3f7b7c363774af8db07682fefb698f45e0339943560ce40a3d2211502a1acf",
+    "matched_windows.csv": "573b9e46213afd1eec64a6a18c4b54a7e34469fe68ea0b1ae2d2331ba1b6fe8a",
+    "metrics.csv": "8de14dd596860808c7e33239568090cac8f4f8f4091a46513ea8e2486fd3574f",
+    "per_window_errors.csv": "02f2fb919e4d65cbd6ce1530e9fa669955fc798d6ab681c4c78f8fa719f47b9c",
+    "primary_rates_and_coverage.png": "6254645ee1c11bcd51f85e56fcd6bc9e251119f294de8a6ce4a98f9e72de784d",
+    "reference_access_receipt.json": "b9f0c29565d5830b7f0037076f902166aee2014443cac99dd8ae63e18810c2cd",
+    "reference_window_diagnostics.csv": "da2f896579779a3716704a0b8174bdf643e563b0073ad60f15e5b2d783c10e4f",
+    "summary.json": "5dbffe89b6978fb90bdfe40c85fdddba35c223aba2412822507c2144920e96b0"
+  }
+}

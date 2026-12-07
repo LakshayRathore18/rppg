@@ -1,0 +1,25 @@
+{
+  "source_commit": "f73be88a154055cca0d8e7f3babf77b06cba0633",
+  "video": "datasets/UBFC_new/subject_02_placeholder/vid.avi",
+  "video_sha256": "4a16d40549305bf497e6401e1dd8e783e4570a41183590d35d1ab1108a690405",
+  "video_bytes": 1885724936,
+  "reference": "datasets/UBFC_new/subject_02_placeholder/ground_truth.txt",
+  "reference_sha256": "647e6243c19f0114a5745833b165b021a6cc66fdea2dd336afded79c0a1a1d67",
+  "reference_bytes": 98214,
+  "intake_count": 2046,
+  "intake_fps": 29.932847,
+  "authorization": "User confirmed this exact pair was officially sourced and authorized for academic use",
+  "provider": "https://sites.google.com/view/ybenezeth/ubfcrppg",
+  "subject_session_identity": "unverified",
+  "physical_synchronization": "unverified",
+  "reference_fingerprint_only_before_prediction": true,
+  "input_metadata_sha256": {
+    "Temporal_Superpixel_rPPG/outputs/stage14_1a/dataset_inventory.csv": "0f0447e2e6270fa21f73766ea988c7ca76a5ed45406f45dd5cf49a9728a3c350",
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/frozen_config.json": "ca57582f71e2a9493ed948626ae29764cde51ec0281b60cb199e98b687e2297a",
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/frozen_config.json": "3cb5fee932fa19b9f8d612f13fca21a848f2ee7ada45b07f486eb7dd3d7a3fb6",
+    "Temporal_Superpixel_rPPG/outputs/stage11_amended/stage11_config.json": "24c42a5138b86a36306ce536eeda93206236f336288c928c33196486e1801d13",
+    "Temporal_Superpixel_rPPG/outputs/stage14_1e_04/frozen_reference_policy.json": "d29d25a774144f3d752a7d8f529d67c7076d6585723f64a643184c44b9d1899c",
+    "Temporal_Superpixel_rPPG/outputs/v2_04_pos_peak_selection/s0_replay_receipt.json": "2472c36b1d7866ae2e6daa836fe1ea914e2a3e788f73a565b79a3b5fb8f6810c",
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/synthetic_predictions.csv": "4aa0a5486adde253183b2b0f973754900556ea0951e1a6c96427c18e160b3c03"
+  }
+}

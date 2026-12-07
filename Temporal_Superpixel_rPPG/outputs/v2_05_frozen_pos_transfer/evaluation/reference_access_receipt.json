@@ -1,0 +1,23 @@
+{
+  "prediction_freeze_sha256": "aea676faf3f4a648b9c2f626f9d59b6af43f2ef5cc654b5bc6e465a28c0a532b",
+  "reads": {
+    "datasets/UBFC_new/subject_02_placeholder/ground_truth.txt": 1
+  },
+  "denied": {},
+  "reference": "datasets/UBFC_new/subject_02_placeholder/ground_truth.txt",
+  "reference_sha256": "647e6243c19f0114a5745833b165b021a6cc66fdea2dd336afded79c0a1a1d67",
+  "reference_policy_sha256": "d29d25a774144f3d752a7d8f529d67c7076d6585723f64a643184c44b9d1899c",
+  "targets_sha256": "893ccf82d26c4f6e3f9b7e1761c0749ec2375a6725482ed5b665075cb04b6505",
+  "reference_diagnostics_sha256": "da2f896579779a3716704a0b8174bdf643e563b0073ad60f15e5b2d783c10e4f",
+  "clock": {
+    "contact_origin_seconds": 0.0,
+    "contact_last_raw_seconds": 68.232,
+    "decoder_origin_seconds": 0.0,
+    "reference_samples": 2046,
+    "duplicate_timestamp_groups": 0,
+    "duplicate_excess_samples": 0,
+    "nonfinite_waveform_samples": 0,
+    "nonfinite_reported_hr_samples": 0,
+    "global_median_contact_interval_seconds": 0.03300000000000125
+  }
+}

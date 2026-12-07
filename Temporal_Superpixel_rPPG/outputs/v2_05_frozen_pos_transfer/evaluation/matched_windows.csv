@@ -1,0 +1,301 @@
+grid,target,variant,control,recording,window_index,start_seconds,end_seconds,first_frame,last_frame,reference_bpm,variant_bpm,control_bpm,variant_reason,control_reason,variant_error_bpm,control_error_bpm,paired
+primary,spectral,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,83.87000149767542,83.4,83.4,,,-0.4700014976754119,-0.4700014976754119,True
+primary,spectral,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.86535869402097,75.0,53.99999999999999,,,-11.86535869402097,-32.865358694020976,True
+primary,spectral,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,89.86071589036652,108.0,81.0,,,18.13928410963348,-8.86071589036652,True
+primary,spectral,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+primary,spectral,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,86.86535869402097,87.0,87.0,,,0.1346413059790308,0.1346413059790308,True
+primary,spectral,P1 G2 bounded,P1 G0 single,subject_02_placeholder,0,0.0,20.0,0,598,83.87000149767542,83.4,83.4,,,-0.4700014976754119,-0.4700014976754119,True
+primary,spectral,P1 G2 bounded,P1 G0 single,subject_02_placeholder,1,10.0,30.0,300,897,86.86535869402097,75.0,75.0,,,-11.86535869402097,-11.86535869402097,True
+primary,spectral,P1 G2 bounded,P1 G0 single,subject_02_placeholder,2,20.0,40.0,599,1197,89.86071589036652,108.0,102.0,,,18.13928410963348,12.13928410963348,True
+primary,spectral,P1 G2 bounded,P1 G0 single,subject_02_placeholder,3,30.0,50.0,898,1496,83.87000149767542,84.0,81.0,,,0.12999850232458243,-2.8700014976754176,True
+primary,spectral,P1 G2 bounded,P1 G0 single,subject_02_placeholder,4,40.0,60.0,1198,1795,86.86535869402097,87.0,63.0,,,0.1346413059790308,-23.86535869402097,True
+primary,spectral,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,0,0.0,20.0,0,598,83.87000149767542,83.4,83.95189141903171,,,-0.4700014976754119,0.08188992135629292,True
+primary,spectral,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,1,10.0,30.0,300,897,86.86535869402097,75.0,87.09557488294314,,,-11.86535869402097,0.23021618892217077,True
+primary,spectral,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,2,20.0,40.0,599,1197,89.86071589036652,108.0,89.94845509181968,,,18.13928410963348,0.08773920145316083,True
+primary,spectral,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,3,30.0,50.0,898,1496,83.87000149767542,84.0,83.95189141903171,,,0.12999850232458243,0.08188992135629292,True
+primary,spectral,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,4,40.0,60.0,1198,1795,86.86535869402097,87.0,87.09557488294314,,,0.1346413059790308,0.23021618892217077,True
+primary,spectral,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,83.87000149767542,83.4,83.4,,,-0.4700014976754119,-0.4700014976754119,True
+primary,spectral,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.86535869402097,75.0,54.599999999999994,,,-11.86535869402097,-32.265358694020975,True
+primary,spectral,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,89.86071589036652,108.0,75.0,,,18.13928410963348,-14.86071589036652,True
+primary,spectral,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+primary,spectral,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,86.86535869402097,87.0,87.0,,,0.1346413059790308,0.1346413059790308,True
+primary,spectral,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,83.87000149767542,83.4,83.4,,,-0.4700014976754119,-0.4700014976754119,True
+primary,spectral,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.86535869402097,75.0,53.99999999999999,,,-11.86535869402097,-32.865358694020976,True
+primary,spectral,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,89.86071589036652,108.0,81.0,,,18.13928410963348,-8.86071589036652,True
+primary,spectral,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+primary,spectral,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,86.86535869402097,87.0,87.0,,,0.1346413059790308,0.1346413059790308,True
+primary,spectral,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,83.87000149767542,83.4,83.4,,,-0.4700014976754119,-0.4700014976754119,True
+primary,spectral,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.86535869402097,75.0,53.99999999999999,,,-11.86535869402097,-32.865358694020976,True
+primary,spectral,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,89.86071589036652,108.0,81.0,,,18.13928410963348,-8.86071589036652,True
+primary,spectral,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+primary,spectral,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,86.86535869402097,87.0,87.0,,,0.1346413059790308,0.1346413059790308,True
+primary,spectral_agreement,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,83.87000149767542,83.4,83.4,,,-0.4700014976754119,-0.4700014976754119,True
+primary,spectral_agreement,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.86535869402097,75.0,53.99999999999999,,,-11.86535869402097,-32.865358694020976,True
+primary,spectral_agreement,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,89.86071589036652,108.0,81.0,,,18.13928410963348,-8.86071589036652,True
+primary,spectral_agreement,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+primary,spectral_agreement,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,86.86535869402097,87.0,87.0,,,0.1346413059790308,0.1346413059790308,True
+primary,spectral_agreement,P1 G2 bounded,P1 G0 single,subject_02_placeholder,0,0.0,20.0,0,598,83.87000149767542,83.4,83.4,,,-0.4700014976754119,-0.4700014976754119,True
+primary,spectral_agreement,P1 G2 bounded,P1 G0 single,subject_02_placeholder,1,10.0,30.0,300,897,86.86535869402097,75.0,75.0,,,-11.86535869402097,-11.86535869402097,True
+primary,spectral_agreement,P1 G2 bounded,P1 G0 single,subject_02_placeholder,2,20.0,40.0,599,1197,89.86071589036652,108.0,102.0,,,18.13928410963348,12.13928410963348,True
+primary,spectral_agreement,P1 G2 bounded,P1 G0 single,subject_02_placeholder,3,30.0,50.0,898,1496,83.87000149767542,84.0,81.0,,,0.12999850232458243,-2.8700014976754176,True
+primary,spectral_agreement,P1 G2 bounded,P1 G0 single,subject_02_placeholder,4,40.0,60.0,1198,1795,86.86535869402097,87.0,63.0,,,0.1346413059790308,-23.86535869402097,True
+primary,spectral_agreement,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,0,0.0,20.0,0,598,83.87000149767542,83.4,83.95189141903171,,,-0.4700014976754119,0.08188992135629292,True
+primary,spectral_agreement,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,1,10.0,30.0,300,897,86.86535869402097,75.0,87.09557488294314,,,-11.86535869402097,0.23021618892217077,True
+primary,spectral_agreement,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,2,20.0,40.0,599,1197,89.86071589036652,108.0,89.94845509181968,,,18.13928410963348,0.08773920145316083,True
+primary,spectral_agreement,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,3,30.0,50.0,898,1496,83.87000149767542,84.0,83.95189141903171,,,0.12999850232458243,0.08188992135629292,True
+primary,spectral_agreement,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,4,40.0,60.0,1198,1795,86.86535869402097,87.0,87.09557488294314,,,0.1346413059790308,0.23021618892217077,True
+primary,spectral_agreement,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,83.87000149767542,83.4,83.4,,,-0.4700014976754119,-0.4700014976754119,True
+primary,spectral_agreement,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.86535869402097,75.0,54.599999999999994,,,-11.86535869402097,-32.265358694020975,True
+primary,spectral_agreement,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,89.86071589036652,108.0,75.0,,,18.13928410963348,-14.86071589036652,True
+primary,spectral_agreement,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+primary,spectral_agreement,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,86.86535869402097,87.0,87.0,,,0.1346413059790308,0.1346413059790308,True
+primary,spectral_agreement,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,83.87000149767542,83.4,83.4,,,-0.4700014976754119,-0.4700014976754119,True
+primary,spectral_agreement,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.86535869402097,75.0,53.99999999999999,,,-11.86535869402097,-32.865358694020976,True
+primary,spectral_agreement,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,89.86071589036652,108.0,81.0,,,18.13928410963348,-8.86071589036652,True
+primary,spectral_agreement,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+primary,spectral_agreement,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,86.86535869402097,87.0,87.0,,,0.1346413059790308,0.1346413059790308,True
+primary,spectral_agreement,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,83.87000149767542,83.4,83.4,,,-0.4700014976754119,-0.4700014976754119,True
+primary,spectral_agreement,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.86535869402097,75.0,53.99999999999999,,,-11.86535869402097,-32.865358694020976,True
+primary,spectral_agreement,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,89.86071589036652,108.0,81.0,,,18.13928410963348,-8.86071589036652,True
+primary,spectral_agreement,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+primary,spectral_agreement,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,86.86535869402097,87.0,87.0,,,0.1346413059790308,0.1346413059790308,True
+primary,positive_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,82.64462809917042,83.4,83.4,,,0.7553719008295872,0.7553719008295872,True
+primary,positive_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.5800865800833,75.0,53.99999999999999,,,-11.580086580083304,-32.58008658008331,True
+primary,positive_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,86.5800865800833,108.0,81.0,,,21.419913419916696,-5.580086580083304,True
+primary,positive_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+primary,positive_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,90.90909090908747,87.0,87.0,,,-3.9090909090874675,-3.9090909090874675,True
+primary,positive_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,0,0.0,20.0,0,598,82.64462809917042,83.4,83.4,,,0.7553719008295872,0.7553719008295872,True
+primary,positive_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,1,10.0,30.0,300,897,86.5800865800833,75.0,75.0,,,-11.580086580083304,-11.580086580083304,True
+primary,positive_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,2,20.0,40.0,599,1197,86.5800865800833,108.0,102.0,,,21.419913419916696,15.419913419916696,True
+primary,positive_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,3,30.0,50.0,898,1496,86.5800865800833,84.0,81.0,,,-2.5800865800833037,-5.580086580083304,True
+primary,positive_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,4,40.0,60.0,1198,1795,90.90909090908747,87.0,63.0,,,-3.9090909090874675,-27.909090909087467,True
+primary,positive_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,0,0.0,20.0,0,598,82.64462809917042,83.4,83.95189141903171,,,0.7553719008295872,1.307263319861292,True
+primary,positive_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,1,10.0,30.0,300,897,86.5800865800833,75.0,87.09557488294314,,,-11.580086580083304,0.5154883028598363,True
+primary,positive_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,2,20.0,40.0,599,1197,86.5800865800833,108.0,89.94845509181968,,,21.419913419916696,3.368368511736378,True
+primary,positive_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,3,30.0,50.0,898,1496,86.5800865800833,84.0,83.95189141903171,,,-2.5800865800833037,-2.6281951610515932,True
+primary,positive_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,4,40.0,60.0,1198,1795,90.90909090908747,87.0,87.09557488294314,,,-3.9090909090874675,-3.8135160261443275,True
+primary,positive_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,82.64462809917042,83.4,83.4,,,0.7553719008295872,0.7553719008295872,True
+primary,positive_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.5800865800833,75.0,54.599999999999994,,,-11.580086580083304,-31.98008658008331,True
+primary,positive_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,86.5800865800833,108.0,75.0,,,21.419913419916696,-11.580086580083304,True
+primary,positive_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+primary,positive_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,90.90909090908747,87.0,87.0,,,-3.9090909090874675,-3.9090909090874675,True
+primary,positive_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,82.64462809917042,83.4,83.4,,,0.7553719008295872,0.7553719008295872,True
+primary,positive_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.5800865800833,75.0,53.99999999999999,,,-11.580086580083304,-32.58008658008331,True
+primary,positive_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,86.5800865800833,108.0,81.0,,,21.419913419916696,-5.580086580083304,True
+primary,positive_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+primary,positive_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,90.90909090908747,87.0,87.0,,,-3.9090909090874675,-3.9090909090874675,True
+primary,positive_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,82.64462809917042,83.4,83.4,,,0.7553719008295872,0.7553719008295872,True
+primary,positive_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.5800865800833,75.0,53.99999999999999,,,-11.580086580083304,-32.58008658008331,True
+primary,positive_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,86.5800865800833,108.0,81.0,,,21.419913419916696,-5.580086580083304,True
+primary,positive_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+primary,positive_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,90.90909090908747,87.0,87.0,,,-3.9090909090874675,-3.9090909090874675,True
+primary,negative_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,82.64462809917042,83.4,83.4,,,0.7553719008295872,0.7553719008295872,True
+primary,negative_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.5800865800833,75.0,53.99999999999999,,,-11.580086580083304,-32.58008658008331,True
+primary,negative_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,86.5800865800833,108.0,81.0,,,21.419913419916696,-5.580086580083304,True
+primary,negative_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+primary,negative_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,86.5800865800833,87.0,87.0,,,0.4199134199166963,0.4199134199166963,True
+primary,negative_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,0,0.0,20.0,0,598,82.64462809917042,83.4,83.4,,,0.7553719008295872,0.7553719008295872,True
+primary,negative_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,1,10.0,30.0,300,897,86.5800865800833,75.0,75.0,,,-11.580086580083304,-11.580086580083304,True
+primary,negative_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,2,20.0,40.0,599,1197,86.5800865800833,108.0,102.0,,,21.419913419916696,15.419913419916696,True
+primary,negative_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,3,30.0,50.0,898,1496,86.5800865800833,84.0,81.0,,,-2.5800865800833037,-5.580086580083304,True
+primary,negative_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,4,40.0,60.0,1198,1795,86.5800865800833,87.0,63.0,,,0.4199134199166963,-23.580086580083304,True
+primary,negative_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,0,0.0,20.0,0,598,82.64462809917042,83.4,83.95189141903171,,,0.7553719008295872,1.307263319861292,True
+primary,negative_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,1,10.0,30.0,300,897,86.5800865800833,75.0,87.09557488294314,,,-11.580086580083304,0.5154883028598363,True
+primary,negative_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,2,20.0,40.0,599,1197,86.5800865800833,108.0,89.94845509181968,,,21.419913419916696,3.368368511736378,True
+primary,negative_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,3,30.0,50.0,898,1496,86.5800865800833,84.0,83.95189141903171,,,-2.5800865800833037,-2.6281951610515932,True
+primary,negative_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,4,40.0,60.0,1198,1795,86.5800865800833,87.0,87.09557488294314,,,0.4199134199166963,0.5154883028598363,True
+primary,negative_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,82.64462809917042,83.4,83.4,,,0.7553719008295872,0.7553719008295872,True
+primary,negative_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.5800865800833,75.0,54.599999999999994,,,-11.580086580083304,-31.98008658008331,True
+primary,negative_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,86.5800865800833,108.0,75.0,,,21.419913419916696,-11.580086580083304,True
+primary,negative_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+primary,negative_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,86.5800865800833,87.0,87.0,,,0.4199134199166963,0.4199134199166963,True
+primary,negative_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,82.64462809917042,83.4,83.4,,,0.7553719008295872,0.7553719008295872,True
+primary,negative_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.5800865800833,75.0,53.99999999999999,,,-11.580086580083304,-32.58008658008331,True
+primary,negative_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,86.5800865800833,108.0,81.0,,,21.419913419916696,-5.580086580083304,True
+primary,negative_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+primary,negative_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,86.5800865800833,87.0,87.0,,,0.4199134199166963,0.4199134199166963,True
+primary,negative_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,82.64462809917042,83.4,83.4,,,0.7553719008295872,0.7553719008295872,True
+primary,negative_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,86.5800865800833,75.0,53.99999999999999,,,-11.580086580083304,-32.58008658008331,True
+primary,negative_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,86.5800865800833,108.0,81.0,,,21.419913419916696,-5.580086580083304,True
+primary,negative_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+primary,negative_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,86.5800865800833,87.0,87.0,,,0.4199134199166963,0.4199134199166963,True
+primary,archived_reported_hr,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,79.842461225,83.4,83.4,,,3.557538775000012,3.557538775000012,True
+primary,archived_reported_hr,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,85.84421337500001,75.0,53.99999999999999,,,-10.84421337500001,-31.844213375000017,True
+primary,archived_reported_hr,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,87.860142425,108.0,81.0,,,20.139857574999994,-6.8601424250000065,True
+primary,archived_reported_hr,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,86.77068985,84.0,84.0,,,-2.7706898499999966,-2.7706898499999966,True
+primary,archived_reported_hr,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,87.40640235000001,87.0,87.0,,,-0.4064023500000076,-0.4064023500000076,True
+primary,archived_reported_hr,P1 G2 bounded,P1 G0 single,subject_02_placeholder,0,0.0,20.0,0,598,79.842461225,83.4,83.4,,,3.557538775000012,3.557538775000012,True
+primary,archived_reported_hr,P1 G2 bounded,P1 G0 single,subject_02_placeholder,1,10.0,30.0,300,897,85.84421337500001,75.0,75.0,,,-10.84421337500001,-10.84421337500001,True
+primary,archived_reported_hr,P1 G2 bounded,P1 G0 single,subject_02_placeholder,2,20.0,40.0,599,1197,87.860142425,108.0,102.0,,,20.139857574999994,14.139857574999994,True
+primary,archived_reported_hr,P1 G2 bounded,P1 G0 single,subject_02_placeholder,3,30.0,50.0,898,1496,86.77068985,84.0,81.0,,,-2.7706898499999966,-5.770689849999997,True
+primary,archived_reported_hr,P1 G2 bounded,P1 G0 single,subject_02_placeholder,4,40.0,60.0,1198,1795,87.40640235000001,87.0,63.0,,,-0.4064023500000076,-24.406402350000008,True
+primary,archived_reported_hr,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,0,0.0,20.0,0,598,79.842461225,83.4,83.95189141903171,,,3.557538775000012,4.109430194031717,True
+primary,archived_reported_hr,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,1,10.0,30.0,300,897,85.84421337500001,75.0,87.09557488294314,,,-10.84421337500001,1.2513615079431304,True
+primary,archived_reported_hr,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,2,20.0,40.0,599,1197,87.860142425,108.0,89.94845509181968,,,20.139857574999994,2.088312666819675,True
+primary,archived_reported_hr,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,3,30.0,50.0,898,1496,86.77068985,84.0,83.95189141903171,,,-2.7706898499999966,-2.818798430968286,True
+primary,archived_reported_hr,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,4,40.0,60.0,1198,1795,87.40640235000001,87.0,87.09557488294314,,,-0.4064023500000076,-0.3108274670568676,True
+primary,archived_reported_hr,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,79.842461225,83.4,83.4,,,3.557538775000012,3.557538775000012,True
+primary,archived_reported_hr,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,85.84421337500001,75.0,54.599999999999994,,,-10.84421337500001,-31.244213375000015,True
+primary,archived_reported_hr,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,87.860142425,108.0,75.0,,,20.139857574999994,-12.860142425000006,True
+primary,archived_reported_hr,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,86.77068985,84.0,84.0,,,-2.7706898499999966,-2.7706898499999966,True
+primary,archived_reported_hr,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,87.40640235000001,87.0,87.0,,,-0.4064023500000076,-0.4064023500000076,True
+primary,archived_reported_hr,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,79.842461225,83.4,83.4,,,3.557538775000012,3.557538775000012,True
+primary,archived_reported_hr,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,85.84421337500001,75.0,53.99999999999999,,,-10.84421337500001,-31.844213375000017,True
+primary,archived_reported_hr,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,87.860142425,108.0,81.0,,,20.139857574999994,-6.8601424250000065,True
+primary,archived_reported_hr,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,86.77068985,84.0,84.0,,,-2.7706898499999966,-2.7706898499999966,True
+primary,archived_reported_hr,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,87.40640235000001,87.0,87.0,,,-0.4064023500000076,-0.4064023500000076,True
+primary,archived_reported_hr,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,0,0.0,20.0,0,598,79.842461225,83.4,83.4,,,3.557538775000012,3.557538775000012,True
+primary,archived_reported_hr,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,1,10.0,30.0,300,897,85.84421337500001,75.0,53.99999999999999,,,-10.84421337500001,-31.844213375000017,True
+primary,archived_reported_hr,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,2,20.0,40.0,599,1197,87.860142425,108.0,81.0,,,20.139857574999994,-6.8601424250000065,True
+primary,archived_reported_hr,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,3,30.0,50.0,898,1496,86.77068985,84.0,84.0,,,-2.7706898499999966,-2.7706898499999966,True
+primary,archived_reported_hr,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,4,40.0,60.0,1198,1795,87.40640235000001,87.0,87.0,,,-0.4064023500000076,-0.4064023500000076,True
+secondary,spectral,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.86535869402097,75.0,53.99999999999999,,,-11.86535869402097,-32.865358694020976,True
+secondary,spectral,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,89.86071589036652,108.0,108.0,,,18.13928410963348,18.13928410963348,True
+secondary,spectral,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,86.86535869402097,75.0,75.0,,,-11.86535869402097,-11.86535869402097,True
+secondary,spectral,P1 G2 bounded,P1 G0 single,subject_02_placeholder,0,1.0,21.0,30,628,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral,P1 G2 bounded,P1 G0 single,subject_02_placeholder,1,11.0,31.0,330,927,86.86535869402097,75.0,75.0,,,-11.86535869402097,-11.86535869402097,True
+secondary,spectral,P1 G2 bounded,P1 G0 single,subject_02_placeholder,2,21.0,41.0,629,1227,89.86071589036652,108.0,102.0,,,18.13928410963348,12.13928410963348,True
+secondary,spectral,P1 G2 bounded,P1 G0 single,subject_02_placeholder,3,31.0,51.0,928,1526,83.87000149767542,84.0,81.0,,,0.12999850232458243,-2.8700014976754176,True
+secondary,spectral,P1 G2 bounded,P1 G0 single,subject_02_placeholder,4,41.0,61.0,1228,1825,86.86535869402097,75.0,90.0,,,-11.86535869402097,3.134641305979031,True
+secondary,spectral,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,0,1.0,21.0,30,628,83.87000149767542,84.0,83.95189141903171,,,0.12999850232458243,0.08188992135629292,True
+secondary,spectral,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,1,11.0,31.0,330,927,86.86535869402097,75.0,87.09557488294314,,,-11.86535869402097,0.23021618892217077,True
+secondary,spectral,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,2,21.0,41.0,629,1227,89.86071589036652,108.0,89.94845509181968,,,18.13928410963348,0.08773920145316083,True
+secondary,spectral,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,3,31.0,51.0,928,1526,83.87000149767542,84.0,83.95189141903171,,,0.12999850232458243,0.08188992135629292,True
+secondary,spectral,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,4,41.0,61.0,1228,1825,86.86535869402097,75.0,87.09557488294314,,,-11.86535869402097,0.23021618892217077,True
+secondary,spectral,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.86535869402097,75.0,54.599999999999994,,,-11.86535869402097,-32.265358694020975,True
+secondary,spectral,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,89.86071589036652,108.0,75.0,,,18.13928410963348,-14.86071589036652,True
+secondary,spectral,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,86.86535869402097,75.0,90.0,,,-11.86535869402097,3.134641305979031,True
+secondary,spectral,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.86535869402097,75.0,53.99999999999999,,,-11.86535869402097,-32.865358694020976,True
+secondary,spectral,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,89.86071589036652,108.0,108.0,,,18.13928410963348,18.13928410963348,True
+secondary,spectral,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,86.86535869402097,75.0,75.0,,,-11.86535869402097,-11.86535869402097,True
+secondary,spectral,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.86535869402097,75.0,53.99999999999999,,,-11.86535869402097,-32.865358694020976,True
+secondary,spectral,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,89.86071589036652,108.0,108.0,,,18.13928410963348,18.13928410963348,True
+secondary,spectral,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,86.86535869402097,75.0,75.0,,,-11.86535869402097,-11.86535869402097,True
+secondary,spectral_agreement,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral_agreement,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.86535869402097,75.0,53.99999999999999,,,-11.86535869402097,-32.865358694020976,True
+secondary,spectral_agreement,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,89.86071589036652,108.0,108.0,,,18.13928410963348,18.13928410963348,True
+secondary,spectral_agreement,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral_agreement,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,86.86535869402097,75.0,75.0,,,-11.86535869402097,-11.86535869402097,True
+secondary,spectral_agreement,P1 G2 bounded,P1 G0 single,subject_02_placeholder,0,1.0,21.0,30,628,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral_agreement,P1 G2 bounded,P1 G0 single,subject_02_placeholder,1,11.0,31.0,330,927,86.86535869402097,75.0,75.0,,,-11.86535869402097,-11.86535869402097,True
+secondary,spectral_agreement,P1 G2 bounded,P1 G0 single,subject_02_placeholder,2,21.0,41.0,629,1227,89.86071589036652,108.0,102.0,,,18.13928410963348,12.13928410963348,True
+secondary,spectral_agreement,P1 G2 bounded,P1 G0 single,subject_02_placeholder,3,31.0,51.0,928,1526,83.87000149767542,84.0,81.0,,,0.12999850232458243,-2.8700014976754176,True
+secondary,spectral_agreement,P1 G2 bounded,P1 G0 single,subject_02_placeholder,4,41.0,61.0,1228,1825,86.86535869402097,75.0,90.0,,,-11.86535869402097,3.134641305979031,True
+secondary,spectral_agreement,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,0,1.0,21.0,30,628,83.87000149767542,84.0,83.95189141903171,,,0.12999850232458243,0.08188992135629292,True
+secondary,spectral_agreement,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,1,11.0,31.0,330,927,86.86535869402097,75.0,87.09557488294314,,,-11.86535869402097,0.23021618892217077,True
+secondary,spectral_agreement,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,2,21.0,41.0,629,1227,89.86071589036652,108.0,89.94845509181968,,,18.13928410963348,0.08773920145316083,True
+secondary,spectral_agreement,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,3,31.0,51.0,928,1526,83.87000149767542,84.0,83.95189141903171,,,0.12999850232458243,0.08188992135629292,True
+secondary,spectral_agreement,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,4,41.0,61.0,1228,1825,86.86535869402097,75.0,87.09557488294314,,,-11.86535869402097,0.23021618892217077,True
+secondary,spectral_agreement,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral_agreement,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.86535869402097,75.0,54.599999999999994,,,-11.86535869402097,-32.265358694020975,True
+secondary,spectral_agreement,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,89.86071589036652,108.0,75.0,,,18.13928410963348,-14.86071589036652,True
+secondary,spectral_agreement,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral_agreement,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,86.86535869402097,75.0,90.0,,,-11.86535869402097,3.134641305979031,True
+secondary,spectral_agreement,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral_agreement,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.86535869402097,75.0,53.99999999999999,,,-11.86535869402097,-32.865358694020976,True
+secondary,spectral_agreement,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,89.86071589036652,108.0,108.0,,,18.13928410963348,18.13928410963348,True
+secondary,spectral_agreement,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral_agreement,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,86.86535869402097,75.0,75.0,,,-11.86535869402097,-11.86535869402097,True
+secondary,spectral_agreement,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral_agreement,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.86535869402097,75.0,53.99999999999999,,,-11.86535869402097,-32.865358694020976,True
+secondary,spectral_agreement,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,89.86071589036652,108.0,108.0,,,18.13928410963348,18.13928410963348,True
+secondary,spectral_agreement,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,83.87000149767542,84.0,84.0,,,0.12999850232458243,0.12999850232458243,True
+secondary,spectral_agreement,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,86.86535869402097,75.0,75.0,,,-11.86535869402097,-11.86535869402097,True
+secondary,positive_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,82.64462809917042,84.0,84.0,,,1.3553719008295815,1.3553719008295815,True
+secondary,positive_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.5800865800833,75.0,53.99999999999999,,,-11.580086580083304,-32.58008658008331,True
+secondary,positive_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,86.5800865800833,108.0,108.0,,,21.419913419916696,21.419913419916696,True
+secondary,positive_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+secondary,positive_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,88.69179600886582,75.0,75.0,,,-13.691796008865822,-13.691796008865822,True
+secondary,positive_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,0,1.0,21.0,30,628,82.64462809917042,84.0,84.0,,,1.3553719008295815,1.3553719008295815,True
+secondary,positive_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,1,11.0,31.0,330,927,86.5800865800833,75.0,75.0,,,-11.580086580083304,-11.580086580083304,True
+secondary,positive_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,2,21.0,41.0,629,1227,86.5800865800833,108.0,102.0,,,21.419913419916696,15.419913419916696,True
+secondary,positive_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,3,31.0,51.0,928,1526,86.5800865800833,84.0,81.0,,,-2.5800865800833037,-5.580086580083304,True
+secondary,positive_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,4,41.0,61.0,1228,1825,88.69179600886582,75.0,90.0,,,-13.691796008865822,1.308203991134178,True
+secondary,positive_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,0,1.0,21.0,30,628,82.64462809917042,84.0,83.95189141903171,,,1.3553719008295815,1.307263319861292,True
+secondary,positive_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,1,11.0,31.0,330,927,86.5800865800833,75.0,87.09557488294314,,,-11.580086580083304,0.5154883028598363,True
+secondary,positive_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,2,21.0,41.0,629,1227,86.5800865800833,108.0,89.94845509181968,,,21.419913419916696,3.368368511736378,True
+secondary,positive_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,3,31.0,51.0,928,1526,86.5800865800833,84.0,83.95189141903171,,,-2.5800865800833037,-2.6281951610515932,True
+secondary,positive_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,4,41.0,61.0,1228,1825,88.69179600886582,75.0,87.09557488294314,,,-13.691796008865822,-1.596221125922682,True
+secondary,positive_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,82.64462809917042,84.0,84.0,,,1.3553719008295815,1.3553719008295815,True
+secondary,positive_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.5800865800833,75.0,54.599999999999994,,,-11.580086580083304,-31.98008658008331,True
+secondary,positive_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,86.5800865800833,108.0,75.0,,,21.419913419916696,-11.580086580083304,True
+secondary,positive_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+secondary,positive_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,88.69179600886582,75.0,90.0,,,-13.691796008865822,1.308203991134178,True
+secondary,positive_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,82.64462809917042,84.0,84.0,,,1.3553719008295815,1.3553719008295815,True
+secondary,positive_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.5800865800833,75.0,53.99999999999999,,,-11.580086580083304,-32.58008658008331,True
+secondary,positive_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,86.5800865800833,108.0,108.0,,,21.419913419916696,21.419913419916696,True
+secondary,positive_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+secondary,positive_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,88.69179600886582,75.0,75.0,,,-13.691796008865822,-13.691796008865822,True
+secondary,positive_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,82.64462809917042,84.0,84.0,,,1.3553719008295815,1.3553719008295815,True
+secondary,positive_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.5800865800833,75.0,53.99999999999999,,,-11.580086580083304,-32.58008658008331,True
+secondary,positive_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,86.5800865800833,108.0,108.0,,,21.419913419916696,21.419913419916696,True
+secondary,positive_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+secondary,positive_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,88.69179600886582,75.0,75.0,,,-13.691796008865822,-13.691796008865822,True
+secondary,negative_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,82.64462809917042,84.0,84.0,,,1.3553719008295815,1.3553719008295815,True
+secondary,negative_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.5800865800833,75.0,53.99999999999999,,,-11.580086580083304,-32.58008658008331,True
+secondary,negative_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,86.5800865800833,108.0,108.0,,,21.419913419916696,21.419913419916696,True
+secondary,negative_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+secondary,negative_beat,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,90.90909090908747,75.0,75.0,,,-15.909090909087467,-15.909090909087467,True
+secondary,negative_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,0,1.0,21.0,30,628,82.64462809917042,84.0,84.0,,,1.3553719008295815,1.3553719008295815,True
+secondary,negative_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,1,11.0,31.0,330,927,86.5800865800833,75.0,75.0,,,-11.580086580083304,-11.580086580083304,True
+secondary,negative_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,2,21.0,41.0,629,1227,86.5800865800833,108.0,102.0,,,21.419913419916696,15.419913419916696,True
+secondary,negative_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,3,31.0,51.0,928,1526,86.5800865800833,84.0,81.0,,,-2.5800865800833037,-5.580086580083304,True
+secondary,negative_beat,P1 G2 bounded,P1 G0 single,subject_02_placeholder,4,41.0,61.0,1228,1825,90.90909090908747,75.0,90.0,,,-15.909090909087467,-0.9090909090874675,True
+secondary,negative_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,0,1.0,21.0,30,628,82.64462809917042,84.0,83.95189141903171,,,1.3553719008295815,1.307263319861292,True
+secondary,negative_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,1,11.0,31.0,330,927,86.5800865800833,75.0,87.09557488294314,,,-11.580086580083304,0.5154883028598363,True
+secondary,negative_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,2,21.0,41.0,629,1227,86.5800865800833,108.0,89.94845509181968,,,21.419913419916696,3.368368511736378,True
+secondary,negative_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,3,31.0,51.0,928,1526,86.5800865800833,84.0,83.95189141903171,,,-2.5800865800833037,-2.6281951610515932,True
+secondary,negative_beat,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,4,41.0,61.0,1228,1825,90.90909090908747,75.0,87.09557488294314,,,-15.909090909087467,-3.8135160261443275,True
+secondary,negative_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,82.64462809917042,84.0,84.0,,,1.3553719008295815,1.3553719008295815,True
+secondary,negative_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.5800865800833,75.0,54.599999999999994,,,-11.580086580083304,-31.98008658008331,True
+secondary,negative_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,86.5800865800833,108.0,75.0,,,21.419913419916696,-11.580086580083304,True
+secondary,negative_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+secondary,negative_beat,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,90.90909090908747,75.0,90.0,,,-15.909090909087467,-0.9090909090874675,True
+secondary,negative_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,82.64462809917042,84.0,84.0,,,1.3553719008295815,1.3553719008295815,True
+secondary,negative_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.5800865800833,75.0,53.99999999999999,,,-11.580086580083304,-32.58008658008331,True
+secondary,negative_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,86.5800865800833,108.0,108.0,,,21.419913419916696,21.419913419916696,True
+secondary,negative_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+secondary,negative_beat,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,90.90909090908747,75.0,75.0,,,-15.909090909087467,-15.909090909087467,True
+secondary,negative_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,82.64462809917042,84.0,84.0,,,1.3553719008295815,1.3553719008295815,True
+secondary,negative_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.5800865800833,75.0,53.99999999999999,,,-11.580086580083304,-32.58008658008331,True
+secondary,negative_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,86.5800865800833,108.0,108.0,,,21.419913419916696,21.419913419916696,True
+secondary,negative_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,86.5800865800833,84.0,84.0,,,-2.5800865800833037,-2.5800865800833037,True
+secondary,negative_beat,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,90.90909090908747,75.0,75.0,,,-15.909090909087467,-15.909090909087467,True
+secondary,archived_reported_hr,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,80.84792122500001,84.0,84.0,,,3.1520787749999926,3.1520787749999926,True
+secondary,archived_reported_hr,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.194213375,75.0,53.99999999999999,,,-11.194213375000004,-32.19421337500001,True
+secondary,archived_reported_hr,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,87.832482425,108.0,108.0,,,20.167517575000005,20.167517575000005,True
+secondary,archived_reported_hr,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,86.72068985000001,84.0,84.0,,,-2.7206898500000136,-2.7206898500000136,True
+secondary,archived_reported_hr,P1 G2 bounded,P0 G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,87.54781734999999,75.0,75.0,,,-12.547817349999988,-12.547817349999988,True
+secondary,archived_reported_hr,P1 G2 bounded,P1 G0 single,subject_02_placeholder,0,1.0,21.0,30,628,80.84792122500001,84.0,84.0,,,3.1520787749999926,3.1520787749999926,True
+secondary,archived_reported_hr,P1 G2 bounded,P1 G0 single,subject_02_placeholder,1,11.0,31.0,330,927,86.194213375,75.0,75.0,,,-11.194213375000004,-11.194213375000004,True
+secondary,archived_reported_hr,P1 G2 bounded,P1 G0 single,subject_02_placeholder,2,21.0,41.0,629,1227,87.832482425,108.0,102.0,,,20.167517575000005,14.167517575000005,True
+secondary,archived_reported_hr,P1 G2 bounded,P1 G0 single,subject_02_placeholder,3,31.0,51.0,928,1526,86.72068985000001,84.0,81.0,,,-2.7206898500000136,-5.720689850000014,True
+secondary,archived_reported_hr,P1 G2 bounded,P1 G0 single,subject_02_placeholder,4,41.0,61.0,1228,1825,87.54781734999999,75.0,90.0,,,-12.547817349999988,2.4521826500000117,True
+secondary,archived_reported_hr,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,0,1.0,21.0,30,628,80.84792122500001,84.0,83.95189141903171,,,3.1520787749999926,3.103970194031703,True
+secondary,archived_reported_hr,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,1,11.0,31.0,330,927,86.194213375,75.0,87.09557488294314,,,-11.194213375000004,0.9013615079431361,True
+secondary,archived_reported_hr,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,2,21.0,41.0,629,1227,87.832482425,108.0,89.94845509181968,,,20.167517575000005,2.1159726668196868,True
+secondary,archived_reported_hr,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,3,31.0,51.0,928,1526,86.72068985000001,84.0,83.95189141903171,,,-2.7206898500000136,-2.768798430968303,True
+secondary,archived_reported_hr,P1 G2 bounded,frozen_Face_POS Face ROI single,subject_02_placeholder,4,41.0,61.0,1228,1825,87.54781734999999,75.0,87.09557488294314,,,-12.547817349999988,-0.45224246705684834,True
+secondary,archived_reported_hr,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,80.84792122500001,84.0,84.0,,,3.1520787749999926,3.1520787749999926,True
+secondary,archived_reported_hr,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.194213375,75.0,54.599999999999994,,,-11.194213375000004,-31.59421337500001,True
+secondary,archived_reported_hr,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,87.832482425,108.0,75.0,,,20.167517575000005,-12.832482424999995,True
+secondary,archived_reported_hr,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,86.72068985000001,84.0,84.0,,,-2.7206898500000136,-2.7206898500000136,True
+secondary,archived_reported_hr,P1 G2 bounded,frozen_CHROM G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,87.54781734999999,75.0,90.0,,,-12.547817349999988,2.4521826500000117,True
+secondary,archived_reported_hr,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,80.84792122500001,84.0,84.0,,,3.1520787749999926,3.1520787749999926,True
+secondary,archived_reported_hr,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.194213375,75.0,53.99999999999999,,,-11.194213375000004,-32.19421337500001,True
+secondary,archived_reported_hr,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,87.832482425,108.0,108.0,,,20.167517575000005,20.167517575000005,True
+secondary,archived_reported_hr,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,86.72068985000001,84.0,84.0,,,-2.7206898500000136,-2.7206898500000136,True
+secondary,archived_reported_hr,P1_matched G2 bounded,P0_matched G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,87.54781734999999,75.0,75.0,,,-12.547817349999988,-12.547817349999988,True
+secondary,archived_reported_hr,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,0,1.0,21.0,30,628,80.84792122500001,84.0,84.0,,,3.1520787749999926,3.1520787749999926,True
+secondary,archived_reported_hr,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,1,11.0,31.0,330,927,86.194213375,75.0,53.99999999999999,,,-11.194213375000004,-32.19421337500001,True
+secondary,archived_reported_hr,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,2,21.0,41.0,629,1227,87.832482425,108.0,108.0,,,20.167517575000005,20.167517575000005,True
+secondary,archived_reported_hr,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,3,31.0,51.0,928,1526,86.72068985000001,84.0,84.0,,,-2.7206898500000136,-2.7206898500000136,True
+secondary,archived_reported_hr,P1_native G2 bounded,P0 G2 bounded,subject_02_placeholder,4,41.0,61.0,1228,1825,87.54781734999999,75.0,75.0,,,-12.547817349999988,-12.547817349999988,True

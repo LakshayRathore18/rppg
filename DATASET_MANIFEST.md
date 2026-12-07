@@ -10,6 +10,7 @@ These entries are Markdown placeholders for inputs kept on the research machine.
 | Held-out local recordings | Corresponding pairs under `datasets/recording_03/` and `datasets/recording_04/` | Held out. Archive setup did not inspect or decode these recordings. Prior inventory and digest references are historical evidence. |
 | Supplementary UBFC development intake | `datasets/UBFC_new/subject_<NN>_placeholder/vid.avi` and `ground_truth.txt` in the same folder | Four local placeholder pairs were inspected historically. Their headers reported 640 × 480 and about 29.5–29.9 FPS. Placeholder names do not establish provider identity. |
 | Provisional supplementary development pilot | `datasets/UBFC_new/subject_04_placeholder/vid.avi` and `ground_truth.txt` in the same folder | Stage 14.1B processed this pair under separate provisional authorization. The header reported 640 × 480, 2,016 frames, and 29.505 FPS. Identity, reader, and clock mapping remain unverified. |
+| V2.05 supplementary transfer | `datasets/UBFC_new/subject_02_placeholder/vid.avi` and `ground_truth.txt` in the same folder | The user confirmed the official source and academic research-use permission for this exact pair. Both local files matched the Stage 14.1A sizes and SHA-256 fingerprints. Provider subject/session identity, subject independence, and physical synchronization remain unverified. |
 
 ## Reference and timing
 

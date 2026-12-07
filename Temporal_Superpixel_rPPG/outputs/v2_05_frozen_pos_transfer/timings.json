@@ -1,0 +1,32 @@
+{
+  "decode_seconds": 21.40685960094561,
+  "spatial_seconds": 935.4332175998716,
+  "max_rgb_conservation_error": 0,
+  "haar_seconds": 79.41947570021148,
+  "extraction_seconds": 1037.5125302000088,
+  "decoder": "msmf",
+  "decoded_frames": 2046,
+  "header_frames": 2046,
+  "skipped_frames": 0,
+  "detector_identity": {
+    "interpreter": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe",
+    "python": "3.13.13",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "cv2_module": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+    "xml": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml",
+    "xml_sha256": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+    "classifier": "cv2.CascadeClassifier",
+    "threads": 1
+  },
+  "face_roi_status": {
+    "valid": 2046
+  },
+  "python": "3.13.13",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "opencv": "5.1.0",
+  "opencv_threads": 12,
+  "openblas_threads": "1",
+  "omp_threads": "1"
+}

@@ -1,5 +1,17 @@
 # Representative PNG images reviewed for this private archive.
 # Add exact paths for newly reviewed images.
+!/v2_05_frozen_pos_transfer/evaluation/first_primary_pos_spectra.png
+!/v2_05_frozen_pos_transfer/evaluation/primary_rates_and_coverage.png
+/v2_05_frozen_pos_transfer_initial/
+/v2_05_frozen_pos_transfer/contributions.csv
+/v2_05_frozen_pos_transfer/dependence.csv
+/v2_05_frozen_pos_transfer/evaluation/contact_targets.json
+/v2_05_frozen_pos_transfer/historical_p1_replay_receipt.json
+/v2_05_frozen_pos_transfer/historical_synthetic_results.md
+/v2_05_frozen_pos_transfer/nuisance.csv
+/v2_05_frozen_pos_transfer/synthetic_predictions.csv
+/v2_05_frozen_pos_transfer/synthetic_results.md
+/v2_05_frozen_pos_transfer/v2_02_synthetic_replay.csv
 !/v2_04_pos_peak_selection/evaluation/first_primary_candidates.png
 !/v2_04_pos_peak_selection/evaluation/primary_error_and_coverage.png
 /v2_04_pos_peak_selection/candidate_scores.csv

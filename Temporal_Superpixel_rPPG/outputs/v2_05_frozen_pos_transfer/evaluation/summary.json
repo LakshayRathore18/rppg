@@ -1,0 +1,41 @@
+{
+  "status": "fail",
+  "criteria": {
+    "minimum_joint": true,
+    "p1_mae_at_most_p0": true,
+    "p1_mae_at_most_5": false,
+    "preserve_prediction_count": true,
+    "preserve_within_5_planned": true,
+    "preserve_historical_synthetic_outcomes": true
+  },
+  "primary_paired": {
+    "grid": "primary",
+    "target": "spectral",
+    "variant": "P1 G2 bounded",
+    "control": "P0 G2 bounded",
+    "planned": 5,
+    "reference_supported": 5,
+    "jointly_supported": 5,
+    "variant_predicted": 5,
+    "control_predicted": 5,
+    "variant_only_predicted": 0,
+    "control_only_predicted": 0,
+    "variant_only_joint": 0,
+    "control_only_joint": 0,
+    "variant_within_5_planned": 3,
+    "control_within_5_planned": 3,
+    "delta_matched_mae_bpm": -2.3442863561466094,
+    "variant_mae_bpm": 6.147856821926695,
+    "variant_rmse_bpm": 9.696146597978808,
+    "variant_bias_bpm": 1.2137127452481422,
+    "variant_within_3": 3,
+    "variant_within_5": 3,
+    "variant_within_10": 3,
+    "control_mae_bpm": 8.492143178073304,
+    "control_rmse_bpm": 15.224322759821886,
+    "control_bias_bpm": -8.38628725475186,
+    "control_within_3": 3,
+    "control_within_5": 3,
+    "control_within_10": 4
+  }
+}

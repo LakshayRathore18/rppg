@@ -1,0 +1,23 @@
+{
+  "frames": 30,
+  "elapsed_seconds": 17.75136679998832,
+  "estimated_total_seconds": 1210.6432157592033,
+  "estimated_spatial_bytes": 9473798,
+  "free_disk_bytes": 32670621696,
+  "duplicate_prefix_frames": 0,
+  "max_rgb_conservation_error": 0,
+  "detector_identity": {
+    "interpreter": "C:\\CODING\\rppg_btp\\.venv\\Scripts\\python.exe",
+    "python": "3.13.13",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "cv2_module": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+    "xml": "C:\\CODING\\rppg_btp\\.venv\\Lib\\site-packages\\cv2\\data\\haarcascade_frontalface_default.xml",
+    "xml_sha256": "a71c83e9d0ffd53a00fdb3f1fd91905149d8d001e1076eabc32f2edb945f8ef3",
+    "classifier": "cv2.CascadeClassifier",
+    "threads": 1
+  },
+  "face_roi_status": {
+    "valid": 30
+  }
+}

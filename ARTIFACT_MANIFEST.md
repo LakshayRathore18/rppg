@@ -13,6 +13,8 @@ The Git archive keeps stage-native paths for reports, configuration snapshots, v
 | `.venv/`, `.venv-cuda/`, `.cuda-build/`, and Python bytecode | Interpreter environments, compiled OpenCV/CUDA, and local runtime cache | Recreate environment from the pinned requirements and [CPU/CUDA setup](Temporal_Superpixel_rPPG/README.md). Verify the backend with `cuda_smoke.py` when applicable. |
 | Duplicate, transient, or interrupted artifacts | Local debugging, recovery, and operational evidence | Look for the corresponding archived report, log, receipt, or canonical copy. Interrupted attempts may lack complete inputs or figure sets. |
 
+V2.05 retains the complete spatial and face caches, traces, spectra, and the first seal attempt locally. The V2.05 checkpoint and recovery receipts record their exact hashes and the byte-for-byte prediction replay.
+
 ## Archive selection and verification
 
 - File types stay narrowly scoped. The root `.gitignore` keeps inputs and cache formats local. The nested output `.gitignore` records exact reviewed figures and text exceptions. Add new figure paths only after review, and keep the repository private.

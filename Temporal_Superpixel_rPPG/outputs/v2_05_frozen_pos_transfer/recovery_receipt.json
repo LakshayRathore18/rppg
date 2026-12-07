@@ -1,0 +1,26 @@
+{
+  "initial_directory": "Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer_initial",
+  "initial_prediction_seal_sha256": "3c4cdce1af8e1d9cc34d333effc260e417488007714b5730c6f37650367428e7",
+  "initial_access_receipt_sha256": "8a6cc62323a8e9e95bdb86c0a2ad19d52308b1f6a3ff1d7fef28f745418617bc",
+  "initial_driver_sha256": "ae004be256677f0a23beb02ef61655450d7087f0d427a4ac474234feff84dac1",
+  "reason": "A denied lazy bytecode open prevented strict access receipt validation. Preloading the exact frozen module keeps import lookup outside the data guard.",
+  "initial_receipt": {
+    "datasets/UBFC_new/subject_02_placeholder/ground_truth.txt": 1,
+    "Temporal_Superpixel_rPPG/outputs/stage14_1e_04/waveform_reference_targets.csv": 1,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/evaluation/per_window_errors.csv": 1,
+    "Temporal_Superpixel_rPPG/src/__pycache__/signal_fusion.cpython-313.pyc": 1
+  },
+  "source_checkpoint_sha256": "dd34a498e8aa33d99f69b6bb9d7d306e3bcf1ffc11b3a82ed8518038a8b60bb2",
+  "exact_replayed_outputs": {
+    "predictions.csv": "03ea5816485f2c5700bc73eb855ce634bc94338d7b492d84bc91c620286d9ff8",
+    "planned_windows.json": "888ba7fce5b1265a501f08b5ac2e8fab2708e8fdc1004deccbfd37a5d0d92962",
+    "groups.csv": "7895d64fe1078f2cdc86c603425a7fbebc8244b53199a0a3d10ac7aed62fbfa3",
+    "nuisance.csv": "171b2a0f3c15d68de90520a873f7c7f62ff9c87e37b8834aa76ca8cf06e3187c",
+    "dependence.csv": "f4994d7e8c157e274c639b0e8db5a8f435cc141c154020cba2bafcb43efb7d94",
+    "contributions.csv": "5b173257652f9c4e91d4c3f277f6b7195c85e41de38bde124164ddaed093bc39",
+    "group_centres.csv": "2cde5b7a8664a283e11a58c4859a0776ba4dd902f3c539509226155153634096",
+    "candidate_spectra.npz": "09f17a5ba51679db20695546f40049b18f6a1576ed4b41716bbb547804f69d05",
+    "traces.npz": "fbd635e7ed70f4346f941afea76fc4578ea32b7acbe4aaf0ff051a59c162ebe3"
+  },
+  "additional_video_decodes": 0
+}

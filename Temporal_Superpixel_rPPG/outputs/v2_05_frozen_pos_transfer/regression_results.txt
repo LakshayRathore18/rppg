@@ -1,0 +1,66 @@
+C:\CODING\rppg_btp\.venv-cuda\Scripts\python.exe -B -m unittest discover -s tests -p test_*.py
+Wall time 62.726 s
+Extraction cache verified: extraction_01
+ASF block artifact amplitude ratio=0.01, weak pulse/DC preserved
+Broadband vs filtered-noise median autocorrelation [0.04380922 0.03177982] resolved 24 frequencies BPM [69.0, 93.0, 120.0, 126.0, 99.0, 126.0, 75.0, 84.0, 156.0, 180.0, 84.0, 132.0, 150.0, 105.0, 126.0, 129.0, 87.0, 150.0, 144.0, 78.0, 123.0, 177.0, 126.0, 87.0]
+Edge trend valid 75.0
+Edge trend valid 75.0
+Opposite polarity H1 cancels, H3 resolves 75 BPM; dominant harmonic retained at 150 BPM
+weak + noise F0 pos V1 gates 1 selected 0 H-BPM {'H1': 76.66666666666666, 'H2': 76.66666666666666, 'H3': 76.66666666666666}
+weak + noise F0 chrom V1 gates 4 selected 4 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+weak + noise F1 pos V1 gates 3 selected 3 H-BPM {'H1': 76.66666666666666, 'H2': 76.66666666666666, 'H3': 76.66666666666666}
+weak + noise F1 chrom V1 gates 4 selected 4 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+weak + noise A pos V1 gates 3 selected 3 H-BPM {'H1': 76.66666666666666, 'H2': 76.66666666666666, 'H3': 76.66666666666666}
+weak + noise A chrom V1 gates 4 selected 4 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+shared adjacent pulse F0 pos V1 gates 5 selected 5 H-BPM {'H1': 76.66666666666666, 'H2': 76.66666666666666, 'H3': 76.66666666666666}
+shared adjacent pulse F0 chrom V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+shared adjacent pulse F1 pos V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 76.66666666666666, 'H3': 73.33333333333333}
+shared adjacent pulse F1 chrom V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+shared adjacent pulse A pos V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 76.66666666666666, 'H3': 73.33333333333333}
+shared adjacent pulse A chrom V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+pure common-mode + noise F0 pos V1 gates 0 selected 0 H-BPM {'H1': 103.33333333333333, 'H2': 199.99999999999997, 'H3': 199.99999999999997}
+pure common-mode + noise F0 chrom V1 gates 1 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 116.66666666666667, 'H3': 116.66666666666667}
+pure common-mode + noise F1 pos V1 gates 0 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 83.33333333333333, 'H3': 83.33333333333333}
+pure common-mode + noise F1 chrom V1 gates 1 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 116.66666666666667, 'H3': 116.66666666666667}
+pure common-mode + noise A pos V1 gates 0 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 83.33333333333333, 'H3': 83.33333333333333}
+pure common-mode + noise A chrom V1 gates 1 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 116.66666666666667, 'H3': 116.66666666666667}
+common-mode with chromatic leakage F0 pos V1 gates 5 selected 5 H-BPM {'H1': 150.0, 'H2': 150.0, 'H3': 150.0}
+common-mode with chromatic leakage F0 chrom V1 gates 1 selected 0 H-BPM {'H1': 80.0, 'H2': 80.0, 'H3': 80.0}
+common-mode with chromatic leakage F1 pos V1 gates 5 selected 5 H-BPM {'H1': 150.0, 'H2': 150.0, 'H3': 150.0}
+common-mode with chromatic leakage F1 chrom V1 gates 1 selected 0 H-BPM {'H1': 80.0, 'H2': 116.66666666666667, 'H3': 80.0}
+common-mode with chromatic leakage A pos V1 gates 0 selected 0 H-BPM {'H1': 150.0, 'H2': 150.0, 'H3': 150.0}
+common-mode with chromatic leakage A chrom V1 gates 1 selected 0 H-BPM {'H1': 80.0, 'H2': 80.0, 'H3': 80.0}
+pulse and stronger artifact F0 pos V1 gates 5 selected 5 H-BPM {'H1': 150.0, 'H2': 150.0, 'H3': 150.0}
+pulse and stronger artifact F0 chrom V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+pulse and stronger artifact F1 pos V1 gates 5 selected 5 H-BPM {'H1': 150.0, 'H2': 150.0, 'H3': 150.0}
+pulse and stronger artifact F1 chrom V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+pulse and stronger artifact A pos V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 76.66666666666666, 'H3': 73.33333333333333}
+pulse and stronger artifact A chrom V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+same-frequency mixture F0 pos V1 gates 5 selected 5 H-BPM {'H1': 73.33333333333333, 'H2': 76.66666666666666, 'H3': 73.33333333333333}
+same-frequency mixture F0 chrom V1 gates 0 selected 0 H-BPM {'H1': 103.33333333333333, 'H2': 116.66666666666667, 'H3': 116.66666666666667}
+same-frequency mixture F1 pos V1 gates 5 selected 5 H-BPM {'H1': 76.66666666666666, 'H2': 76.66666666666666, 'H3': 76.66666666666666}
+same-frequency mixture F1 chrom V1 gates 0 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 116.66666666666667, 'H3': 116.66666666666667}
+same-frequency mixture A pos V1 gates 2 selected 0 H-BPM {'H1': 73.33333333333333, 'H2': 73.33333333333333, 'H3': 73.33333333333333}
+same-frequency mixture A chrom V1 gates 0 selected 0 H-BPM {'H1': 99.99999999999999, 'H2': 96.66666666666666, 'H3': 96.66666666666666}
+frame 1/2; 2 observations
+frame 2/2; 4 observations
+frame 1/2; 2 observations
+frame 1/2; 2 observations
+frame 2/2; 4 observations
+frame 1/2; 2 observations
+frame 1/2; 2 observations
+frame 2/2; 4 observations
+frame 1/2; 2 observations
+frame 1/2; 2 observations
+frame 2/2; 4 observations
+Synthetic independent: V2-A=1.5 (best scores [2.0]), V2-B=1.5 (best scores [2.0])
+Synthetic duplicated_nuisance: V2-A=1.1 (best scores [6.0, 2.0]), V2-B=1.5 (best scores [2.0, 0.5])
+Synthetic correlated_pulse: V2-A=1.5 (best scores [2.0]), V2-B=no_group_with_minimum_distinct_ids_and_clusters (best scores [0.5])
+Synthetic phase_shift: V2-A=1.1 (best scores [6.0, 2.0]), V2-B=1.5 (best scores [2.0, 1.0])
+Prefix checked at 0.00 s. Full extraction estimate 0 s.
+.............................................................[ WARN:0@25.598] global cap.cpp:214 open VIDEOIO(MSMF): backend is generally available but can't be used to capture by name
+.....................................................................................................................................................
+----------------------------------------------------------------------
+Ran 210 tests in 53.254s
+
+OK

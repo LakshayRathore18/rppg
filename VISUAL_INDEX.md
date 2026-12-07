@@ -4,6 +4,8 @@ The private archive contains selected participant images and derived plots. Reco
 
 | Visual | Description |
 | --- | --- |
+| [V2.05 primary rates and coverage](Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/evaluation/primary_rates_and_coverage.png) | The five planned primary windows with their contact FFT and the sealed P0, P1, Face POS, frozen CHROM, and G0 P1 rates. |
+| [V2.05 first primary POS spectra](Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/evaluation/first_primary_pos_spectra.png) | G2 bounded P0 and P1 aggregate spectra for [0, 20) s, with selected and contact FFT rates marked after sealing. |
 | [Original frame](Temporal_Superpixel_rPPG/outputs/stage1/frame_01.png) | Representative native frame saved during initial inspection. |
 | [SLIC boundaries](Temporal_Superpixel_rPPG/outputs/stage2/first_frame_boundaries.png) | Whole-frame spatial SLIC boundaries on the first original frame. |
 | [Temporal tracking panels](Temporal_Superpixel_rPPG/outputs/research_progress_share/02_temporal_tracking.png) | Chronological panels with persistent IDs and frame provenance. |

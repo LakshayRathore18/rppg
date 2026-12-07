@@ -1,5 +1,15 @@
 # Latest results
 
+## V2.05 · Frozen POS transfer
+
+G2 bounded P1 lowered matched primary MAE from **8.49 to 6.15 BPM** on five contact-supported windows on `subject_02_placeholder`. Both variants resolved 5/5 planned windows, with 3/5 within 5 BPM. The **transfer screen failed** because P1 exceeded the preregistered 5 BPM ceiling. On the same five windows, Face ROI POS reached 0.14 BPM, G0 P1 reached 10.24 BPM, and frozen G2 bounded CHROM reached 9.57 BPM.
+
+Both primary P1 errors above 5 BPM retained a reference-near top-three group peak that the aggregate did not select. The overlapping secondary grid gave P1 and P0 matched MAE of 8.43 and 12.63 BPM. The exact synthetic replay retained the coherent 67.8 BPM pulse-free false resolution. P1 remains the POS development candidate, with physical synchronization and subject independence unverified.
+
+- [V2.05 verification](Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/v2_05_verification_report.md)
+- [Matched metrics](Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/evaluation/matched_metrics.csv)
+- [Primary rates and coverage](Temporal_Superpixel_rPPG/outputs/v2_05_frozen_pos_transfer/evaluation/primary_rates_and_coverage.png)
+
 ## V2.04 · POS peak selection
 
 V2.03 P1 remains the development method. On the same 16 contact-supported primary windows, exact matched MAE was **5.17 BPM** for the S0 replay, **5.20 BPM** for S1 and **6.34 BPM** for the preregistered S2. All three resolved 18/18 planned primary windows. S2 improved two recordings and preserved coverage and within-5/planned count, but missed the pooled MAE criterion and lost one correct pulse-present detection in the historical synthetic suite. All three selectors returned 67.8 BPM on the coherent pulse-free fixture.

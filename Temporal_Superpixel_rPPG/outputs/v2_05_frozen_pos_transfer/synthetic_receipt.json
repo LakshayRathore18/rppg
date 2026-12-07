@@ -1,0 +1,15 @@
+{
+  "fixtures": 6,
+  "pulse_free_planned": 30,
+  "pulse_free_false_resolved": 0,
+  "stress_cases": 20,
+  "reproduced_coherent_false_resolved": 4,
+  "exact_archived_rows": 300,
+  "unchanged_outcomes": true,
+  "files": {
+    "synthetic_predictions.csv": "4aa0a5486adde253183b2b0f973754900556ea0951e1a6c96427c18e160b3c03",
+    "v2_02_synthetic_replay.csv": "696c346ad7986a3fe3e6279511e35ee1d657d65d9af85cf53eb7c95519112bae",
+    "synthetic_results.md": "bd61b4d8d3addd33d089a6aebd9032c9e284bbd1eaba5e9577034fbacbe85439",
+    "historical_synthetic_results.md": "c3ff4c26f8eb5fdc4d01dc25f6691acb42c785cdb2141b657f5778161efb1183"
+  }
+}
