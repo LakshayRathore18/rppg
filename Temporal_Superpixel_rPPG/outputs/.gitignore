@@ -1,5 +1,9 @@
 # Representative PNG images reviewed for this private archive.
 # Add exact paths for newly reviewed images.
+!/v2_04_pos_peak_selection/evaluation/first_primary_candidates.png
+!/v2_04_pos_peak_selection/evaluation/primary_error_and_coverage.png
+/v2_04_pos_peak_selection/candidate_scores.csv
+/v2_04_pos_peak_selection/synthetic_candidate_scores.csv
 !/v2_03_pos_analysis/original_recording_diagnostics.png
 !/v2_03_pos_analysis/recording_02_diagnostics.png
 !/v2_03_pos_analysis/subject_01_placeholder_diagnostics.png

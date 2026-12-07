@@ -1,11 +1,11 @@
 # Current research task
 
-V2.03 is complete and awaits review. POS is the primary method. CHROM remains a frozen comparator.
+V2.04 is complete and awaits review. V2.03 P1 remains the POS development method. CHROM remains a frozen comparator.
 
-G2 bounded P1 passed the cache-only development screen. Primary matched MAE decreased from 16.43 to 5.17 BPM across 16 contact-supported windows. Both P0 and P1 resolved all 18 planned primary windows. Improvements occurred on three of four recordings. Both variants still reported 67.8 BPM on the coherent pulse-free nuisance fixture.
+The S0 replay matched all 33 P1 rates, associated group support and saved spectra. The registered S2 selector increased matched primary MAE from 5.17 to 6.34 BPM on 16 contact-supported windows and lost one correct historical synthetic pulse-present detection. S1 reached 5.20 BPM. All three resolved every planned window and retained the coherent 67.8 BPM pulse-free false detection.
 
-P1 selected two peaks already present as secondary peaks under P0. Two contact-supported primary windows still lacked a reference-near group or aggregate top-three peak. The findings support reviewing how a separate selection experiment would distinguish existing pulse candidates from nuisance. Physical synchronization and independent-subject status remain unverified. No method was promoted.
+Two contact-supported primary windows still lacked a reference-near candidate. In another window the area penalty changed a correct selection to an error greater than 5 BPM. Physical synchronization and independent-subject status remain unverified. No method was promoted.
 
-- [V2.03 stage prompt](stagesV2/V2_03_POS_failure_analysis.md)
-- [V2.03 verification report](Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/v2_03_verification_report.md)
+- [V2.04 stage prompt](stagesV2/V2_04_POS_peak_selection.md)
+- [V2.04 verification report](Temporal_Superpixel_rPPG/outputs/v2_04_pos_peak_selection/v2_04_verification_report.md)
 - [Latest results](LATEST_RESULTS.md)

@@ -1,0 +1,22 @@
+{
+  "state": "complete",
+  "planned_variant_rows": 99,
+  "reference_values_accessed": false,
+  "files": {
+    "candidate_scores.csv": "bd4063cae2b1d52749a9a8e7419b1a696a830950488340595c169bc1d41d45f3",
+    "frozen_config.json": "faa941178d732da2de0e306df567856da54ac9a29eb1964db76cf7903ca9f3ac",
+    "group_support.csv": "91e843b1ee91e6ccdbaac4a1800f4eb96e76959901d3ccc34c0d78f9717bfd14",
+    "input_receipt.json": "59f0d513d5c75d1a63c4ce6abbb320664142220145676fc74de104020454e9fc",
+    "planned_windows.json": "49623f5b3530223e08c0b73c410a7efdb19306e37985f4c78a58a39507da9728",
+    "prediction_access_receipt.json": "75890c17794e002d3693ce28a837c32a712ade4ec5d8018de0441e72592a6045",
+    "prediction_runtime.json": "1c4121a570325e5d73838d35690bf67c949a82b28001294caf6578c54f043245",
+    "predictions.csv": "0740196dcb202bb2b163a01425b654b67611636706044de1afdda4ad148caca4",
+    "registration.json": "1ad01337caf6b7974737b297df5ed3c254bb8d0d0c386bcf038ac291e86c75dc",
+    "regression_results.txt": "c2e3abf41f710bf6bc9887b4500f1efeb1bf9d2afe647cf7d367a8f952cc65c3",
+    "s0_replay_receipt.json": "2472c36b1d7866ae2e6daa836fe1ea914e2a3e788f73a565b79a3b5fb8f6810c",
+    "synthetic_candidate_scores.csv": "9523b8e5a630ac5c0dbc9924f46c3d95d3617b69160892a2505cfe4513ca0051",
+    "synthetic_predictions.csv": "afcb4f62f3d0576f168dc34232f77faf7f66c20e1b1a3540f0e94a2594c0e3bd",
+    "synthetic_results.md": "e9a868d616208bb5fcb9f7e6d38c13ae24ed9501623ae73219602997c29dfabd",
+    "synthetic_summary.json": "00a0c752e58024e56d09ef36262923a4c0794ebac1628030292f720391bf2511"
+  }
+}

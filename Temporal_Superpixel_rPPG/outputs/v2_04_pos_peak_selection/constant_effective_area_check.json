@@ -1,0 +1,14 @@
+{
+  "fixture": "v2_02_coherent",
+  "injected_nuisance_bpm": 67.2,
+  "pulse_injected": false,
+  "effective_area": "replace each grouping-derived area trace with its first sample after extraction",
+  "predicted_bpm": {
+    "S0": 67.8,
+    "S1": 67.8,
+    "S2": 67.8
+  },
+  "all_area_terms_unavailable": true,
+  "prediction_freeze_sha256": "132ac10df9cb789ecbd833a203b2a39d8bca6f34382696535ee15c9788a7783b",
+  "timing": "supplementary synthetic-only verification after sealed evaluation; outside historical screen"
+}

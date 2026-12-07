@@ -1,0 +1,47 @@
+{
+  "S1": {
+    "screen_pass": false,
+    "checks": {
+      "lower_pooled_matched_mae": false,
+      "lower_mae_on_at_least_two_recordings": true,
+      "primary_coverage_preserved": true,
+      "within_5_planned_preserved": true,
+      "synthetic_false_resolved_not_increased": true,
+      "synthetic_correct_not_decreased": true
+    },
+    "improved_recordings": [
+      "subject_01_placeholder",
+      "subject_04_placeholder"
+    ],
+    "transitions": {
+      "still_incorrect": 3,
+      "still_correct": 12,
+      "no_reference": 2,
+      "incorrect_to_correct": 1
+    },
+    "no_reference_near_candidate": 2
+  },
+  "S2": {
+    "screen_pass": false,
+    "checks": {
+      "lower_pooled_matched_mae": false,
+      "lower_mae_on_at_least_two_recordings": true,
+      "primary_coverage_preserved": true,
+      "within_5_planned_preserved": true,
+      "synthetic_false_resolved_not_increased": true,
+      "synthetic_correct_not_decreased": false
+    },
+    "improved_recordings": [
+      "subject_01_placeholder",
+      "subject_04_placeholder"
+    ],
+    "transitions": {
+      "still_incorrect": 3,
+      "correct_to_incorrect": 1,
+      "still_correct": 11,
+      "no_reference": 2,
+      "incorrect_to_correct": 1
+    },
+    "no_reference_near_candidate": 2
+  }
+}

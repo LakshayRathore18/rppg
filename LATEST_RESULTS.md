@@ -1,5 +1,16 @@
 # Latest results
 
+## V2.04 · POS peak selection
+
+V2.03 P1 remains the development method. On the same 16 contact-supported primary windows, exact matched MAE was **5.17 BPM** for the S0 replay, **5.20 BPM** for S1 and **6.34 BPM** for the preregistered S2. All three resolved 18/18 planned primary windows. S2 improved two recordings and preserved coverage and within-5/planned count, but missed the pooled MAE criterion and lost one correct pulse-present detection in the historical synthetic suite. All three selectors returned 67.8 BPM on the coherent pulse-free fixture.
+
+On the overlapping secondary grid, matched MAE was 6.26, 4.25 and 5.61 BPM over 13 jointly supported windows. Frozen Face ROI POS had lower MAE across its 14 matched primary windows, and frozen G2 CHROM had higher MAE across its 16 matched primary windows. Physical synchronization and independent-subject validation remain unverified.
+
+- [Stage prompt](stagesV2/V2_04_POS_peak_selection.md)
+- [V2.04 verification report](Temporal_Superpixel_rPPG/outputs/v2_04_pos_peak_selection/v2_04_verification_report.md)
+- [Matched metrics](Temporal_Superpixel_rPPG/outputs/v2_04_pos_peak_selection/evaluation/matched_metrics.csv)
+- [Candidate transitions](Temporal_Superpixel_rPPG/outputs/v2_04_pos_peak_selection/evaluation/candidate_transitions.csv)
+
 ## V2.03 · POS projection-filter ablation
 
 POS is the primary research method. CHROM is a frozen comparator. On four development recordings, projection filtering before POS alpha estimation lowered bounded G2 primary matched MAE from **16.43 to 5.17 BPM** on 16 jointly supported windows. Both variants resolved **18/18** planned primary windows. The within-5 count rose from 10/18 to 12/18 planned. P1 met all five predeclared development criteria and lowered MAE on three of four recordings. Exact support matching preserved the main result.

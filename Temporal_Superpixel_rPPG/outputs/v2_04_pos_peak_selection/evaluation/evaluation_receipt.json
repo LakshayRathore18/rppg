@@ -1,0 +1,150 @@
+{
+  "prediction_freeze_sha256": "132ac10df9cb789ecbd833a203b2a39d8bca6f34382696535ee15c9788a7783b",
+  "inputs": {
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/evaluation_receipt.json": {
+      "local_sha256": "ac20951ec62bf679eae2e82913bb88493f700156190ed6f152de990d9f4b4202",
+      "git_blob_content_sha256": "389464e977e79fa2d1989634b76fe57f477919fdf71fb6a5e1d8a3078694548e",
+      "archive_seal_sha256": null
+    },
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/evaluation/evaluation_receipt.json": {
+      "local_sha256": "34f97ba75b9fba07b87e379f8cb55f51c35b44f7a24d241d3335cfdd8227011b",
+      "git_blob_content_sha256": "301d110f9102baf53eb696bf311a7ac5e0247a9d452546e5063232199b62fba8",
+      "archive_seal_sha256": null
+    },
+    "Temporal_Superpixel_rPPG/outputs/stage13_6_verified/prediction/historical_rates.csv": {
+      "local_sha256": "c23a4f6b70b0ce48ca00dc49dd22b8287ef9ce980aba7d26bed5127d9ce57332",
+      "git_blob_content_sha256": "0517f7fd199b0a372327547ae388741f3d13961d25a2c8a68d324223e2bf9e9c",
+      "archive_seal_sha256": "c23a4f6b70b0ce48ca00dc49dd22b8287ef9ce980aba7d26bed5127d9ce57332"
+    },
+    "Temporal_Superpixel_rPPG/outputs/stage13_6_verified/prediction/original_recording/rates.csv.gz": {
+      "local_sha256": "ed4f6a34c809d08759df55fcbda8a73c31ea482da569c6ce49a88066be6bbc31",
+      "archive_seal_sha256": "ed4f6a34c809d08759df55fcbda8a73c31ea482da569c6ce49a88066be6bbc31"
+    },
+    "Temporal_Superpixel_rPPG/outputs/stage13_6_verified/prediction/recording_02/rates.csv.gz": {
+      "local_sha256": "b301251164268c5bb16e2b6643dae3fc2c246c574e471f36e14ec6cde3e690c9",
+      "archive_seal_sha256": "b301251164268c5bb16e2b6643dae3fc2c246c574e471f36e14ec6cde3e690c9"
+    },
+    "Temporal_Superpixel_rPPG/outputs/stage14_1b/prediction/unvalidated_rates.csv": {
+      "local_sha256": "38261b11bd58468f470ccc9d8c9c00a7cc57165681aebc027b03794b4bfb0f2b",
+      "git_blob_content_sha256": "950c43d553d3990009c99aa43e2fa386c88dfe5e0b79674d9d1944e226e28d46",
+      "archive_seal_sha256": "38261b11bd58468f470ccc9d8c9c00a7cc57165681aebc027b03794b4bfb0f2b"
+    },
+    "Temporal_Superpixel_rPPG/outputs/stage14_1b/prediction/tracklets/rates.csv.gz": {
+      "local_sha256": "e7ce46ed920f6fdaee7e3be6a8670fcc25995dead63a60f607e5c820417f3c0b",
+      "archive_seal_sha256": "e7ce46ed920f6fdaee7e3be6a8670fcc25995dead63a60f607e5c820417f3c0b"
+    },
+    "Temporal_Superpixel_rPPG/outputs/stage11_amended/baseline_heart_rate_windows.csv": {
+      "local_sha256": "057a29ea0546d63f5f000c6b088745c5e1b69214131411613349d57047ceb9c4",
+      "git_blob_content_sha256": "fad02796386360441253252e13389df8e46e896c91872ade1b28c1677a603e95",
+      "archive_seal_sha256": "057a29ea0546d63f5f000c6b088745c5e1b69214131411613349d57047ceb9c4"
+    },
+    "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/predictions.json": {
+      "local_sha256": "bb214394ac2175f540b24c2241681a1f41dd3eb3652cfbc6c94b0e78c919db8d",
+      "git_blob_content_sha256": "ec128d6cb3d9259d6df9de8b3453a17179e1123d690d337c001acf2e0f066fdf",
+      "archive_seal_sha256": "bb214394ac2175f540b24c2241681a1f41dd3eb3652cfbc6c94b0e78c919db8d"
+    },
+    "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/prediction_diagnostics.json": {
+      "local_sha256": "8921f705c0b57b729724f118bfb8e5814589d8813703dadc3f57c7880c93a880",
+      "git_blob_content_sha256": "6d95cb26cbe221290a2a8d31771f79dbf2bfb7791e7c7716025467f00e55e37f",
+      "archive_seal_sha256": "8921f705c0b57b729724f118bfb8e5814589d8813703dadc3f57c7880c93a880"
+    },
+    "Temporal_Superpixel_rPPG/outputs/stage14_1e_04/frozen_reference_policy.json": {
+      "local_sha256": "d29d25a774144f3d752a7d8f529d67c7076d6585723f64a643184c44b9d1899c",
+      "git_blob_content_sha256": "3271958543eae663b1bec792278d88aa18ca077d3e7762b8470d9da46ec06f78",
+      "archive_seal_sha256": "d29d25a774144f3d752a7d8f529d67c7076d6585723f64a643184c44b9d1899c"
+    },
+    "Temporal_Superpixel_rPPG/outputs/stage14_1e_04/waveform_reference_targets.csv": {
+      "local_sha256": "a803660d2944cdd1d19bd919333c1a7bf2e62ee42cfa367f079109e144b23970",
+      "git_blob_content_sha256": "2d1b23f276922ef7cdfccfea52ec0742ebbdf711d004a6e926e2886ef2f08f6a",
+      "archive_seal_sha256": "a803660d2944cdd1d19bd919333c1a7bf2e62ee42cfa367f079109e144b23970"
+    },
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/evaluation/evaluation_windows.csv": {
+      "local_sha256": "54b3cb5569f4fdb6c985bcb3fb7223f0fc8634e095d53d7fa1715eeb1f10ea35",
+      "git_blob_content_sha256": "79fbe9ff57a1a34388e8b495e23635307a242598ed335b4830dbb1378f0d6a9d",
+      "archive_seal_sha256": "54b3cb5569f4fdb6c985bcb3fb7223f0fc8634e095d53d7fa1715eeb1f10ea35"
+    }
+  },
+  "reads": {
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/prediction_freeze.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/transfer/prediction_freeze.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/predictions.csv": 3,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/planned_windows.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/frozen_config.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/group_centres.csv": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/candidate_spectra_index.csv": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/input_digests.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/prediction_runtime.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/transfer/predictions.csv": 3,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/transfer/planned_windows.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/transfer/group_centres.csv": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/transfer/candidate_spectra_index.csv": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/transfer/extraction_checkpoint.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/transfer/spatial_cache.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/transfer/candidate_spectra.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/transfer/input_provenance.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/recording_02_traces.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/recording_02_spectra.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/original_recording_traces.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/original_recording_spectra.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/subject_04_placeholder_traces.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/subject_04_placeholder_spectra.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/frozen_config.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/prediction_freeze.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/contributions.csv": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/dependence.csv": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/diagnostic_examples.csv": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/frozen_config.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/groups.csv": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/historical_synthetic_results.md": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/input_receipt.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/nuisance.csv": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/original_recording_diagnostics.png": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/original_recording_spectra.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/planned_windows.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/prediction_access_receipt.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/prediction_runtime.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/predictions.csv": 3,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/recording_02_diagnostics.png": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/recording_02_spectra.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/registration.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/regression_results.txt": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/replay_receipt.json": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/subject_01_placeholder_diagnostics.png": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/subject_01_placeholder_spectra.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/subject_04_placeholder_diagnostics.png": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/subject_04_placeholder_spectra.npz": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/synthetic_predictions.csv": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/synthetic_results.md": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_03_pos_analysis/v2_02_synthetic_replay.csv": 2,
+    "Temporal_Superpixel_rPPG/outputs/v2_01_colour_grouping/evaluation_receipt.json": 3,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/evaluation/evaluation_receipt.json": 3,
+    "Temporal_Superpixel_rPPG/outputs/stage13_6_verified/prediction/historical_rates.csv": 3,
+    "Temporal_Superpixel_rPPG/outputs/stage13_6_verified/prediction/original_recording/rates.csv.gz": 3,
+    "Temporal_Superpixel_rPPG/outputs/stage13_6_verified/prediction/recording_02/rates.csv.gz": 3,
+    "Temporal_Superpixel_rPPG/outputs/stage14_1b/prediction/unvalidated_rates.csv": 3,
+    "Temporal_Superpixel_rPPG/outputs/stage14_1b/prediction/tracklets/rates.csv.gz": 3,
+    "Temporal_Superpixel_rPPG/outputs/stage11_amended/baseline_heart_rate_windows.csv": 3,
+    "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/predictions.json": 3,
+    "Temporal_Superpixel_rPPG/outputs/stage12/12b_20261203/recording_02/prediction_01/prediction_diagnostics.json": 3,
+    "Temporal_Superpixel_rPPG/outputs/stage14_1e_04/frozen_reference_policy.json": 3,
+    "Temporal_Superpixel_rPPG/outputs/stage14_1e_04/waveform_reference_targets.csv": 3,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/evaluation/evaluation_windows.csv": 3
+  },
+  "denied": {
+    "ground_truth.txt": 1,
+    "Temporal_Superpixel_rPPG/outputs/v2_02_tracking_free_transfer/transfer/face_cache.npz": 1
+  },
+  "raw_references_opened": false,
+  "video_decode_calls": 0,
+  "seconds": 5.356501899979776,
+  "files": {
+    "candidate_transitions.csv": "cf061ce123ce5f4a509200e7cb7adecd947ff178c2e193f45983d392ef2eb364",
+    "first_primary_candidates.png": "fe9efd1fadf4ee58069166df5bbcef74800db9923ea068907f47cd2870c3e103",
+    "matched_metrics.csv": "4b57f5d30e3a662ef1394b068844899747d7164b526f8fc8e09f120b38f59bb2",
+    "metrics.csv": "97717062b0a5978b18773abdec32566dbd2857a415994291ff14f2648bf8ffb3",
+    "per_window_errors.csv": "7b1e71f5ea2dd1ee47fb6a15f3ca421389b25bb7f2286387fac74fc165481887",
+    "primary_error_and_coverage.png": "33c123be149855f5b6dd7bd07947f7348f6e1b12a60205f7b52b77d0739e29bd",
+    "recording_summary.csv": "4e0f44c524bd3865fd4e8021f498d1be9b7460e68649d94b019dbc00fc3af3fb",
+    "summary.json": "bde861268ffc9b235640ce32473736c8bf020f053b342694ea20e3ea3c01a20c"
+  }
+}
